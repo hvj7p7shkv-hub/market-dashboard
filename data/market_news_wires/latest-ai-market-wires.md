@@ -1,807 +1,807 @@
 # AI and Market-Selling News Wire Digest
 
-Generated: 2026-12-10 18:58
+Generated: 2026-12-11 20:11
 
 Focus: AI/technology risk, broader market selling, Indian equities, flows, mutual funds, and macro triggers.
 
 ## Highest-Relevance Wires
 
-### 1. Nifty falls 0.8%, Sensex loses 673 points after Fed hike - Multibagg AI
-
-- Source: Multibagg AI
-- Published: 2026-12-10T11:00:31+00:00
-- Themes: AI / tech risk, market selling, India market, macro / flows
-- Score: 14
-- Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxQbnhGSDRLRk14WUxmSlRQbXQyeGo5Zm5WaGRxSUNJVzIzM1R6bXFFMGdONERmRV9DN2d6Mms2cWo3c19HeDc2OWxqTm55aXN3RWZiLTdEc2V5aGdoSWJuMmtaaFh2amE0c1hUdi1mUGwwQzBWMHB5V0FMWFhlNFlRY01RUms3ZlpaMm9oZVFvS3BzbjJpREZnVlMxbEk3d0N1?oc=5
-
-Nifty falls 0.8%, Sensex loses 673 points after Fed hike Multibagg AI
-
-### 2. Top Losers Today 10-Dec-2026: V-Marc India Leads Declines - Multibagg AI
-
-- Source: Multibagg AI
-- Published: 2026-12-10T11:02:16+00:00
-- Themes: AI / tech risk, market selling, India market
-- Score: 12
-- Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxPQlh5Ul9jQlMzdWJyM2tDWjJ6SVZISFlGdFBhcXpVSEJRaWdqS1NpVHBQMDROMFpmMGFMY3paYXI0bWdnMmRrRE52bU5sMEhobVFSdTJVT1RGVVBwdmJKS0kxSVJYYlc4R2QwWXEwNkFoYTFWMzJTaVFYSnNHSlhCcWZRNVBlRjFWN0hMdWJaa1dYSEFXcGFBRGZ3Yw?oc=5
-
-Top Losers Today 10-Dec-2026: V-Marc India Leads Declines Multibagg AI
-
-### 3. S&P falls 1.5%, Nvidia slips 4% as Fed bets, AI jitters rattle Wall Street - Moneycontrol.com
+### 1. GIFT Nifty falls 200 pts, signals weak start for Sensex, Nifty; Asian markets plunge as AI rout deepens - Moneycontrol.com
 
 - Source: Moneycontrol.com
-- Published: 2026-12-10T16:33:22+00:00
+- Published: 2026-12-11T02:27:04+00:00
+- Themes: AI / tech risk, market selling, India market
+- Score: 13
+- Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVDV4M2U4TTFLWEZsNDJuSjBTdzJyX2Vwd0dROFJURHpWN2had3RzVldaZzB6a1NjaDFVV00xbVBnNDFqMnVleUU1Qk03QWlFM2d6aE5QZHprN1p5aXl2dGhFR1VXelJiNS1Zc1hXMmlVa2FLYTBJS24tWGNVdWNMZS1OZmFTM255Mk9hU3hTblE0ZTBabGFYTk0yYTY0LVE0RlVsRFM3UWlTUHNVR2pvblJaaGxFcHZjRzlNX1U0LXJJT0JOYWVXNGtnM19vcG9uaWRpbmZoUjBZRHRXOTNwVjlUM0k0b0tueG8wZHh4SEczSFlLTk9SR9IB_gFBVV95cUxQNlZzYkZGR0xEcjMwd3pCdXdnQkpwNlFVZ3dVM3dFLW1ZbzV1V2pUa1A3WHZlSEFnci1XMVEtcjRuVDRDczhSSGJUSmxGX0hEdGEtTUdXaVJiaHh4V280X3FicVRKU3pnQTZuR1cwa2tibGhObUtndVBobFNXMzdqZ0ZXbFg2NURyb2UwbF9UZVZzX2VqUjF1RGlSTWJoMURINWNoTjlkNG1pVHVwejNybVp4R1hzOHNpVlVEc1Q1OWF5a285T2hFU0ZYeW1EbWVBbDQzdVp6dlNCQzdrOVNiQTVjMEtuXzZicXJYeEk2LXJpeWJvSTh4ek9BblgyQQ?oc=5
+
+GIFT Nifty falls 200 pts, signals weak start for Sensex, Nifty; Asian markets plunge as AI rout deepens Moneycontrol.com
+
+### 2. E2E Networks, Hitachi Energy India, other AI-related stocks fall up to 4% on renewed fears of AI funding - Moneycontrol.com
+
+- Source: Moneycontrol.com
+- Published: 2026-12-11T04:34:55+00:00
+- Themes: AI / tech risk, market selling, India market
+- Score: 12
+- Link: https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcUdqVU1LQjdtMEdocjYtTkVwcF96R1cwSUtKd2xHT1M5Ukk5Qi1iVFhjT3FhcHhpdHZmOE81aEJEQUtkYTVXRHc5QW5teXZIVzVGZF9xblpJUnhSNWFsNFBiS1ltTVZFR09KRk1QNU9aeTNUYmhxM2hiNmdUcGRoRjc2TXkyUDlrbGFKSjdCOUIwNlpXekVkYUl6OFdOcm83b0luQVpnS19kZ3dJVGpFbTZ5ZHVJU2RYR3haOWlZckhMaVg1Nk9tRGxSZUJad1BHSXh6T1RsdnV6NTRXdzQxR1FHYjJkX01pUEg3OUl1RkhBMzQzNDBaNjN30gH_AUFVX3lxTFBDUFZWRUlTOWZ6Z3RxcHp3QXlqTlUtQUFMc3pLeFZpQUEwdXJwRzZtdWFfRUhzTzEwbjk4TjNsb3pJRmdyRGZxUXhrUmpaTVI0eW03UF9vT1dBSTFCMnpZYXBXbV9tSkplYl9JcXdUU0JiclR1eGYxLVpoQjNyV2prOXVUMm1yR0RSb0JXeTF6N1hEUlc4Ql9uRC13Vm41ZFd4c3I0WXpRNkFSYjRDSm9iOHRpMkVWSWZ6SWx3dlNZZ0NLSmpzRU4xaFBTdVc4Vmpob3dFMS1FaUxSR3VWMWVPRWNTcGhYVEhfbld6aGZ6UTZSSXRickt3NTdKakVNZw?oc=5
+
+E2E Networks, Hitachi Energy India, other AI-related stocks fall up to 4% on renewed fears of AI funding Moneycontrol.com
+
+### 3. Japanese Stocks Slump Amid Global Tech Selloff, AI Financing Concerns; Oil Falls - Moomoo
+
+- Source: Moomoo
+- Published: 2026-12-11T08:15:11+00:00
 - Themes: AI / tech risk, market selling, macro / flows
-- Score: 9
-- Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNDZTQ2M2dmJhdXlDSGZqTDZwWVdJWUdDMU9fempSREcxNUs4NmlTdzVmNi1NcGRXci1mS2dDUDI4dzlrXzF4REpiSkNhY2E3djRfNkx0ZFAzM3B4YlExcFRVTXFuR1M5V1ZEMzlucG5rN0FWMXhOc3FGQUx2MTAtcHhyR0Z5b0xUc1Z6LTlqclZyTGtYMnNDUnNET2h6YjAyTU8tTnF4ZUJhZFBPX0l5RUxPZi12c1YwRjRMSFZWeWrSAcYBQVVfeXFMTmY3clA2LVVDRGZPeE9QRDJJaVlUa0ZZM2REaTZ0T2NUNVJnakE4bHUtcFNIZXVKVVRtS0w1ZHRIdjlBZk5NSEZTa1pidWNkYnhtUGh0MEFxdzM1TDhrNzVEaEZRRVM3OHh5YVYtb1JoUWM1cjE3c0FFcm9mZUwtbTN2NkNWLUlEYWFETGtjenFlTzlpUm1CR0FuSlNMc3Q5Y2d3Mm5rNGJlZ29Uc2pKOS1XdWNxSmpVR1ZXQWF2cWg2NGxja05B?oc=5
+- Score: 10
+- Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxOeUJ2Sm5uSVFHb20xdUFPRDNBVDdzZ2ZjN1NwbTdTYjlwV29aN2NucGs2TmlLX2xVTTlBREhsd254UzR4YmJFTkNqbXhjMl9DRHBQaUhPSzFSa3o2ZWVhTEdWeEMtUjhaNVQteXlkLXBSZUhSTGQ5cW1meHg3eEpiVkdzNkQxQ0pQcUdVd0xYc1hFMkk1cVIxRWxtRXFwVUhaNWg1VmR1YjQ2SkxUdDQteFZn?oc=5
 
-S&P falls 1.5%, Nvidia slips 4% as Fed bets, AI jitters rattle Wall Street Moneycontrol.com
+Japanese Stocks Slump Amid Global Tech Selloff, AI Financing Concerns; Oil Falls Moomoo
 
-### 4. Closing Bell: Sensex falls 673 points, Nifty drops below 25,750 - Why did stock market fall today? - Zee Business
-
-- Source: Zee Business
-- Published: 2026-12-10T10:13:04+00:00
-- Themes: market selling, India market
-- Score: 9
-- Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxQWEptN29tc2FXQ3ppd3VwZGdGWXM0bEFfZFQyVlpqLUFxTERYdVFvUmQ2cEhyWFIxNkJiYy1TcmloaVRiV0FWLXVsM3JrU1J0VmRSbjAzczZXOUF0RTVaa1gzX3dtTUdybUEycGJlY2p0LS1lZ1dQcVdBWG45SjBjY0Z1NUY1NEM4TFlXUTFiRVVhai1wNmxKTTZZYzhpR2xhTUtoVkR0VVBHZVhPSGpMN052Z3BVX05lM1BmU2k5QXFWZGRFT293T3hZaw?oc=5
-
-Closing Bell: Sensex falls 673 points, Nifty drops below 25,750 - Why did stock market fall today? Zee Business
-
-### 5. AMFI November 2026: Equity Mutual Fund Inflows Fall 79%, Silver ETF Investments Rise 200% - Dalal Street Investment Journal
-
-- Source: Dalal Street Investment Journal
-- Published: 2026-12-10T06:08:21+00:00
-- Themes: market selling, India market
-- Score: 9
-- Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxOSDEzdmoyU2czZTJpa3pNckJ2WjlEYWl3b05Zc2QyejhRU0t2bG94OTZpbmZ5UWUxNXdwODgyb3NobG95djctZVMtbUZVdXVYT1ZNMEs4SkVLZXI4VmlMZzN0aUZZbGxYSE1EZ1AwUV8xOTFHQVFCYWZhM0Y1QVdpUHdxTGVQa0tSTUIwSFMtWW9STUF1SW1ta01lRVhKT0RzMnhvLWJXVlp2Z3gzejVLRVJVN1M1a2lXMmZiWDE1RXpwOUdCZ3I1WHkwSXBaR28?oc=5
-
-AMFI November 2026: Equity Mutual Fund Inflows Fall 79%, Silver ETF Investments Rise 200% Dalal Street Investment Journal
-
-### 6. Lasertec Drops 3.63% in Tokyo Chip Selloff as Nvidia Filing Worries Weigh - JournalArta
-
-- Source: JournalArta
-- Published: 2026-12-09T19:06:58+00:00
-- Themes: AI / tech risk, market selling
-- Score: 9
-- Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxQNERDMF9QRlNtSFFYbkhmdDU1R1lYbG0tYi1MQ1ZvX0FjY3diRnk5RlNwQ2pfYkZHdHNlalBmdlRndDZibndNcUpJX3BFdjdlVW5RMEQ3TUJrbHFMOUJvWDh0ZjYycWhqZzRlb1I2cmFJQk95RHhuUTNMQk9IbEFFN2tBWXN2Rk5QZWpNaTcyN1VmUjBLMG5YeUNlNUY5cmhkcnVvZTBraTdsYlVkM2RTXw?oc=5
-
-Lasertec Drops 3.63% in Tokyo Chip Selloff as Nvidia Filing Worries Weigh JournalArta
-
-### 7. Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap - Bloomberg
-
-- Source: Bloomberg
-- Published: 2026-12-10T18:37:33+00:00
-- Themes: AI / tech risk, market selling, macro / flows
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5
-
-Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap Bloomberg
-
-### 8. European stocks fall 1.2% at the close as SAP drops and NCC sinks 25% - MLQ.ai
-
-- Source: MLQ.ai
-- Published: 2026-12-10T17:26:15+00:00
-- Themes: AI / tech risk, market selling
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxNWjMtLVdLUUpxMERQclpsTWszMVNPMmVSb2JCMFpzcWlDd2c5cGlWU3B5TU1LZEZzcmFQVUJGZm5yYXNsVnlaZlhKaDB2ckRpc0t2bXVoNm9uWmhGdVktSkZWbW9BZUktdWRPVm1jVTVCZ1l2LWJTdlhONXpjV0xtdkpYVno0aXdrd3JZVzRWWVE?oc=5
-
-European stocks fall 1.2% at the close as SAP drops and NCC sinks 25% MLQ.ai
-
-### 9. Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide - INDIA New England News
-
-- Source: INDIA New England News
-- Published: 2026-12-10T16:10:47+00:00
-- Themes: market selling, India market
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbno5SVZsWVJMaW5ON0NXN3R4SzdGOUsyajRqRkFKOEZxTjJTTkk1eFdKd3gxelJmS0R1eVYzbzFyWmJNVFhpR2FvSkEwNkxMT0w3ckhianRobVJWZTVPNWN0Tk9zLUV3ajQyRzhkN0RWc3RqeWZwdGhFMFJ3NFh2dkVFYnVmOWFZcTNINGxFRm9td2NvRFlOM01pcGk2UmtmVW1YTlRBcEg?oc=5
-
-Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide INDIA New England News
-
-### 10. BSE SENSEX Falls 672.68 Points to 83,839.77 as Fed Hike Triggers IT and Reliance Selloff - BBN Times
-
-- Source: BBN Times
-- Published: 2026-12-10T16:09:42+00:00
-- Themes: market selling, India market, macro / flows
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxPbW9ldk01bjB1bDJVWkRoQ09LSHNzeVhZcEpJcmdadjJPRTZkTTlacC1hcmEtNE43UkdzbHkyb1hmWTN3SkpObE5jLXBLczd0ZU5LVVV6d1Q5Z2NzOGhGWGYxQkNGaVo2dVY1WFF0aFdZWXpEOHM0d2M2ZlQtVEszREl2RGRSd3otN1RUM0FMNjVORk9WWlplUmF6c2lOeHR4eE9iYm1JYkVmdXNHYVBPUUtudWpJRUZfQXBUNkJITTdYVFBRcGo4?oc=5
-
-BSE SENSEX Falls 672.68 Points to 83,839.77 as Fed Hike Triggers IT and Reliance Selloff BBN Times
-
-### 11. Fed Hawkishness Triggers Broad Sell-Off; Sensex Tanks 673 Points, Nifty Slips Below 25,750 - The Indian Awaaz
-
-- Source: The Indian Awaaz
-- Published: 2026-12-10T15:51:49+00:00
-- Themes: market selling, India market, macro / flows
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxQOW00a3BqYy1xRUpzWVhyNFNoeldxa3loQl92X2xCT0YwUWUtbVJ1dXhHZkx2Mm1GUzhqX3pRUzlIQm5UMFJJV1dJcWtzM0VBN1JpQ3BBbkUyUU5yeEhyblNMWEt3b2p5eGtkaHpILUN6WVZUMTlqd3FGakYxNU8yQ01OcmJLN0dyMkpPX0NIQjVsNDdGd200QVlLazZqdXRpdnlDWk9aN2I3aWJwdWI1cl9UdGFHdw?oc=5
-
-Fed Hawkishness Triggers Broad Sell-Off; Sensex Tanks 673 Points, Nifty Slips Below 25,750 The Indian Awaaz
-
-### 12. AI Stocks Fall, Oil Bounces Back After ‘Blue Wave’ Drop - EnergyNow.com
-
-- Source: EnergyNow.com
-- Published: 2026-12-10T13:54:31+00:00
-- Themes: AI / tech risk, market selling, macro / flows
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUi1KbklTbFhVZzRMSTVhMnljaUJ0czlDUmhnQUp1WU5KLTRpMjhXc2VQbjM5WHpLMVJ2TzNLVEx3bWNuUEtpVktoOWwyUUhWdTk0a1dqWlloZ1MtYVZlak8wWWpwb1hRM1RXQUNVOFotLTlzZzBmdjNHNElCQWJyb2x4VVl3Umw4Z0Fj?oc=5
-
-AI Stocks Fall, Oil Bounces Back After ‘Blue Wave’ Drop EnergyNow.com
-
-### 13. Sensex drops 673 points, Nifty slips below 25,750 as metal, IT stocks drag - The Hans India
-
-- Source: The Hans India
-- Published: 2026-12-10T11:21:05+00:00
-- Themes: market selling, India market
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRjNDcFk1UldfTHJnOF9EQjJwSHFVMDNvZFZjVGN6U2FoYnQ5WmRCTWZMM2Rmek11OVRUTXE0S214OHNRNnRrdC11VUJoaE5YMDh4ZExRTmJ6dnk1WklpQlZGX1FEdEQxQUUySWR4S1lUM0lWMV9IVnJ3YU9EQXlLUDh1Zmo4NnFFVW9FYXpUdkRhTjNxQWc0QklHVG5iNTc4N1B2R2ZWV0ZCYUY4cXF4dUdxQkd0ckNN0gG-AUFVX3lxTE1TUUlESmV5Vm9kSzU2OEpvUUNFNXBtRktQdEdLX1BOOElxZEVZSHdRckF0QVJ6bk5pcjB3VGw5WmJUbTA1WjEwNWx5VERfazc1QW5OZVRsMWRMQWRROXVEYUl0cUlrWEhVVUFidUZhbXNENVN0Q094Z2lhSXJRZTlLSzBDeVJPTXptOFZqY0ZRYy1PZGlseFpjT21YdUllTnNLMmJPWDFqVDJJajQydTNCM1hqbDBNdGdvMEZGNFE?oc=5
-
-Sensex drops 673 points, Nifty slips below 25,750 as metal, IT stocks drag The Hans India
-
-### 14. Sensex Falls 673 Points, Nifty Sheds 244 Points Amid Broad Sell-Off - Deccan Chronicle
-
-- Source: Deccan Chronicle
-- Published: 2026-12-10T11:02:31+00:00
-- Themes: market selling, India market
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYUk5UzJaT1hCTTU0Sjd0S3MzTi10LUZmRGRySm5aeGdSa0ZKdGhTTHJ4MXJOZkY0TVVHOVREREVBUXg2RTg3SVdxSmZaSzNiaEQ1VkNadm50dFIwZlpLbXNtZE9JazQ1b2R1SlBvU285TTI5a3JRTWZhWHlkQjU3QlZia1FaODZYUlVxdWFma0gybjFNMzhKYnVuamprNzdHUk1oMUdNTnZvODRBVVQyMzF3UEY3eGp2TzJqaGNuX0xidWfSAcgBQVVfeXFMTVBvS2FVOVhRN0x0amVKWUdfLXptLU5acmFJT0lDR2N1TFlWdTNVdTIwUnRoS2JPVURnUFhubDh5eHhFX0t0OXZNalpjWGRlMVdGanlXaFdCQjRJSlF5U19wRnZHdEluM2dTZ2txdTEwNXBvRHc1Zy14LXRmQVFXVlBRTmRfRWhqSHRBV2M3UFdPbWZiRXVLMWtMbm44TEVibXplanVjdFZ0bEM0dS1RSGVxSHFBTkdYeGdwRnlJQUIycXd4TWJtdUg?oc=5
-
-Sensex Falls 673 Points, Nifty Sheds 244 Points Amid Broad Sell-Off Deccan Chronicle
-
-### 15. Closing Bell: Sensex Falls Over 60 Points, Nifty 50 Snap 4-Day Streak as U.S. Fed Rate Outlook Hits Market Sentiment - Dalal Street Investment Journal
-
-- Source: Dalal Street Investment Journal
-- Published: 2026-12-10T10:49:08+00:00
-- Themes: market selling, India market, macro / flows
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZHlxX2VENjJRSmIwY1hCakZLenRBRWdsN2ktNjZzcF9Ec3BzM3V5TGZsZzVVUkFCLXVtVHUzMFJFLTRKd0c1TV9DR0FWb09VTHpTNW8wSG9TX2NWZ3N2UnNmVWM0RHpKUlZUU19ZbkFSakZ3c2lGNlRvWEFrYUJKWWtNeUlNTjhqdHdOakNyaUNtckVDWmg4YjJYM3ZpeUVvUzloM2FYaFFFdFZlSFNiZkpQODZVem9TUHY2ZXJManFrWENxdU5VdXJzTE1CNUU4Q3hsaWJtWmVhM3R0azNaZmk0ZGJnTnZOTk5nNVBDQkNLdTQ?oc=5
-
-Closing Bell: Sensex Falls Over 60 Points, Nifty 50 Snap 4-Day Streak as U.S. Fed Rate Outlook Hits Market Sentiment Dalal Street Investment Journal
-
-### 16. Sensex falls 700 points, Nifty ends below 25,750: IT sector leads the declines - ET Now
-
-- Source: ET Now
-- Published: 2026-12-10T10:39:38+00:00
-- Themes: market selling, India market
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxPT2FMQmxpMWJrbjVDQVc5akhFOEFfX0dzd3hYN0h4TDFaX2prdWo1c2tZRUR5eElQV2tUZVJveVAzWFlCclcwNFAzcHlVME90bWsyOHpuT0NBUzJPLXhkb21IVFF5V0QxZTRMaUpycExvcGY2RTduT2wwdk56SF9UcjVwMmlsTnRTSEYteTdwY2hOWWVyaW05U1JsNUlwU1h4dWdBRkZFX1ktQTlNellpWFBaZmIzZWxpTjdtYVdHeHN5VUF5c2fSAcsBQVVfeXFMTnFEMURhNU5XRkludWxBdklhbFEtd1RsU0Uxd1U4eDNkanF5SU10Ym1tUVlOT09ZbF92YWl0MldRd0RkNmYzNUdmM0pkbzBRTWJKQzl5VkVmakFZMHBsUEI2VGxvOEhSTko2Z3FNMnhVaVRKRkdTX1NSUUZsVmxiYWNZdzNZYkpHdzh6QkxmYWx1U3ZRZTVJV2k1MEVWUGpFeWYyeUlxTVVZSGRIb0NhSC1iSVFDMmJpN1JIcEVzOGc0SWc4bjcxS0xnWVE?oc=5
-
-Sensex falls 700 points, Nifty ends below 25,750: IT sector leads the declines ET Now
-
-### 17. Sensex, Nifty open marginally higher over crude price correction - DD News
-
-- Source: DD News
-- Published: 2026-12-10T10:31:41+00:00
-- Themes: market selling, India market, macro / flows
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxNMkpRbV82bXFMSmU0MkItSVlBQmFiUFI0UHVGOUs0NHVOXzVFNmlnTEhVcWNPS1JtQVBjekZaOXdtZGlfTzFWejQ0RHc5YTc2RzFtQ215dzJ3aS1uNGFJVGNmY0p5TldsTTlBUVJqQTFYZ2NjdEZYV0loVkVXcG8tQnVQaGttQ3ZGWDhZei0xUzBqREE?oc=5
-
-Sensex, Nifty open marginally higher over crude price correction DD News
-
-### 18. Kospi plunges more than 6% below 6,000 as chip selloff and oil fears hit Asian stocks - investingLive
-
-- Source: investingLive
-- Published: 2026-12-10T05:07:54+00:00
-- Themes: AI / tech risk, market selling, macro / flows
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxPR1lZYnJsU29XMEFsVFBrTnFGZ1gydjhoZ2ptWWhkUllfbFVkaUROX0x5UXZEOWRVUF9QQVpXQjkwWkliNTZndXVKNTlMMVl2Rm1pdGQ2czc1R1czWFlNRHBjME5RUUl2c2ZXdlE1YjRGTjVLSVo2OG12QVdHY2dHcVVTUXlGTmtJSlM4TElvQ2RXWlFiczlJRlVneU5qTFV1QnhVWWx4RDNKeU16OGQ3ZHB2ZnJxUXNQQ091ckFOXy0wZ0FUNmZCZnlFSQ?oc=5
-
-Kospi plunges more than 6% below 6,000 as chip selloff and oil fears hit Asian stocks investingLive
-
-### 19. Global AI stocks sink as Nvidia CEO's exit deepens sector selloff - The Standard (HK)
-
-- Source: The Standard (HK)
-- Published: 2026-12-10T05:04:40+00:00
-- Themes: AI / tech risk, market selling
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxPLTNpcWd5RTZXSlV4dFZZNDJPYW1iQUE5LUlKdS1JRW0tMUpTRlBnTWVCelRpSmNBMlZGelNHVHlSM0lEMEpZYmV6VVBGY04xY18zOVd0OGJDZHdlbngzdmpfaXdTanBNMWMtLVJNbDhrenROUFRIN3VIMjFrdHY1NmdWU2J2RGVCR085SWEydy04YjVyUUlkMWM2U0hOeWVRSHZMSTBtMjFrbG9qeGwxcXpFVGUxeTBaS3c?oc=5
-
-Global AI stocks sink as Nvidia CEO's exit deepens sector selloff The Standard (HK)
-
-### 20. Temasek treats tech selloff as a chance to buy more AI - PRESS Insider
-
-- Source: PRESS Insider
-- Published: 2026-12-10T04:55:00+00:00
-- Themes: AI / tech risk, market selling
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVNOVVhlUmR5MmoyWlIxRmxwZzhheTFWSFFkLTBoMDc4MHBSRG9uQ3dLN1p0TkgwWGtCYWJrTXg2aWF5Y0h1c0dtMmFBaXN5aHFHOXcwRHlmUFE0R1NYR3JnX1NGQTFrbEwxRHBHLWJTcHZsTVFqeWFvRnM2M3EwODNBT0lIbHlieGVj?oc=5
-
-Temasek treats tech selloff as a chance to buy more AI PRESS Insider
-
-### 21. Watch Stocks Fall on AI Financing Jitters, Threat of More Fed Rate Hikes - Bloomberg
-
-- Source: Bloomberg
-- Published: 2026-12-10T00:00:00+00:00
-- Themes: AI / tech risk, market selling, macro / flows
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxOTURHVGh0bGZyRzg0Ukc2YVdUeDdNbHZ0VmlPNHRleTJfMWhxbWVCUnEtUVIyd0piSjNzX3VBeXhvX08xT3JJSERZM05GRVZyWW9wTkxLUW0yYnRTUW85Q0RzZVlKTkpIdVVUZUZoTDV5U29vN3Z4cU9SSU9SWVFJQnE3RC1SdnRzWkNuSW03MVpKMW05?oc=5
-
-Watch Stocks Fall on AI Financing Jitters, Threat of More Fed Rate Hikes Bloomberg
-
-### 22. Broadcom Beats Q4 Earnings Amid AI Infrastructure Selloff - The Tech Buzz
-
-- Source: The Tech Buzz
-- Published: 2026-12-09T21:32:47+00:00
-- Themes: AI / tech risk, market selling, macro / flows
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTRTQVllcUhra3VnZnVUY3RBUWhmUnRFZzZMRlNSQmh0c1B4MnREVXllZ0htblZTN2NCNkQ1M2RiLU1zVm9SYjJQNnFMUUlTSWNFeFRpNllDdm1rTThPWWVWV0FBQjNWaW9lYUxmbUtURXFxamUxZkJCQ080TUZKcGtZTUZXVC0zZEJDNlNEWFlQdF9Z?oc=5
-
-Broadcom Beats Q4 Earnings Amid AI Infrastructure Selloff The Tech Buzz
-
-### 23. Intel Slides 5% as Chip Stocks Extend Their Selloff, Leaving It Down 10% for the Week but Still Up 48% This Year - The Globe and Mail
-
-- Source: The Globe and Mail
-- Published: 2026-12-10T18:14:50+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMingJBVV95cUxQZVB4bHZlSDdIek1pVWRqcWU3MFN2U2o3bjZBQVoyMkRXcGpRY1pjbUd2YWJTSDhMcVZ5N0tsbUVzN0x3cFFKNU1CY1NEcjR0cldLYkVQSjA2QXVtTGdMODF3R1RLWDhFWnZ2aTBJWHhlVVNFMS1rZmFUVEFYQXh0c0NiaHMtckE3MGF2QWVPSERfUlJSWU92VzlPTUhoODFfN2R1UWx1N3JRYlZpTnNucjF5dWVfTmpxVVZYejhnSy1nRS1QMGNZNFJQcXI3c3Q4VUFObzBZZGVGRVBISkhsdFkwSW56WTVGOHl0ZkZjTTlDREVGal9vR2NqRExFc3BQdkptSzdxQTVyYXctaUNVNTJWODhRU1hUVGZNWThR?oc=5
-
-Intel Slides 5% as Chip Stocks Extend Their Selloff, Leaving It Down 10% for the Week but Still Up 48% This Year The Globe and Mail
-
-### 24. Intel Slides 5% as Chip Stocks Extend Their Selloff, Leaving It Down 10% for the Week but Still Up 48% This Year - 24/7 Wall St.
-
-- Source: 24/7 Wall St.
-- Published: 2026-12-10T18:05:00+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYjlXeVloaWlVcjNjbnpkdlZ4dHE2OTdlaUlkbmUyRW1iUF9QT0doc09HdU5rV0cxRU1WUk0yOXVEZ2RmTy1NaHZrWlpkczNOX2d6RHptaW1GUlRfdGdfQkRjT21wYmpReEk2dmhNUkFPVjdzeVlOdTQxWndydUVwa0sxRTQ3UWZtXzZBcl9aWTlKV044VlFuS2JldkFQWlA4U1AyVFlJWEQ4am0tVzg2V0NTaExuTE5FSGJrODYyWndvOXdhQkxoV1FzU2RXYkQ5ajdGUjg2aHVDX0M1VDNxaVF3SG1GYTA?oc=5
-
-Intel Slides 5% as Chip Stocks Extend Their Selloff, Leaving It Down 10% for the Week but Still Up 48% This Year 24/7 Wall St.
-
-### 25. Neocloud Stocks Fall as Nscale Data-Center Delay Fuels AI Financing Worries - marketscreener.com
+### 4. Japanese Stocks Slump Amid Global Tech Selloff, AI Financing Concerns; Oil Falls - marketscreener.com
 
 - Source: marketscreener.com
-- Published: 2026-12-10T17:14:18+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxQd19xZ0ptWUk1bFlyWGxHV3FQdVREZ091YjZna2xpUk9zd1kxU3hIY0h5ODdSNnRiZkt0QzZnWXMxTUI0ajFSbDBEeUh3N3BMQ1BDR0FYdGluOEt1ckJvbXo5eW16aEFKN2hZNHhXazBCZktwWVotTnUyUWtmb01fNGFqUFhCQU1uc3NZMmlVckJ1SnQtcUlWTGdCSWVwTTRnYWFKUWJhald5NFlZLUh4blhHRllGYy1wUnpkeGliWFB6NWc5bDcw?oc=5
+- Published: 2026-12-11T07:41:21+00:00
+- Themes: AI / tech risk, market selling, macro / flows
+- Score: 10
+- Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxPQlVxTmlqRTItQldhTXg1ZEh6T1RXTklDTzh0Tmlobmo0Yi1TY2hNa2U3dVRQaVh4OGx2cmdkNUVnODNGQktFN2U1S2FqN0hJT3ZsWXphUFQzT096clZOT1c0S2NMOGF1ZTlfTWYwelk5c2tIb0xYRHpwOVJ3Tk1iRWs2RjNJXzhaY1VPOHdrUG5uMEtKWFFoN0VLLVBDUW5Hd3BDTGZ0NHFsVS1oSGpERFFtZTk2RGFQVW04cU9hMXdsMjl0WWZkSnAwUQ?oc=5
 
-Neocloud Stocks Fall as Nscale Data-Center Delay Fuels AI Financing Worries marketscreener.com
+Japanese Stocks Slump Amid Global Tech Selloff, AI Financing Concerns; Oil Falls marketscreener.com
 
-### 26. The AI selloff may be hiding a much bigger market problem - شبكة تواصل الإخبارية
+### 5. Dow Jones futures fall as Fed rate outlook, AI sustainability fears trigger tech selloff - www.tmgm.com
 
-- Source: شبكة تواصل الإخبارية
-- Published: 2026-12-10T17:08:07+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oTGFoSU9YTXN5TUpTellpOWpJUzRNME1pUkJGdG1laWdJUzk3bm1RdF84amRyVWtObnN2dE1ZNlZCRDV0T3pNd0ltOTAyZVZsR1hj?oc=5
+- Source: www.tmgm.com
+- Published: 2026-12-11T07:29:03+00:00
+- Themes: AI / tech risk, market selling, macro / flows
+- Score: 10
+- Link: https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWDdhel81V0Vyb182VmR3RDJ2a0lteVd0a0c2Z0ZfRXU3ZDU1WFhHSlRjNGhBazU3TmV5TkdJU0M5SXVtdnFDSnZkM3VBaXpyTkJGMFRzZzdpbEFDZmJYdjlDcGNPcGxwN0R2MmtnNDlWTHhXSnpkbm5xakdvTXV4akVzaURuUTI3SUp5NUk0dWR6WjhYTFJHNmdBM2VWRVg1NWluRGxfYVdyY1V6WjU1OHZHQW9vVDdnUkhvbndXcWtGSUNoQmFfRnpBU2VEWXRXOW1YX3VCUkJ2a2ZKN05aMDJiMF9EUGVaUFphZA?oc=5
 
-The AI selloff may be hiding a much bigger market problem شبكة تواصل الإخبارية
+Dow Jones futures fall as Fed rate outlook, AI sustainability fears trigger tech selloff www.tmgm.com
 
-### 27. Applied Optoelectronics Sinks 14% in a Week in the AI Selloff. Its Hyperscaler Deals Are Take-or-Pay. Time to Buy? - TIKR.com
+### 6. Dow Jones futures fall as Fed rate outlook, AI sustainability fears trigger tech selloff - FXStreet
 
-- Source: TIKR.com
-- Published: 2026-12-10T16:31:54+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcWltMkJkbjBrN0pUVEQxR0FTTEVZUEI2T3R5bUMtSEFxUFQ3Mm5aWkdmd3NrOG84emJ1OHNWTW42M0VPN09LRFcwUktrNW9XbTdZV2g5VE5UVFh3VkRiS1daTHMxeU50ZkRTSk5RLW9VV0p2MUtlYXptYUJoZGFqWEtPNmNGeTQ5MnFWOEJpblQ0UWNlZkJRWjhONVR4YzgtdjVZRThSYks5MERuUnlIZVZsaGNESlRuMnV5a2ZUUnY2Y2NaSXo0eE55VlNoOGZWa0xFTGxYaUNEWGlBN3lRTGs3dW5vWlk3X1Q5cU9jMUZQN0Y0aEZiRzMyWlB3WGNtUjBieG5ybVI?oc=5
+- Source: FXStreet
+- Published: 2026-12-11T07:22:32+00:00
+- Themes: AI / tech risk, market selling, macro / flows
+- Score: 10
+- Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxOQm1EOC1xdUZGMmp6TXAyVWRTVnJtdTdSM0hUZDF4YWNWeHNTWDEwMEVVS1ZrQXhsRTZqMGlSZkFmOUdNdkRCZVB3N0F2VUlGTGx2S0ZqOGk2N0lYRGpwanAwSFM3Um1DMGxyS2xhbzhLWEtKX0Y1QmtYX0VxVnZyOWZ4NUcxLXh2VWpzUmJtS0hqNnI1SV9maHdrdG9TUzd0bDB4SC1RMllURVFFaVU1cllvQ1BKNFJib3NUdWZFa3BqVHNhTXlBbjd3?oc=5
 
-Applied Optoelectronics Sinks 14% in a Week in the AI Selloff. Its Hyperscaler Deals Are Take-or-Pay. Time to Buy? TIKR.com
+Dow Jones futures fall as Fed rate outlook, AI sustainability fears trigger tech selloff FXStreet
 
-### 28. Nifty falls nearly 1% as IT slump and Reliance drop follow Fed rate hike - FlipItMoney
+### 7. Inflows in equity mutual funds fall 80% despite Nifty surge as investors book profits - Telegraph India
 
-- Source: FlipItMoney
-- Published: 2026-12-10T16:24:21+00:00
+- Source: Telegraph India
+- Published: 2026-12-10T23:43:34+00:00
+- Themes: market selling, India market
+- Score: 10
+- Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZWI5MEozWU9jcjVGa3l0cUhRUjZFSldQLVJJX0tWcjkxZ19Gbmt6TE4yX3dsbThST0ZJNzRpbWFMdENFOUFUS2M2b2ZGdEhtUlJlcWRIMlhtSU9aVkMzOGxpcjBhQk5lYkdRVUdYTGEtbC1kb25tZW9VNnVZYlNyUnBabGlhVTFLbzZnUEoxd3E4YjJlNjNhRWFHR1JndHFUd0wxek9XaE9jaThta05xTFY5U3RHUU16bHBNWE5RR19lVzQtYS1EVlhNVzY0S21KZGNuYlE4eETSAd4BQVVfeXFMTnlfWlgwZTBabHhvMXBwOGJ3Vm1XS01LRHF6N2RENW00SFR5ZG1PRVNQM0ZGNkh3Mnk3UDlzcUc5VzVKQ2VLYlJreWhHTmFxQWZ0UlNWZzlCb0lsZ3U2Ri1YS1M3MWc1MWc5NFZOQ04yVjM2aEJlekRDbm1XYzdQakFiSFhMMjBtVk5kZ2VpM3YyRThFNm1aVXdMS3NpOVBCODdYZm13cWlZU3N0QnMwOW5XSUN4Wm04S1JOZXdROGNvYXFVRkxaZzRTRWJLVjhtZnNKTVZwcklQQ2dxTUx3?oc=5
+
+Inflows in equity mutual funds fall 80% despite Nifty surge as investors book profits Telegraph India
+
+### 8. Wall Street rebounds Friday as falling oil offsets AI-selloff fears, Fed jitters - CEO Economy
+
+- Source: CEO Economy
+- Published: 2026-12-11T19:27:11+00:00
+- Themes: AI / tech risk, market selling, macro / flows
+- Score: 9
+- Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxOejU5VGo2WV9jalYwUGY3SVEwejUwMks2bHVjUGJXVFJBRHBNaC1wQS1JTFBrSlhyVWFOdm1ITEJSMjNiLW0yalowOUlCSzFKbnZES0ZaSUt0WW1RSXZTdklOOFI1LUhJNlN6VUNFcXhBX0xZZ2xfb242dTZtVkZjdDRDNW1NSkZNYVYwQmktZXhGU3o2a2NWTVkyanBORThUelJv?oc=5
+
+Wall Street rebounds Friday as falling oil offsets AI-selloff fears, Fed jitters CEO Economy
+
+### 9. Nifty Snaps Four-Day Rally After Fed Hike: Sensex Falls 673 Points - Kalkine India
+
+- Source: Kalkine India
+- Published: 2026-12-11T11:08:00+00:00
 - Themes: market selling, India market, macro / flows
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxOVWZOaHg0eFRYX2w1WlNTbFVZbERpV0oxZ0J1alJESUtOVkZjXzJOSEI1VzZNczFxMFF5LUpzclRVdFlBSmdGeTFsZTFKWWc0Ry02c04xR2NWQWl1dEp0VTg5SFQ5dUtkQTEwX1Vrd0RLVUZsM2FQb096WGhkeS1vTXpBMS1ScndVdFZrOFhndUtUQUhkSi1oWGpKWW9DZDg?oc=5
+- Score: 9
+- Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTHVuQVhfdFlZVjJjZ25jbTNfX3g3TklKdEJRc014QmFxZTkzdVh0amJWYlRBamV6NkloOHZ5enVMMFROZjljU05oYWx0ZzZYa1hXeTRJVU9nUWJaMURMaGk1bVJJMXdkRnRJWGxGc0hJcEQxczZMY09jX2xmd29hMzM1clNoVzZLRkNzSXEzVWRWaVRxcHNwalpMM2I2LU9qV2sydDZFcVBHZXMwRWV1YnZsSmNDaUlsaWh1V25vQ1FFdDZSNFc5eVlFYlNYbHY0ZFljazV1ZUFqbVk?oc=5
 
-Nifty falls nearly 1% as IT slump and Reliance drop follow Fed rate hike FlipItMoney
+Nifty Snaps Four-Day Rally After Fed Hike: Sensex Falls 673 Points Kalkine India
 
-### 29. US Stocks Fall as AI Debt Fears Rattle Wall Street - cwibc.co.id
+### 10. Sensex Falls 87 Points, Nifty 50 Below 25,700; Midcap and Smallcap Indices Decline - Dalal Street Investment Journal
 
-- Source: cwibc.co.id
-- Published: 2026-12-10T16:15:42+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqTDRwZlJBdGJlUzcxWF9iOGRXeGNUbU9yaFRrdC1JeklrSkFCVDdXV2xvQU4zSm1jSGlLSXYzMmJVbDA5bnFWVERvR0c4eXRyek1FQzNKMzRtS2xVOVpz?oc=5
+- Source: Dalal Street Investment Journal
+- Published: 2026-12-11T07:33:43+00:00
+- Themes: market selling, India market
+- Score: 9
+- Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNYU9KLXA3VGFRVjQwQXhlbUU3RG9kWDB3UVhod3dBX1FsV190Y0xLbGJ5OEE2X1hkWGxFLWVjUE42SHMxMENRalVvX1g0blJVd1dKS2g2VEVwaThjczdUNllQTXdaNl9BMFZQU0UxUzFSOTRjWWl2VG0zUERndm1DLUQ2NnFlNmkwWjI1ZFFGTFIxeGVCaVUtQ0JhQ1ZMSEYxMHJGSHl2eE5ra1M2aDc0VWJQX1ZFeWMtX2NJS2lyX1k2T1lEV2dJ?oc=5
 
-US Stocks Fall as AI Debt Fears Rattle Wall Street cwibc.co.id
+Sensex Falls 87 Points, Nifty 50 Below 25,700; Midcap and Smallcap Indices Decline Dalal Street Investment Journal
 
-### 30. US stocks fall as inflation and AI investment concerns weigh on markets - Chosunbiz
+### 11. Stock Market Today: Sensex falls 292 points, Nifty drops 129 at open as US inflation fears and global sell-off hit markets - News24Online
 
-- Source: Chosunbiz
-- Published: 2026-12-10T15:53:00+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEZrVlRZaVJ2YU4tZngyNUROdktEeUpZaWxiZnlHckxzWHY3TmZLZGxNRmlDd1hNaVVCbDBRLURxSkswdmFTdTdLbG5GdHhUSGdiV0p6MDQ2X1ZRM3dFX1dBeTVTc0lLdzA1SmxVUFdQWmd2ZEdDMDJSY2xBRGZPQ2x1SkJGX05G0gGcAUFVX3lxTE50aTdyR3Jwb19nMnMtT2RCLXVRXzN0Z0FXRXdwdTVJU3phUFdnY2pjQkNIOHpEVktTNHNORk11RE03MXFLTFR5WTE5MF9tZVlZRFhkNjdVU1lzTURBTFNSZndwMmpYb29ia3cyUjBhdElMbW9PNlF3cmk5TEV0bDl5cXZTWTVLX2FkRDBEOGdnbjF5MDBKU1lBNjN5RA?oc=5
+- Source: News24Online
+- Published: 2026-12-11T04:47:19+00:00
+- Themes: market selling, India market
+- Score: 9
+- Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxObnhjMEctUWQxbHhfc2dmN0R4eHdCdmtYVFZvRGNERmpMNWpFdUNLWDR6WWpwdGlpOU9ybG82ZFA3RlowRnVScmhUR1kwZkxIYzR6V25LeFdLaVVoVjFOazI1S2ZpcVhmMkpaR2RLNmZMRnhvSzU4QTcxc2RJWDJpbHJCQTFUdW94RDQwRkxMRUQ4cWZmWWVPTjVwZXl3cUlPdGY0VTczMnloX1ZqeUJ5aThKamRlY3RwRnVGbGpKcjhtMTRpQUstYjktTkkwbHBDM2FiaEEyaHZEVWfSAd8BQVVfeXFMUEJ6RDljd3MwZnlhWFpUZE1xeFdEYWxzdm5qQjFkZXR1emJ4T0hZRml0ZFVDM3VhaExQelo0MkV3X2dUUzJHOGZpeDYwa3k4czJ3V2hZUzJKbEVlSmlFeXBzMl94Y3JTeEYtUzQ5MEo1SjI0ckRNNUtDYndlLThEanNXMkxxRFN4RDRBTlV6ZHEwSG5kekNGazNoOWJTUG56Q1lCbC1YQWZqSWJsQndnVDNTWFdHTjlkVU9MLVlKMGZIa0xrRFpwNHZRMy1mSkhmN05FUDIzdlFOLWJ2a3lsQQ?oc=5
 
-US stocks fall as inflation and AI investment concerns weigh on markets Chosunbiz
+Stock Market Today: Sensex falls 292 points, Nifty drops 129 at open as US inflation fears and global sell-off hit markets News24Online
 
-### 31. Rivian Rises 3% After AI Day Selloff as Needham Sees a “Durable Competitive Advantage” - TIKR.com
+### 12. Inflows in equity mutual funds fall 80% despite Nifty surge as investors book profits - Dailyhunt
 
-- Source: TIKR.com
-- Published: 2026-12-10T15:31:42+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxQREE1dWZlNGtidENwZFFKcGVIeG8zN3RRQXp1TXQ5Zk93azRvWU8wOGxGM1hWaF9DUTVzc1hfQTVTMzF1UVE4bWFyZ1lsYnZGNHh4Sy1weHo2dHM0NFRFY3NFSDZ1WjUxMHdIMjhTMXlfNVRqdE9EV3JGQUJuTGQzaWE2Q2xQVFhpeDlSeWhVRE5aME1CeGtjM1l1cU1vZ1paWm53T2U3TDVhY0hrcUkyWUllTFlNV01lMzJYRkR0cHlQTVV0WXZkNUowV3N5VkpIc0wwSUZ2cjBzcmQ5cnZEazVVTTI?oc=5
+- Source: Dailyhunt
+- Published: 2026-12-11T00:42:40+00:00
+- Themes: market selling, India market
+- Score: 9
+- Link: https://news.google.com/rss/articles/CBMigwJBVV95cUxOd0Y4V2RXaGtsOVNCclZJX2IyVnNhWnFjN25vY0w5T2JWaHA0Nnllc3RKVUhZMnM1UmN1MU5JRXh4Q3NYdXdoLVlDQTZPMUppVFVMa0lhOXphYm1oZkJOTXRoSWZRSjFTQWNfTHhVelRmbmU0alJzcmFCZjU1NzN4cW9VNGs4RXBLMHRjM3p6Vk91Y3l5TG54ZldRd3g0MXVoUXNpVlhxM2tYeF8wdTNScGpCUXpOZUp1YXRoaWM3VGpQZ3Z6TVFRVjN5cVR4cEFnNUtrS19FaWpzajduXzREVDYyY1NfM19Ec1BvWVNWaGE1YTdENW9Xajk5bG9McmRWQU1r?oc=5
 
-Rivian Rises 3% After AI Day Selloff as Needham Sees a “Durable Competitive Advantage” TIKR.com
+Inflows in equity mutual funds fall 80% despite Nifty surge as investors book profits Dailyhunt
 
-### 32. ‘The Guy Bummed Me Out’: Jim Cramer Opens Up as Nvidia Stock’s Selloff Deepens - TipRanks
-
-- Source: TipRanks
-- Published: 2026-12-10T15:23:08+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxNMmxwcExsYW5SakZ3VERTVkl4VUpWdnhzb2J2Z2c4UC1idkxubTkyelFLM1U0NTFGM0VqSmNCMERxZWtTOHFQbVhGcHdoT1lMNUdwYk4xczZMeGJfYlFRN2Q5ZmhOcXNEUmdRRVNtRjFHaV96a2xkZVFBTldBMVhlSWRkR2EyRGRSZ3JaYkc3WFU5MGotSm9GLU9QUk4tRVVOdFdHblJ4WklpbWZ6T3hqZk9R?oc=5
-
-‘The Guy Bummed Me Out’: Jim Cramer Opens Up as Nvidia Stock’s Selloff Deepens TipRanks
-
-### 33. Stocks Fall on AI Funding Concerns - Barchart.com
-
-- Source: Barchart.com
-- Published: 2026-12-10T15:17:06+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxQV2pGMm1UeVl5QUFjX1NCU0lNdmRZUGUyV1JqZVRWZ0xZRm4xZC1hOEFyaEhPdjdaMk9LSmw4TkdBMDJxb3VidUYxaVcxZEltalVoOGJOcmhVc3JlckN1US1UTkthUnFiaGFBUEo3X0Jtc0pnVmo4X3Rtb3MtVC01Y0J0cXU?oc=5
-
-Stocks Fall on AI Funding Concerns Barchart.com
-
-### 34. UK banks 'cut AI exposure' as correction fears grow, says PRA chief - FStech
-
-- Source: FStech
-- Published: 2026-12-10T15:07:48+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOal91MEFlWDYzZ0pBVUNwcDB3MHBhYUhOdU42TEV1NUx3VWc3Nk1CUVVHWEk2Rmp0dldmc081VjZQX1FhNWZsNm8zQm5xS3dRZkRTTk0tTTBYSzgyMWtxLTM5RFRBT09QbVNLZGJITkRPRjVYRmo1LUdhX092bVlJdUVvaUVUSnVzT3VEay1JdlJ5ZGZKbDJ2cXBEcEJVZw?oc=5
-
-UK banks 'cut AI exposure' as correction fears grow, says PRA chief FStech
-
-### 35. IT selloff, Reliance decline drag Nifty nearly 1% lower after Fed rate hike - Business Standard
-
-- Source: Business Standard
-- Published: 2026-12-10T13:10:24+00:00
-- Themes: market selling, India market, macro / flows
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOFJnZzVoR3B0cm1tLS1vUXpXNmhBNEU5TDcxZE9pX01kcjU4azB3RWthekVpazUwTkJKWlVVeG5XWDFQcGE2QzE1M2ZpZVZUc0lTVmI0TnBRMjg0dnEyY0V6VTdXN0hzd1VjU2dYbkg5MkJERm85NHF3UGpkaHRfYW5QdlBxZE9zVEE4UDhBZHlNYmU0Q3FlczVSb3UzVWdSMHdUTGxiUC1LSnJYQ3dLOTdVeDMtaTAtM1lKUmw4UE9NRWJ6NGNyajBWMUFqWXRrYVgzallYMNIB3AFBVV95cUxOOFcxckVHbzlXNTFQb3NDOTZ6NEZET3ZpSVhWUGN1dlRKbVowWmVReldVSnFjLWY2Z1AwSXZGZXZpM2pyVW1EU215TFg2UXhvTEQ5dWlkSzVCckozVzE5djRFVm1BdU1OV3k1ZlR4RnRNR2lRUGE5ZjE0aXhDTDQxMmJHVU12V1pQTldnZkRkWnYyaUJ6dFlOVVhfVVZJNmlVNHFfOEVxOWtqcHpKT2xUei11VDJ0czJwaE9RcDVWRmZmOUJTZ2xMUlVMS2c3MFNUNF9udkRXamY3Q3BE?oc=5
-
-IT selloff, Reliance decline drag Nifty nearly 1% lower after Fed rate hike Business Standard
-
-### 36. Tech Stocks May Rebound Before Another 2027 Selloff, Warns BCA's Peter Berezin — AI CapEx Bust Risks Trigger Four ‘Deadly 9s’ - TradingView
+### 13. AMD Stocks Fall 6.94% as a Paused $45 Billion AI Campus Hits Chip Demand - TradingView
 
 - Source: TradingView
-- Published: 2026-12-10T13:04:42+00:00
+- Published: 2026-12-11T17:27:56+00:00
 - Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbXd2MktZNjd4djU1OVRKU1FkUVVJcjc4WjRzZ0Z5emZBWlRKYnRGZEJoT2wyWVA1WWdhQ0tDNDljUVBLWERtcGtYMFl5WHVrc2lxc1EtNk5SNE1WeTNDSVFFOW55RUo2cVVXdGRHV1dtdmk3U0pVUzZLVFhJS1NyWHd6MThGSklJTzhPR3dUS3Z1d2hPcTl3cDc5M09SNEs2a2Q4MEFLb0taWG1PSjNGa3ZGNi1kNy1xMGJ4SzdqYTVCM01hNEdQYk1uV01DcG5CVFhqR3dMdC1kRFB5dWxoYW80VTYzNGF2ZHZ5NGhVNnR2TmJFc2hCMEl2eF9EMFV5RXc3SWN2aUdlNjQ?oc=5
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxPdkJha0JuY3U5N1dBX1pVUzZfYWRIcDhRcUJFRDZPR1dLMlJSVVJONlJwMEVmM3dqMl9ZaEc5UjJGaXluY0tadTd3ck1rWGZSUlBmcmVOS3JBaFlZZ2psWm1hc2pOLXU5c2RnSGx2ZTg4WkVWbTBZbzg5dm1IMEs1NnctVC1ybWJDb3JCeFA5ZDZ6THhrU2Vkclp4a0toa3g4bDZwbkpqZE53eGdwUi02QkQtcEdnZjNzMkJRbGhUVnpLZHV5dXdyTlhR?oc=5
 
-Tech Stocks May Rebound Before Another 2027 Selloff, Warns BCA's Peter Berezin — AI CapEx Bust Risks Trigger Four ‘Deadly 9s’ TradingView
+AMD Stocks Fall 6.94% as a Paused $45 Billion AI Campus Hits Chip Demand TradingView
 
-### 37. Tech Stocks May Rebound Before Another 2027 Selloff, Warns BCA's Peter Berezin — AI CapEx Bust Risks Trig - Benzinga
+### 14. Super Micro Is Down 14% in a Week on the AI Selloff and China Chip Probes. Time to Load Up? - Yahoo Finance
+
+- Source: Yahoo Finance
+- Published: 2026-12-11T17:08:21+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1VudnVlMFRERGp4STh2VlZHUmZ5U1cyY20tcklSUnVoTkYtUDRhU0dSWS00alYtM3FKY2pOVTBmRW9Gb09ibk5kcFJUR1NSTjFYcVNQc3VLNHNMb2YxaTJONFVuTG9BUjBrR2xsMmZKd0M4M2lEY2FNVkk2RDhzaHE0MmtRNDVIekNUUzdKaGg4cDQ?oc=5
+
+Super Micro Is Down 14% in a Week on the AI Selloff and China Chip Probes. Time to Load Up? Yahoo Finance
+
+### 15. AI financing fears, Nvidia scrutiny contribute to market selloff: Reuters - Crypto Briefing
+
+- Source: Crypto Briefing
+- Published: 2026-12-11T15:34:35+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWJXdkFpLW5XQ2lqUjlOMjBCWDRpcXZtaFYtNHVxREZsaDQ0dWE2VG93YlVDaHQ4QUJteUNEN3UyaDdOb0RiWTk2QTI0cVNaN3RtbTFDaHlUdE5uMElYaGo2aWVQMTA3LURVQVFHbWxJOEVjTWoyZmR6cWdCdGhpNWxlREprVElOU3ZDM1ZxOFBLTEY5TFdZQ1lxR3U3RlVt?oc=5
+
+AI financing fears, Nvidia scrutiny contribute to market selloff: Reuters Crypto Briefing
+
+### 16. Treasury yields sink to two-week low as AI stock selloff drags into Friday - CEO Economy
+
+- Source: CEO Economy
+- Published: 2026-12-11T12:39:32+00:00
+- Themes: AI / tech risk, market selling, macro / flows
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0FxcnZ3QnJidHRZcnh1RHI2Q1hObVI2dUVxRV9mNHBqbDkxOUM2Skw5dWItQ0lOSHI1dTI3X01kMlg3eHJ3d2RIQldFUFJjLU8tLUpXWXBXQVNlQnh5dHFaanVZWTc0c2tYWG1zVl9kV3pqV3MyZkk4VGZGUjBOWGlFZVRjZWR4LVhRMVI4NDBMUlMzNHNNblRoeUlSaThOZ3Q0?oc=5
+
+Treasury yields sink to two-week low as AI stock selloff drags into Friday CEO Economy
+
+### 17. Morning Call Sheet: Buying the dip, Nvidia selloff and AI credit risks - CNBC
+
+- Source: CNBC
+- Published: 2026-12-11T11:46:14+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxNWmJmektNcmxuUUFsYmVDY1IyOTNGSm9XVk9iQTZYcWdqczZCUmhyaWhNMGhIQ3d6eEpRN1ptU0tRYkltbi1xSTg3bFE0X3BIT1ZuT290RXZHV09MeGtqR1dRNldNb0I0b0s5NTI0Q2JyR3dRYzQwbUVKY3I4VTFiTzloTGpyVVoyQTJQNkRwS2xKSHVCeUVBMURhcE1XWXNJU0pYUXNVWlFKYmtsUENYYQ?oc=5
+
+Morning Call Sheet: Buying the dip, Nvidia selloff and AI credit risks CNBC
+
+### 18. News | Sensex Falls 673 Points, Nifty 50 Ends at 25,719 as Four-Day Winning Run Ends - Kalkine India
+
+- Source: Kalkine India
+- Published: 2026-12-11T11:27:24+00:00
+- Themes: market selling, India market
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxOZXVEVTBJcFhsMDV5eWlreUtYSEV5R0JyZEFpbUNCTGlySzRNWUc5SFhxQkp6b0R4b2Q2ZWlTZl91Vk1EcG5CREthSlRqSXlMa2l5VGRDenJQVTZJU2xUMG1KY3hQcTBFZlVva2c2Q3k4eGR1VXdxbWFPSXRTcUptTkxrNlZsRXJYQ01hNXVBcWFuYzhoNXBGcmhERW5XU1JkNGYtZ0hJdTNfZjlZa2w5aGhjYWcyallRd1NodGluRUNjU2Iy?oc=5
+
+News | Sensex Falls 673 Points, Nifty 50 Ends at 25,719 as Four-Day Winning Run Ends Kalkine India
+
+### 19. Watch Stocks Selloff and the AI Trade: Fed to Hike Rates Three Times in 2027, Allianz CIO Says - Bloomberg.com
+
+- Source: Bloomberg.com
+- Published: 2026-12-11T10:23:44+00:00
+- Themes: AI / tech risk, market selling, macro / flows
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxNc295UUQ2bmZtZVlMUS1kM0lmaFJDQThXVFVzRXFmN2lJTExaWjhkQVJyYlNoSXk2TmUyN1pTdjZCX3k2cURXZWl3VmhLNlU5bTV6SzFFRXlDYTl3Qmw1VW50RDB3ZWx0ZG9QRjhlYjVIX3ZJb3BJWU1QazBRMHpWb3VKYVlhMWZjWWtDY1A2XzRfalB2RmpzYV8zWk5OSjBSbnRjSTVKZFJRXzJDbEE?oc=5
+
+Watch Stocks Selloff and the AI Trade: Fed to Hike Rates Three Times in 2027, Allianz CIO Says Bloomberg.com
+
+### 20. Wall Street futures fall amid AI stock selloff - Breakingthenews.net
+
+- Source: Breakingthenews.net
+- Published: 2026-12-11T09:31:00+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxQOVh4UkZvaWEwU2l0bkxFcE00Tk5jd3hZWDdxQno2RzktM3F1cnZuZmxEZ3BvQURSb0tLdHlxRW9lVDg3WVVvZGh6dkh6c1N0d2g5bk83VXZrYWloczVwV3ZkUWo0amJISjZvSy14OE9DdVZEcUZFUUxrbzNzQ0EwUTFIT25WQ3JpODV2akZTT2taTzc5Z3c?oc=5
+
+Wall Street futures fall amid AI stock selloff Breakingthenews.net
+
+### 21. Tech selloff deepens amid AI anxiety; Treasuries gain - what’s moving markets - Investing.com
+
+- Source: Investing.com
+- Published: 2026-12-11T09:25:19+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxQZmcyem55SkkzU3hYV2d6dk1fV01uejFmTlFTdHhUYktRM055MXlTU3k1QVRVVk54cEhRSmRMUXZoTlF5Zk9rR2QwSEw3QUs4LUFIUS1VaXY5dFVodng5MHhleFlVMUQ0LUQ5MmRKQmowa3ROZWNseUYxdVJQZzRicjZ1ckgwLXJNWG01Vnl4RWhJTnFSY19yNTNPaFhtM0lJY2ZUdFBuZW5pVnd2VXFlLXBFZ0Jrd2lIZ0pBNks0eWJWTDFU?oc=5
+
+Tech selloff deepens amid AI anxiety; Treasuries gain - what’s moving markets Investing.com
+
+### 22. US Futures Slide as Market Selloff Accelerates on AI Funding Anxieties and Fed Rate Outlook - kaohoon international
+
+- Source: kaohoon international
+- Published: 2026-12-11T09:25:19+00:00
+- Themes: AI / tech risk, market selling, macro / flows
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEbjZsQ251Y0FXM3BxNjI4TkhDZFgxMHhUUkNkNkhBaE5WRXY4bXk3ZmlWTmluRkxLYW9uNC1lSkRoOS1fLUhJVl9UZUFiY2pmSk5TVGh1QzYxc09rTmhvdg?oc=5
+
+US Futures Slide as Market Selloff Accelerates on AI Funding Anxieties and Fed Rate Outlook kaohoon international
+
+### 23. AI Stock Selloff Sends Semiconductor ETF SMH Crashing 32% Since October — But This Fund Manager Sees ‘One of the Best Buying Opportunities’ - TradingView
+
+- Source: TradingView
+- Published: 2026-12-11T08:28:09+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMingJBVV95cUxPM202TDFpMVU5VWY2YklRdk9pVklhU2V2Vl81VzdVSTBwelYyNTM0QnZrN05xeXpzNUIxSmFYTmE0LUNCU2pFSzRYNmpJUmdBOHg0TENLbFNNMDN4RFJTbmdlWVBqRFJyUl9Idi1KMUQzWC1UZUg5V0w4bjgtRmhGT05CUGdDTWZ2UGZtbkhTQnNyLTU3dDI5ZzF0djI4NVJuTXhXcWluSmhIbEJIVV9NM1Q4aUdacElmakpxVHVzUXJzODlLUWNoUnZfM1I3MTFyZDJlTVBVUzBjR2ZUWkVoMEZ1WmtIb3dwSHVXVXd1MDR0TVAxOUxPRUNDck5XRXJoemFhcUpDSHl5MnhadG9qeUNpQ3FndUxRNjVLaGxR?oc=5
+
+AI Stock Selloff Sends Semiconductor ETF SMH Crashing 32% Since October — But This Fund Manager Sees ‘One of the Best Buying Opportunities’ TradingView
+
+### 24. AI Stock Selloff Sends Semiconductor ETF SMH Crashing 32% Since October — But This Fund Manager Sees ‘One - Benzinga
 
 - Source: Benzinga
-- Published: 2026-12-10T13:04:42+00:00
+- Published: 2026-12-11T08:28:09+00:00
 - Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMiggJBVV95cUxQVTdpcDB4d0UtRk1weGxZTndZSkx3NEVkbEoxVlR6LTlqazlINHg0R3ZzNGo4cHpMNEp4OUxXMlpRQWhsbXM5ZEx5WU1nSXFwSEhIajN2Y3E0TEprOFByc3hKQkNnZ0R1S2RBVHRKdmd1bEFYR2J4aFlRM0hZb1hPV1dxejE3WGZ1blpTNXZPdVBvV0R4T05Yai1vOUktblhIRlE1eGhrTEhwRFdmc2F6eTBDV3UwaVlzTHl6RnlZNmlsbkwza3RvS3BrVDFwcmhVTmp1aW5wVU5jeG9HZ0VpZWl4TVRJcTNwNG9sZnNhQlJFWDFOUk93Z3dIYjRKRVNPZnc?oc=5
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMitAJBVV95cUxONzJ2YjU5ZDF0QWFvak9kak42Z0hzSzhURTVHUDlaRFpNVVV1aDIwN0ctajN6aXY4clZOT0RWbUlVRUJNdFM5dDdQdWh6Y21OTGJCdnNzRWlqalkzOFZYTEppYjNHVW5UWk5rNE52ZWRBdkNBRTVYaFBYd1dTZ0RlWGdHNVZHWThVU1VrbkZ1a0M2cEl4bzFhMTdQV05ZempMM1NyVU52dG9xdUgtbHVPdEVQbEZRcXlGcU10UVRzSDdiZVY2dnIxVjl2aVJ5WlJ5cGpBLVpvVFlTYjlOaVpWa2h2SEM2ajlndF9Jckk4U3lBWU1xTld4dURFc196V05NYnNsU2xaOTZzanp4TmR4aFJQWjBrTmVGSmdraHRRcGo1S3B2djRIcmxGNGt0bmNacnJwTQ?oc=5
 
-Tech Stocks May Rebound Before Another 2027 Selloff, Warns BCA's Peter Berezin — AI CapEx Bust Risks Trig Benzinga
+AI Stock Selloff Sends Semiconductor ETF SMH Crashing 32% Since October — But This Fund Manager Sees ‘One Benzinga
 
-### 38. India's Nifty 50 Falls 0.80% at Thursday Close - Business Upturn
-
-- Source: Business Upturn
-- Published: 2026-12-10T11:18:42+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxNX3FBd1FSMWRUV3Jyelk2bkE1cHcyaExaZ1FwS0tfbXJVVk1pT3dsX3JGMG9aeWFHRklPTGt1T1Y0aGtqb2loY1R5UEc4a3QyYTFFelE3VkJZR21yRVFPLThOUk9ORnUtT0xyMUh3TjlRYkoxcWVfNXJtbnE2S3ktcGo3RWRJOWJWY3pLVWhMNWlIZzVwNllzRXlB?oc=5
-
-India's Nifty 50 Falls 0.80% at Thursday Close Business Upturn
-
-### 39. Nifty breaks 4-day winning streak as US Fed’s hawkish outlook & IT sell-off weigh, Reliance, JSW Steel top losers - BusinessLine
-
-- Source: BusinessLine
-- Published: 2026-12-10T11:03:41+00:00
-- Themes: market selling, India market, macro / flows
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMiigJBVV95cUxPWHdUV2ZYNnJTTVhTcE1HQkNWbXN5ZmYzY0JWbjloalRzbDd2R2xlSkRlNENkUzFyWU16NVhEV09oY3NsQ0lGYkM1cnVBRXNyTmRhTmlial9oMjZyYXIyaTI4RloxQ1BOUURMTVViRWFORWdVdC1wYkZ0T0s0QmVIY0VtY3FuVGxmU1cydWVGZFFDcE5FVXZwOWJBXzQ3eFAweE5Halp4OWhaWmVkc0tpMDNxSUoyaGdOTHFFSlJFd0tuWXVhMDRLTDdRM3JsODkyeVZLMnl2V2NhNTQwZXlkNndPeEstdGtnVXNZTVZIT1FKR1ZuMldRMHBjMlNVeHJEc0NPcVdZdkd4Z9IBigJBVV95cUxPWHdUV2ZYNnJTTVhTcE1HQkNWbXN5ZmYzY0JWbjloalRzbDd2R2xlSkRlNENkUzFyWU16NVhEV09oY3NsQ0lGYkM1cnVBRXNyTmRhTmlial9oMjZyYXIyaTI4RloxQ1BOUURMTVViRWFORWdVdC1wYkZ0T0s0QmVIY0VtY3FuVGxmU1cydWVGZFFDcE5FVXZwOWJBXzQ3eFAweE5Halp4OWhaWmVkc0tpMDNxSUoyaGdOTHFFSlJFd0tuWXVhMDRLTDdRM3JsODkyeVZLMnl2V2NhNTQwZXlkNndPeEstdGtnVXNZTVZIT1FKR1ZuMldRMHBjMlNVeHJEc0NPcVdZdkd4Zw?oc=5
-
-Nifty breaks 4-day winning streak as US Fed’s hawkish outlook & IT sell-off weigh, Reliance, JSW Steel top losers BusinessLine
-
-### 40. India VIX Rises 0.69% to 14.57 as Sensex Falls - HDFC Sky
-
-- Source: HDFC Sky
-- Published: 2026-12-10T10:50:32+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUkU4QlJQZVA3SmhoWm9WLXoyUFRwY2pfVy1hUmY4MUpXUFNxdFozR2Fhc1JrT284bmtLaVZSTTZVN0JuUDd4d2lraGpLOE9PdURSNDdhNnlHUEQ4bmJFQ2dsc0pZYUVFd1RTVTl3ZGJaT2oxLV9oMWxHZmhwcWU3SFMzcWJSbW9xUTZFcFJtUnRoMjRuOTAtY1ZXU3B5RU8xQU1SeW1MQjMzNnl0YTlJRFR5SFJwOU1GSVRFMHhnMGZLZw?oc=5
-
-India VIX Rises 0.69% to 14.57 as Sensex Falls HDFC Sky
-
-### 41. Sensex drops 673 points, Nifty slips below 25,750 as metal, IT stocks drag - The Hawk
-
-- Source: The Hawk
-- Published: 2026-12-10T10:34:48+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxNVWV0a3VFc2dnUWw2UlVJNS1ValhLSTlKYXd1U2JmeEFJZGNicDI0OHY1eV9hYVF4NzNCUS1YVTRYWmxfal8xNFVpOTZ5MUxEQmxvbS0zbjNEUW5YRnNHdmE5a09zcG1MeVM1dlY1WjVxOVJWcUxMRlpOQjJMUUI2UkRlSldSX1lrZDU3SmRRLXpVRzBUdXhiak9faUwwakFxdFJxdFVIdnFEbE1XRzhnZERPTndWMjFaVmk3dA?oc=5
-
-Sensex drops 673 points, Nifty slips below 25,750 as metal, IT stocks drag The Hawk
-
-### 42. AI Selloff Creates Opportunity in Uranium Stocks - WSJ
+### 25. Asian Markets Slide as Tech Selloff, Fed Concerns Weigh - WSJ
 
 - Source: WSJ
-- Published: 2026-12-10T10:30:00+00:00
+- Published: 2026-12-11T07:01:30+00:00
+- Themes: AI / tech risk, market selling, macro / flows
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxQX3k2QkctYU4zM1ZFdUVFblVueHpIbzFNbUE1ZENqdUFRV1lnM2VJMjdwbkZkcTNhVXlra2t6Rm1zYjlFT0dld1RnMUlGOEJUd2VLLUViekNaR2tiTFNhYVZ2Qm5jSW9KN05jdV81VDRyUmxqMHp6N0NCSFdCY2xmZUxoaUxNSUhCQ00zQkpzOXc1UWdTQkxSVlFlZV9ISVU?oc=5
+
+Asian Markets Slide as Tech Selloff, Fed Concerns Weigh WSJ
+
+### 26. Asian chip stocks tumble as fresh AI fears deepen technology selloff - Investing.com
+
+- Source: Investing.com
+- Published: 2026-12-11T05:23:51+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWs3eV9HWDZqY1VNZHdvZklYT3N6a0pJQ3hPckN6Wjl0a0tqSElkSWlhaXFoeVdCQ3VjWVFZYlA3LTFUVG1zVjFOOHlMSm5FNU1mejJ0Y3dHUkNjT2EtQ1VyV2xicVdVbFh6WG1idUR3dmE5aVZXSm11VkhrdmJrSEQ2blhyanduSTJfUTBuaHFjTmVhaTY1Z0ZlUVRQOXVZdXVoeTJJTWtlTTlxQ0F3Qmk1RUZwUkpLb1duSi1hOXQ3WFk?oc=5
+
+Asian chip stocks tumble as fresh AI fears deepen technology selloff Investing.com
+
+### 27. Sensex Sinks Over 500 Points In Early Trade, Wall Street Selloff Drags Nifty Below 25,550 - IBTimes India
+
+- Source: IBTimes India
+- Published: 2026-12-11T05:07:50+00:00
+- Themes: market selling, India market
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3owMjloZHdOdHBYbTdld0JHdGZXUG82VVVwWVprTVN0ZGZlWEFoN1kyTmhkbVNDWlladDZyb0tGWlZYVHhMTkRxQWdXZFpwTzhlU1UwRmkzUUEwOGloUzBQcGxXQVJhaFNPNkJCckZMR2pzVERtUHd4YThLdmMxVzBKcmVqM0JJMVNzVlROeHZHblFFVVRfUHV0Y1Raek9PZlFKc3hxcEliUmNnOUZjYmZMQmszczlU?oc=5
+
+Sensex Sinks Over 500 Points In Early Trade, Wall Street Selloff Drags Nifty Below 25,550 IBTimes India
+
+### 28. AI Stocks Selloff: Why Nvidia Fell 5.5% and Nasdaq 3% - Univest
+
+- Source: Univest
+- Published: 2026-12-11T05:06:00+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxQd3NYb01mREdWU2lqUTdMLW5rb0pGanVXXzhYMmpzZm5qLWhwUXBPb1FpTzlvQVFHazlUUjNfdEdKbUN6WDYxTFRfT3BSYjg2LU8zbHYwbldORnd0MEVfeDE3Y0xPZzMwc2o3U2pPUHlqdHFUdU1QNWxteUg4VWt2N05Ed1pUb2tqUG9Zang0bWRyTUtoYjZTbGZ5Q3JaZWJhaGkzRFJCdVZoNG9BanNPYQ?oc=5
+
+AI Stocks Selloff: Why Nvidia Fell 5.5% and Nasdaq 3% Univest
+
+### 29. Kospi falls more than 4% as Samsung and SK hynix lead Seoul's AI selloff - Startup Fortune
+
+- Source: Startup Fortune
+- Published: 2026-12-11T04:53:51+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxPY1d4bjBQUVBoNWNGWnZTam1CZGVnZm9Qd2NsUGstVXZXU2hDVWNkRTY2WnYtakk5eHpBdWZOeFU3bXEwcE96elBrTW5ENVVRNHYyaWJGalluczNCbHdXOV9DdW5WM3dHbGVOajdmcnNXeF9FdkpyMTNsTGZ6eXZrSXVTMzFqYlRHMFAzbUs4azJXV25kbVB5bG9WeUk4LVE?oc=5
+
+Kospi falls more than 4% as Samsung and SK hynix lead Seoul's AI selloff Startup Fortune
+
+### 30. 【TMGM Financial Recap】US Stocks Fall as Fed Tightening and AI Financing Strains Put the Bull Market to the Test - www.tmgm.com
+
+- Source: www.tmgm.com
+- Published: 2026-12-11T04:34:11+00:00
+- Themes: AI / tech risk, market selling, macro / flows
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxQdEpDczhJd003SDBIM29Td09zelFjNXZibUtjRk1abWNzbVZKd0JQUC1VcjVYNnExelZFWkVzZVFOczk0b1BFckVnT1NxaTVYRVZxcXlHNFFQY3p4ZHhETGdVZ1NXZXBTNFBreWVuSWVYbXlVVmhQVWZmaVpibnE3U2dUaXdYQkdpdWhuN3Q1RG96c0RlMjJxM1dB?oc=5
+
+【TMGM Financial Recap】US Stocks Fall as Fed Tightening and AI Financing Strains Put the Bull Market to the Test www.tmgm.com
+
+### 31. Sensex drops over 500 points, Nifty falls below 25,600 as global stocks slide - National Herald
+
+- Source: National Herald
+- Published: 2026-12-11T04:23:54+00:00
+- Themes: market selling, India market
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxOazFBWjhGdnN0TVR4dUI4dzdJMjA2amxFOER2dzNzMVNlVnl0VmRWZjY1WVo3UXZPS3BGV0JHWklLazFBMkUzTDZRdTVaMzYxNUhXdS1uNUZONDRMSmJpVXJJMHFKZ0l4VGdfUjBZa1NjTkN4cVhXV2g3S0NYaUtwVHczUi13UF8wOXBrdkxCRUVDNzNJMXI1UzhiZENsWXIxWmlKU25iN1pLOV9uMG1MZXdEbzJmc1ZqSGFNTNIBygFBVV95cUxNaW9saElhRE1jWUdSeUFnTGtQbWRCTm5peEdzYWV6RHhmdnBoWDhoU2tPNHhzOVBhSmpNZFczaEI1MXItX25VSFYxVjJSd3o0dnFva0N5ZmdTMHVCbi10UFA4Z0pyTjkwMThBX0tFMVBkcXVVdkcxR0FHaUU4MC1raDdMLTZZcmlYbVI0b1VnSzdVRFN3RFZJQjNQYzhhZEdRV1E2WVRSaHBnd0I1cXJfVG9iOHZLcjZxS1I4S3RGbWpYYjlfUmhUclZ3?oc=5
+
+Sensex drops over 500 points, Nifty falls below 25,600 as global stocks slide National Herald
+
+### 32. Market Today: Sensex Falls Over 350 Points, Nifty Opens Below 25,600 Amid Global Sell-Off - News18
+
+- Source: News18
+- Published: 2026-12-11T03:54:07+00:00
+- Themes: market selling, India market
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxONHZwMjI0dU1yRTdscmhtQ0U5Qy1iaHF6dC1YbjJmZGkzSkJIbnBndU03Q2hCTVQxc3RZckpkcmZJSDFlcnZqX1ZpWTlhcmxnbU54eDJqYklzLUlXX25zTW1DZnlTbnlmV3Utd1ljSndaTlVKZS1Wcm55ZTVXQktsMGJDd3ZRMzJLeUR3N3lJbG9FUmNPbmZSaS1qQ2NISXdQNlFGd1pLbmRVN0dSR3diM2hGNFd4Y2RaYmJaUk9uMFVMZVFQei1JLWQ3emJia1AzT1F1ZUVfVHdXRG9CNWfSAeMBQVVfeXFMT3BnTHo3amp3UzN6ZWdBME9uSUY5TXJPUjZLLUtUYmRWTTA3cVp2Y2tCVlo0SWU5cnJBT20xaUpsRzJMZW4zUUgzMUdzcnVjVzYzVlIwRFFScWE4Y3hxRXVpSTFCbHYxdjRXNUpCSkVaSDFkZmRzY3VEZGZHNGFnZEFiRmJxOXRhU2taUDduaGdjN2tBVWVoekNVNTdkSzFyMEVsM1JncGZMNHFQTk1Zb2Z3Ykk4cjBuMF85bk5sbG5haU5kYWpIeEVONlRCengyMWpIblppLTN0c3VmRllfbTMwTFk?oc=5
+
+Market Today: Sensex Falls Over 350 Points, Nifty Opens Below 25,600 Amid Global Sell-Off News18
+
+### 33. 11 December, 2026 Stock Market Updates: Sensex, Nifty fall amid sharp weakness in global risk sentiment - India TV News
+
+- Source: India TV News
+- Published: 2026-12-11T03:47:06+00:00
+- Themes: market selling, India market
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMi9wFBVV95cUxQT1MwdXFsTHd4d0twM1M2TS1QdFF3b2d2S0RPd2VraWd3SU15VEhTNENyUEw4RXRkRno3TU85djMtdjk0UDdaWVpkZU5wZE42S2VWbHotR3I3b2QySDlJcmw1QnBLbHFkQnNLTmNreGxtSTAtQXlnbnZMQkZBX1FseGhycmFpWkQxcmxXNTFxQXJpcXZCVGh2TXdUR09BSUVVSk9zM2NLdlVUTzNKTW5PNktXUGNKbTd1MHNoNnhSak1SRmFUMmpqRXJ1U1JwNnZjOVI3TUhOeUpaZ2Z1MU5vZ0E2QkJQVzRDcnBhdGFiQWFmNDVHYWVr0gH8AUFVX3lxTE1WZ3AyQTU0ZG1KTmIzN2dYNG9sWU52ZEU3cWw2TlMtdkFMaVlSWG83eXM5czNYMjRpYUNiSDJ0Sjh4Wnd6Y1FuTVRmaG9RVGpUVDNPTHoydUJQaXNLMi1fZlFmNUZkVS1HNUNVTFdmMjduZGdiR0Qxdm9KQmlhUFJvNEJJYjRQWjUyOTIxMDJwcUM0NXMteEgzMUluOHVDZnBZZWhBQ1hBbmxUUUNGcnFyUVN0aTZIYzg4bHdCRVdOS1hUVE9rcENBOE9JZ2NIMVkyQ0x6cHh2ZTdvM01YaUJUSDBVYXBwYU4tVTV2STgtTEFxbTVJUzV5XzhTXw?oc=5
+
+11 December, 2026 Stock Market Updates: Sensex, Nifty fall amid sharp weakness in global risk sentiment India TV News
+
+### 34. Thai Stocks Fall Below Support Level as AI Funding Concerns and Rate Hike Fears Trigger Global Sell-Off - kaohoon international
+
+- Source: kaohoon international
+- Published: 2026-12-11T03:33:43+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMiYEFVX3lxTE94RFR3a1h0TWJBX1NPQVZJMWtBYkZmM2M4QWFFWVVjTTROeE53MGN0a2ktaktacGFZMTliSTBFd3JBY0tCTmEtX2lpbHd4dWQtX2pCeThMRGplRjFYNzVxSg?oc=5
+
+Thai Stocks Fall Below Support Level as AI Funding Concerns and Rate Hike Fears Trigger Global Sell-Off kaohoon international
+
+### 35. Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy - Yahoo Finance
+
+- Source: Yahoo Finance
+- Published: 2026-12-11T02:49:00+00:00
+- Themes: AI / tech risk, market selling, macro / flows
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmhWeHBvV2JMYlFzUzBqX3N6MUc5T1p1eWdGZzc2NDZDdnEyZnJFMWo2NWlPTXp4c0hselN5NXBZNTBRS3d5ejRsbHp0dy03M1lGTXVBVGl0VGdGZTZuaGhfWkVLTUFvdDlUUFg0YWRPTU1ORFB2bU1nWFRzUF9IMkxxS1ctTF9hR2F4UnkzclMyZUE?oc=5
+
+Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy Yahoo Finance
+
+### 36. Goldman Sachs 2027 Outlook Links Selloff to AI Concerns, Not Fed - TradingView
+
+- Source: TradingView
+- Published: 2026-12-11T02:01:00+00:00
+- Themes: AI / tech risk, market selling, macro / flows
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxPeC13Z01YV01KUm9aVWN5dHIxY2M4Mk9UUGpDbzFwRHp2eUtjSTB2clFlLXdvYWFScEMtcWhkRWZtblZfdURObjlfRTRzN0pLZ2pNUGxENUI5MXF6Sy05QVBBNVY2MzNXN3VOTDNNLUZqYUxjS3BZVnZnMjVRbVdwSzB3WDVRSDYyclNWbWc4eU9nUUJNbE10bVJpSTUxdDhZaHNlNDZDRHFjR0lqdkdBNWlGMG5icVo4dnJtVzlPNGpkSWZr?oc=5
+
+Goldman Sachs 2027 Outlook Links Selloff to AI Concerns, Not Fed TradingView
+
+### 37. Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed - Yahoo Finance
+
+- Source: Yahoo Finance
+- Published: 2026-12-11T01:03:00+00:00
+- Themes: AI / tech risk, market selling, macro / flows
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDI0RXZyUV9SRlNiTWo4cUwwN1RCcC1IckZ0bkNjWVFyVzB3a1M2RTBKU3M4bDVkMDV2akFpQ0dPSm4wclpJWnhydTE1REdPUDR6Ync1S3pKR1JPUkhEeXIzaUVpUk1VSEw5OWxfX28zZlcxQzdIUEM1a3hKX3NoaWJ4MmNwZWcyZFl0elRTNXo0cm1mLWIzV3RSTTM?oc=5
+
+Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed Yahoo Finance
+
+### 38. Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed - BeInCrypto
+
+- Source: BeInCrypto
+- Published: 2026-12-11T01:00:00+00:00
+- Themes: AI / tech risk, market selling, macro / flows
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMiakFVX3lxTE1iVUNwZlFJajB6OFBwZG41NEdmdnI0ODdnYmVMcFgxUGs0bkZkcGhOeFByd0dRM09QZnlhM2FKX1dmdGhvQ0UtcmZvanIzZnFHYXNSTHVxS3o5SlNWWGZkLUdRRVhfeWlaYkE?oc=5
+
+Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed BeInCrypto
+
+### 39. US Stocks Fall as Tech Selloff Spreads Across the Market - Morningstar
+
+- Source: Morningstar
+- Published: 2026-12-10T22:34:22+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxQdkZvTFhaZ1VkbWV3TW5PRnNlOGxKU19BbEF4d0JrTk9YeFBvX1JHekZFU01TSDFMN2NxT1V1bXRCMng5MklsYjRZUUlZTUM4U3Blc1lTV1cwWVNib1dGcktWcDVHYjlqOXN2MzNfSjBieEwtZDZZSlZYTkItN2w1SjhTQm91Qm93ZG1TM0Jn?oc=5
+
+US Stocks Fall as Tech Selloff Spreads Across the Market Morningstar
+
+### 40. Watch Nvidia Slides as AI Data Center Financing Fears Spark Broad Market Selloff | Closing Bell - Bloomberg.com
+
+- Source: Bloomberg.com
+- Published: 2026-12-10T21:35:39+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxNZmNiV0xBSXdPQ2VjVk9pQnNpdklQZVZSOE9MMHBDN3RsZ24ybGJjcFFSa1hUdWUyWlZlRjZhUGhvZTAzcl9QR1hSVWNtYkd4OFh2RFZlTnZ0WGoyckoyMEx2Ullvb0t0cERsbjNkc0t3UUNBX2RYSjFreTBYOHNQdzFWMmZaa1JheDlSQnhDQ0RBSzIydjVXaTFIOVpDSHVnZGtJ?oc=5
+
+Watch Nvidia Slides as AI Data Center Financing Fears Spark Broad Market Selloff | Closing Bell Bloomberg.com
+
+### 41. Sensex drops 673 points, Nifty slips below 25,750 as metal, IT stocks drag - India Tribune - Chicago
+
+- Source: India Tribune - Chicago
+- Published: 2026-12-10T21:25:48+00:00
+- Themes: market selling, India market
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX2N3QzJrN2pjS042QXVxSVVlTzdEUTZ0cV9nVGxYUTM4aW0zZXo3SnZwOVpIN2dlekxWSndOcjRLTlBza19ibmltUmx2UHBydGlKd1VhQThycy1VVzZHbEJWNk9XbUh2VkV6MlZPaFlKTTdudUlZVnRJVDVkVVhCSXdPUFpXZWxjSzkyT3BzdjVHclZES1V6MWUyZEdSSWZpYmdkVklUZTQ5UG8?oc=5
+
+Sensex drops 673 points, Nifty slips below 25,750 as metal, IT stocks drag India Tribune - Chicago
+
+### 42. Nvidia leads Mag 7 selloff as concerns mount over AI infrastructure financing - CNBC
+
+- Source: CNBC
+- Published: 2026-12-10T21:16:00+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxNeV85YVNOVWplcVo1VzlsZERMaGxYM0sxelFIelFKc2Q3YkxpTlJNLUQtbFM0bDFoZjlvUVFiYm1OdGkxdHUwS1RvRndHNnJzWEhHVG1yX2FzVUNvbXZfd0p3UW5KZWVEN1RNNHctbkxHeVlEMnctU293aDBjUXVuZzR4ZGZyX2dyMHlVUDZBQnhGNVAxNmtxX0V0NWdoQUhuUWx4UlY5WVVRVS1sLV9heW9fZFdxMFAwbjRLQw?oc=5
+
+Nvidia leads Mag 7 selloff as concerns mount over AI infrastructure financing CNBC
+
+### 43. AI Selloff Creates Opportunity in Uranium Stocks - WSJ
+
+- Source: WSJ
+- Published: 2026-12-11T20:05:26+00:00
 - Themes: AI / tech risk, market selling
 - Score: 7
 - Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxPMUVFZHdEanpidWdoT1BCSTVqQW8xa2F1bTVaaTQ1WjY2YWJ4SlFhMUZMcDlKNGZwaEhMOWNWdjZVWG9rNXZWUmlxWHBSZzd6NlcweGdPYWlNSnNpQUwzM3BLVHZBaUFrMGU4WmZfT3NrSDdXdjRFS2FsSXFYcGl1WXJ1SWxLbW9CamYzaGNoOE13WldHMzhLMXpBUQ?oc=5
 
 AI Selloff Creates Opportunity in Uranium Stocks WSJ
 
-### 43. Nvidia Stock (NVDA) Gains a New Bull in Canaccord as “Risk/Reward Skews Positively” After Recent Selloff - TipRanks
+### 44. Applied Materials Rises 4% After Leading Thursday's Rate-Hike Selloff, but the Chip Equipment Maker Is Still Down 17% in a Month - 24/7 Wall St.
 
-- Source: TipRanks
-- Published: 2026-12-10T10:30:00+00:00
+- Source: 24/7 Wall St.
+- Published: 2026-12-11T20:02:00+00:00
 - Themes: AI / tech risk, market selling
 - Score: 7
-- Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxOV3ZhT1p6X0JWcmRuMEN1a3ZmRE1rU083azhHZjBndS1USG5rQnUtRHZqWUtudkpwS2pIakUzcmVLRFNodlJDRzBsQ0FUdDFNb1hhMVBLaEt2TkllLTJNNE9MVWlKcnBZTDd0NkFVZDgyMFJFVTVzT3ZwdDc1aEZic2w3SGQ5X0lMakRURE1BVXVOZ3p1OXhkSlZCZ2pFMEVZek5ibC1qdlVTYW1UcWVHRlItZkJRNGN5NDhZdGhVdVY0dWhtQ2FsZlNB?oc=5
+- Link: https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVDNSRXFlVllMRUJCcy11MkNVWG05ci0tMlBOTTJvX0xwWkFNZkhWTnlNRkRfN29WRy1iRkJlWEdsTGx6RnVrZHhSd3JCRjl6bFg0ZDBvOElhZWwyLUYyZ0RFMGF2LTZOWmVqRmotYkFOelJ3TUhRMXNKNVk5TldvWXB5RmdBelN5ZXRUTURnNTNjRHRBbXhwYWhXTTJCNm9aOWZSZDB1cVEyQ1pCNC1lN2JYc0JDS2FOVXJEcHdNeVI3SEd4MDlyc3laUFk2ZHdnSVFmdHNteGFKdUVCV1pJOFpPYTZTM3BOaVJDTWlxUk9ncFhVVDllLUFTWnY?oc=5
 
-Nvidia Stock (NVDA) Gains a New Bull in Canaccord as “Risk/Reward Skews Positively” After Recent Selloff TipRanks
+Applied Materials Rises 4% After Leading Thursday's Rate-Hike Selloff, but the Chip Equipment Maker Is Still Down 17% in a Month 24/7 Wall St.
 
-### 44. Sensex Falls as Oil Concerns Weigh on Markets - DD News
+### 45. US Stock Index Futures Drop as AI Selloff Extends Into Friday - Bloomberg.com
 
-- Source: DD News
-- Published: 2026-12-10T10:22:52+00:00
+- Source: Bloomberg.com
+- Published: 2026-12-11T18:33:39+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHhzRGlONU0zNC02SlRicmNxbUVVZGx0ZkpGYjA3UV9aRzBXYWxJY3N1VjlzV0V6MVJnV0lXVTI4NENaakRkdVBaZHNla285TGRpNWZmaFFnN0pwRGc2Z2U5cDFDSVFEMHd1eXM0S3ZkOUZFb2xhUnJDRzB2UDJ2STd5TWM2TmZDZVVRRlk0QjdPa3FHeXNKQ2M2cDBQakE0N0FWQzljdDhIUXVkeGFDYmx3?oc=5
+
+US Stock Index Futures Drop as AI Selloff Extends Into Friday Bloomberg.com
+
+### 46. Samsung Stocks Fall 5.89% as AI Funding Fears Drive Kospi Down 5.36% - TradingView
+
+- Source: TradingView
+- Published: 2026-12-11T17:39:39+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxOVzFfNmVLUl8wdHhHc3VTMlNEb0Z2VE15eG8xekd6Ylcxd0poQlpuWk1NQzQ4RWhodUdZODFnbUo1eENyWVJBbkpUd3ktVjZER1pwUEd3R3c0Qi1BT1FaaF80UmtIT2lUUC1lWEZKcEJIaTFJOW9RM0RnanB6QkhSbzRudjQwSmFhMmRIdEtDWnRjbjVKWEMxd3lMTUJWR3o3aXp4ekpod0U4STlxUy1yVEFEYkhxSzlnOW5OVU81bld1VTdC?oc=5
+
+Samsung Stocks Fall 5.89% as AI Funding Fears Drive Kospi Down 5.36% TradingView
+
+### 47. US futures bounce but AI selloff knocks Asia, Europe - Oman Observer
+
+- Source: Oman Observer
+- Published: 2026-12-11T16:43:48+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxOT01EXzNzU3hSRFVnX0VDNzd5aHVKRll4NlY3Z2daVnpoSzRFdVdhdVk5aU15c2NOUUhYZW51ZGNvNUpvZkxOU08xQTF2NU9YS1R3MEJSakdnVWtiZXZ4eGVfU3BGbzQ3T2NwY0xxWWphbm1JUy1WM2NGNHJRS1ZOMUpCeUcyMXdiM2lfOUJha0tPUzdLcFJEUnoycWlpS1pPei1tUThqUdIBWkFVX3lxTE1BclVJMnVsakU1WFpsaE1mYm5BV2FrekJLdmpYc1c4Tm1PcmpJdF9vOUgxUURXUWJiNFRnTVpSQUY5WFRyZ0k4R0RwTDVMLWdYT3dVSldMdWIzZw?oc=5
+
+US futures bounce but AI selloff knocks Asia, Europe Oman Observer
+
+### 48. Wall Street selloff amid AI fears, interest rate hike - KXLY.com
+
+- Source: KXLY.com
+- Published: 2026-12-11T16:14:00+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxPWklNRFhLeWNEYmhDMWF3cVAydUlCU2wyZElxLThVNXlOWS13b3VyNWxXWHV1dE5PUi1kMl80WVNfUVJuV1U5dTNKQm05Qmk0Z21VYTZWT1VjcXplNU9oRHdQbzJmSEtka2ppQkVwYzF6Y1BINDRnYmtmYjZwczFPNTJlYk4wUDUtOWF6OHlEUFBub2dOYU1maFYydGs5dmF2LUlHYTZDbkRPeVB3U2pCMkhIR1RUSlo2T19lN2x2RTE5cmJSSlE?oc=5
+
+Wall Street selloff amid AI fears, interest rate hike KXLY.com
+
+### 49. Indian investors feel the heat of Wall Street's AI reversal amid selloff - Business Standard
+
+- Source: Business Standard
+- Published: 2026-12-11T15:19:55+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM3NPRTlJbktMeFpjX0FlT0prZjVXX3UzbnA1d1FTcWdRZFFLcTBjc2dveDZJMWtINHRCbW5GZmsyaFN1RUkyazB0X0pjOTc5Sm5rTm52dmlFa0RkWUFqSEM0cGlZYklYZjBxUDY2bHpocHVjXzFHdzh0TEpFc3lKUzl0ajZoREFUYlpqbXVTMV9hZUZlcmRsX19hTWtsa0Z2c0NWRmJEMTB4UngyWk10Qml4OExpcFJOazEwZHJWbDR6ZHFnUlgxWFNFU29ZNF9QRjJkTEVn0gHbAUFVX3lxTE0zbkI0Skx2S3NZYUJGdEJPMDNsUUpnMllnd3dRU1pXVE9iR202MEw3T3B2Wkh5RHdpelJmVm9QemIyZVB2WkxHT1JnbWdpdEtlX0xJcWEtSkxVbHZES1N5VmlWRDFFVGxUbXpJUkVfd29ublFyaWVVSkMzN2dZZlB0YzMzak45NEt3OVQ3NHFuSHZjY281ZFNua1JaZjluSmdVaDJLaS1JN1pPRjVjZ0xQeUZQSGZQd2ZRU0dwWmNSb3NQSG9nUHo4cFBzZUhpWWNOOWNPdlg0UVdLZw?oc=5
+
+Indian investors feel the heat of Wall Street's AI reversal amid selloff Business Standard
+
+### 50. U.S. stocks edge higher after AI financing fears spark selloff - Chosunbiz
+
+- Source: Chosunbiz
+- Published: 2026-12-11T14:47:00+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM25JbnNXRFlScHNZNnNUSTY4RXRlWFBKQWFLT19VbGxvN0xTSW9tM2RoSnVPbko5S2lVSWNzaU9odUt4b1F3akJfZWxJaVpEMEI3N0xWZVEzU1ZIQTFsZW9Cbmt5VC1ZaGVhaWZwcFIwckNNSUV0Y2VNUlM0amp4d0ZXUkh4eGV00gGcAUFVX3lxTFA1UGJEU29pcTZadnRzdXA5dS1ZMV80VkxFUnpydDJJQnlqaGpHYndJajkyNnpKMjFVdFc0amZsTVJyeC1laUt3SS1Qclpla2Q2a3pDZTBkbVlzZ2tyb1RGQVRHWlhGOFRld1ZpNlc5d1FNQW1hcExrQV9zaE9yTm5VbEt1V09Dd0ZBWWlVTmZZM2RxVDBudk4yT1hsRQ?oc=5
+
+U.S. stocks edge higher after AI financing fears spark selloff Chosunbiz
+
+### 51. Why Salesforce, Inc. (CRM) Could Be One of the Best AI Stocks to Buy After the Selloff - Yahoo Finance
+
+- Source: Yahoo Finance
+- Published: 2026-12-11T14:32:05+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxOczdhYk9aVmRZRUs0WmZrQ2w1SFJKcGg5ckFidk5OM21UM1ZLX1NXT1RwRkV4S3FlbTZ0VV94UVBKOHFMUFRBRGYwMDk4RXFDODBiWUJic1dZNDZPVVZjR1d6bHNWWkN0eExPX1dBYk1WTUZuUEdUdTJfOVJiSlJSSnJsMFk5MFJ4Yi0zM3VWTHU1R3BnaE85TQ?oc=5
+
+Why Salesforce, Inc. (CRM) Could Be One of the Best AI Stocks to Buy After the Selloff Yahoo Finance
+
+### 52. European Stocks Fall to Two-Week Lows as AI Financing Concerns and US Rate Expectations Weigh on Markets: DAX, CAC, FTSE100 - Yahoo Finance UK
+
+- Source: Yahoo Finance UK
+- Published: 2026-12-11T14:11:58+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxNanV5S1A5VU1zNW5fclZ5LXhCbkpkazVFNkNZZklVUTM5S0tQXzh6NTBVYXctQXV3QnBrLVZ0T0F4TV9ZblEwMXhGdlp6Zzc5UnNZYXgtRWdEZ2g2MTR5TElrc0hjY2I1NmVDNFB5b1VZTm1OcXRJal9wdXlMOHphUGNlWVY?oc=5
+
+European Stocks Fall to Two-Week Lows as AI Financing Concerns and US Rate Expectations Weigh on Markets: DAX, CAC, FTSE100 Yahoo Finance UK
+
+### 53. US stock markets wobble following fresh AI-driven selloff - nationwideradiojm.com
+
+- Source: nationwideradiojm.com
+- Published: 2026-12-11T13:45:53+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHpUQnBCS3c5dDZjUWkwWkJfS0c3dzNIQktZblVaSEk2Mmp5QmhxVXFlblJaNjdHcnFjSVF6N3FmaXJocGtTOFNLZ1hxbm1JaDdzdUVZTllVOEZxdnh6amsxX0xDTzNoaTJEZkxZWEVaRmp1SXdlb0l3QVNOaWlWZWNpX0NSMkt2OEpkWUYxa2FQQQ?oc=5
+
+US stock markets wobble following fresh AI-driven selloff nationwideradiojm.com
+
+### 54. US futures bounce but AI selloff knocks Asia and Europe - The Lufkin Daily News
+
+- Source: The Lufkin Daily News
+- Published: 2026-12-11T12:36:14+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYXg1U0RpaXZJUUhIS1hUbk8zX09BVXptT1RmS1lCaWpLVVZUc1FKemRseGZtN0xBV3dVUDRvT3dUYUFucF9Fd2JBa0NXNDdBczVZdzVrYzVhVHpBUm1wVnU2OVo5UUtJbmxoakxBQ1NlaG9YcXRBZmFQRUJxTWo2blpJbUFhVkRwQ21GOEVfdi1vUjZKSHhvMnNUSWJiT1ctRGRfZVVuc0Roa2Q2RTBZTlhvU0dEM05McGVkU2RFSmdVMVcyU2stT3JOV3owa0RGU1luc1lwOC1NdWQ2bXBQdjEtM3lNSnFmUDFN?oc=5
+
+US futures bounce but AI selloff knocks Asia and Europe The Lufkin Daily News
+
+### 55. US futures bounce but AI selloff knocks Asia and Europe - Reuters
+
+- Source: Reuters
+- Published: 2026-12-11T12:14:17+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5
+
+US futures bounce but AI selloff knocks Asia and Europe Reuters
+
+### 56. US futures bounce but AI selloff knocks Asia and Europe - TradingView
+
+- Source: TradingView
+- Published: 2026-12-11T12:12:24+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxObkwwdlN5eGMyVzZqQkh1bXc1R1dRVG1MRHZPMHF2d1kxTW9XQTVoY3hLcVhjSmNNOHBFUVp2c3lObUdkei00cXlHWmxDaFFvdUhBTkgxSXRZSlRIQzZHc2tqTEZpVDg5RUp2enpYZXZVQmdKV1FaSTVvYXZGMFVwcW03RDZwYWRqbk9XN3J5OWpTbmFQcEZ1cXByZDhnbllRbnVrcy1WMUN5VGducVBQVkFYYXRmZ2hTb3NlaVNEM1M5VzA?oc=5
+
+US futures bounce but AI selloff knocks Asia and Europe TradingView
+
+### 57. Investors weigh portfolio hedges against AI-led market selloff risk - Traders Union
+
+- Source: Traders Union
+- Published: 2026-12-11T12:11:49+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxQczV3S2RJRHFtQW9TVkVCemVENVVMNWdZeVBGSVBQY2ZiM29XemNpMTdyT29mOXJWWGZLSUNqUGtjdTdXaGlZcVJxTzhxNWE2bTZPVHFlblVKVER0eERoV0s2T2xBUmJfUkpLdV9ZSmRYVERoeC1PWUZwYm1UUHdRaDE5R3VIdmxkZktNb1BB?oc=5
+
+Investors weigh portfolio hedges against AI-led market selloff risk Traders Union
+
+### 58. BSE Sensex Closes 0.91% Higher at 84,605.19 as Oil Falls - ad-hoc-news.de
+
+- Source: ad-hoc-news.de
+- Published: 2026-12-11T12:04:27+00:00
 - Themes: market selling, India market, macro / flows
 - Score: 7
-- Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE5yTjMxMUV0dlhKcVBNZEFtaDNHVHNZekx6d0ZZcUZyRHFGUDBDMGg4RnFYSXZzNVBPR1VzdjVJWFNUZWNDaHNBNEpBaU1BYUZWVkN4dmNRZ2FYeHZONl9NVXQyUWEwSi1yVTZHMUFzRGVDczFPTjhMNWd4QQ?oc=5
+- Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVUs5YTc2VDd5TWdJdWxCM2xELUZ0U0VVWVo2blhuaV9XRkJHVkdBZUlnOGtLRFFrT2Nvd3JXWkI0ek92eVlLd0NoQnM2QXZsYTJLOExkQTU4c2JCb1AwM2FQUTdqNFFSTGkzbUp2UVByY3laY1FQR19fUmFjTjFDc3R6QTdKaXVxRE5NNkJlc0pmMzFWc1NBcDVLYTQ0bkk5bnoxQjBUeDE0NTZCQ19BcjY0UktfbS05OExxRzRwaE80Wms?oc=5
 
-Sensex Falls as Oil Concerns Weigh on Markets DD News
+BSE Sensex Closes 0.91% Higher at 84,605.19 as Oil Falls ad-hoc-news.de
 
-### 45. (NVDA) Hedge Funds Slip for Third Straight Month as AI Selloff Hits Tech Bets - GuruFocus
+### 59. US futures bounce but AI selloff knocks Asia and Europe By Reuters - Investing.com Canada
 
-- Source: GuruFocus
-- Published: 2026-12-10T09:42:22+00:00
+- Source: Investing.com Canada
+- Published: 2026-12-11T11:57:16+00:00
 - Themes: AI / tech risk, market selling
 - Score: 7
-- Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxNWFRheHdNYnVJcEhReWpzMjA4aTZlMkZvRTNzU1V6NkZCbEtjQXptWkdYYXpYOEdvcG5MdWwwWkc0MXlBUlZEbWZ6OVN2bndhYlRMaHppY0t6OU1TTEVrQmZGc2FYQURNdU44N0JPQ2U2QTQ2NUxMQ1pCZ1k5Q2tWSXY4UnZIUW9mVkhnQmpGMmQ5eGJiSV9wMHlEQVlqSHU0YVVhV01POHh2c0JfRmpZTVJwN1M?oc=5
+- Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU1ZBbUtPMldJREYtWXNOWmJLbTdnS3FhaUpxeVBlVnNMajJvdHhfRUh1Z1hCWDVOTWFLQWd5dTVVMThldUNLeU9nZElrVzZ4YUpsZnlGd25Fc3F3WVJ3cXZINElIbVpURkNnTDYtc2lVeXExMGFYS2VfYVRadVRrTVhVamlULVhyLTZPRzc0aFRURGpMaTlHUVZsQkxkQjlaV1pteVUzM18?oc=5
 
-(NVDA) Hedge Funds Slip for Third Straight Month as AI Selloff Hits Tech Bets GuruFocus
+US futures bounce but AI selloff knocks Asia and Europe By Reuters Investing.com Canada
 
-### 46. Sensex falls 400 points, Nifty below 25,800: What is weighing on Dalal Street? - Zee Business
+### 60. Tech sell-off spreads worldwide as higher interest rates threaten AI boom - CNN
 
-- Source: Zee Business
-- Published: 2026-12-10T08:08:11+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZUVBWlpRR3ZoWDZURldCblZFeFpEWkI4LXU1ajlKem1aWG92NmtCZ3Bka2RHVnlpSmQ3MjBoX08zVDZJc0M2WDlGU0c1MlVXdFkydm5nQTZXRDRNM1IyVTBNR3dVakpFRFQ0WVY5ZlpIc1JCWV85ZjZJeEpyS3JtUEsySUdsRk9IcDNLRGJSamdLaWE3d251NDFhWnJoMllQSFgyY1VzemlXSHpXbUJPNkpYZ2xpejdRUjV0ODEyUkZpbXYwYnJERTdwMlc2TVBmNEpJUTlJa0s?oc=5
-
-Sensex falls 400 points, Nifty below 25,800: What is weighing on Dalal Street? Zee Business
-
-### 47. November 2026 Market Update: An AI Selloff, a Steady Economy, and the End of TINA - Advisor Perspectives
-
-- Source: Advisor Perspectives
-- Published: 2026-12-10T08:02:20+00:00
+- Source: CNN
+- Published: 2026-12-11T11:22:26+00:00
 - Themes: AI / tech risk, market selling
 - Score: 7
-- Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFJXMFc5U3M4VHNWQTJEVENSTzNZM1BLdWJyZFgtcnhsWnB1VEJ1RnRXU2QwdWVub090MF9Sd2ZMU0NxdXBWeW05RElVVmJHdVVNUVkyRFJXYVBqVUJDRzJCLUpSWDhwajZIWFlHMGdnZEE0RjJjUURxVWxHdkFWQWlReXBtQUU3U201WkZ2MHFLUndOcEZrTXhn?oc=5
+- Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE00NTVvVnItOVpDTDNRdWZTemNQa2l1UjcxVjE4cWhFUmFRTmZPSlBSSnZNUFphMTdDZHZCOE1IeVZWM0lIeTdNN3JvSXZEV2RHV1BxVUZSOEtOR0d4V1pFZFU5Y3psUXdIUmVFYm5idU9HOWc4ZUE?oc=5
 
-November 2026 Market Update: An AI Selloff, a Steady Economy, and the End of TINA Advisor Perspectives
+Tech sell-off spreads worldwide as higher interest rates threaten AI boom CNN
 
-### 48. Small-cap multibagger stock hits 52-week high despite fall in Sensex, Nifty 50 | Here's why and stock returns - Livemint
+### 61. Israel's New Prime Minister, Nvidia House Intelligence Hearing, Wall Street Selloff - NPR
 
-- Source: Livemint
-- Published: 2026-12-10T07:48:38+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWElJZXdZZ0ZIRmI4dDBORU5VODdYdUJicmNxYW1SMUt2dk41cnZUaHlSLVVuYXRJb2tQMHQtaEZ1dUctUjAxUlFBaFhJbXU4ekZ5Q1RnY21NOC1qQWpkemxEOFo1OHRoVmVMOURfQWNYeG5RSUZ3cXg0SlhTMG5CT2NRZzZJSjFiS0dFWkNnaW1qSWU2VWNRY2d2R0VvWUlLSE1OZnRmQVg1bndVZl9rdVpEdy1wQmdGSVVZcTc3QTY4OTN1UzhDaXY4MVJLWHdoczRjSzNVelhISHFFM1hYcXBvR0RsWVRLTURIbDdaQzZOU1hfSlFrMzhyWFdOSXPSAYQCQVVfeXFMTzFleWh5cXlxRkdSTFhXcDc5V1hwY2p2YUhYRWh3ZXYyOFkycFY5cTJJS1lwV3lfb0lIUVZfSFRKaUpvTjgyTWJUTnNNbHd2QnN2Zzk5U1hWM3BwX2poZEFYRnI0amx2ZXFNUGFxSjNKRDYxTlA0dzFzeXFnS0xUcWpNajFEd1lEcFRvUVpEb29URUxHTWY3bE5VSUwxTjgtMEc4dEoxODVnbTdJYzhhYWk3OGhmYU4ycFFUZWNUWms3U1hlOU9nRTlId0p3NllSWWI0X0hBSDRHNDdBQ181bkk1VlVBUlY0M0JEd0RmdUh3VXdMSmc0QldoRG5hdktlQVo0Rk4?oc=5
-
-Small-cap multibagger stock hits 52-week high despite fall in Sensex, Nifty 50 | Here's why and stock returns Livemint
-
-### 49. Sensex falls 100 points to 84,350: Nifty decreases by 50 points; heavy selling in IT and metal shares - Bhaskar English
-
-- Source: Bhaskar English
-- Published: 2026-12-10T07:04:31+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQNU93akFXMm1ZUUZMTV9DeV9JeWgzY3NTQmEwTkxuUmo1aHBtSkJMaTN6N19pREp4ZERYTmhiak0yaGdSRE5saFl6NWV6UjNUOUppdXZXRm9YazV5ampkeHpHQkNyN3I3UGlfN1I3SUZEejcxd1h1M2tuY1lQRzJ6Y0R3WklOaTlWdlhCZ3B6Qm9uNjB4TGRqbTRQdk8wUUFJTnpMYVYyaGtpR0pJcUM0eWlEd2s?oc=5
-
-Sensex falls 100 points to 84,350: Nifty decreases by 50 points; heavy selling in IT and metal shares Bhaskar English
-
-### 50. Sensex falls 100 points to 84,350: Nifty decreases by 50 points; heavy selling in IT and metal shares - Bhaskar English
-
-- Source: Bhaskar English
-- Published: 2026-12-10T07:04:31+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXYxTUI0dC1qZTZrcVU0S1I5c2V5WDhLLURPWElra2N2dTlHeXlHUFQ2YzZUdGpzYzhhWUZ4MFBjRlZ2eUtBaWZORFdiQWFwekMyd3ZLR1NPVnYwcXp4YXFKd2diSEI2MC1COWFYcjZBS244VEY3MlJhaTlEc1ZkdmFoVUxqVkhKSjhJUWNtTUZ0QkxKRjQxV1liQms5alNtWWJRNGhGeHA0UXAxNHJpY2JJR1E3QkM3b2fSAboBQVVfeXFMTmV2MU1CNHQtamU2a3FVNEtSOXNleVg4Sy1ET1hJa2tjdnU5R3l5R1BUNmM2VHRqc2M4YVlGeDBQY0ZWdnlLQWlmTkRXYkFhcHpDMnd2S0dTT1Z2MHF6eGFxSndnYkhCNjAtQjlhWHI2QUtuOFRGNzJSYWk5RHNWZHZhaFVMalZISko4SVFjbU1GdEJMSkY0MVdZYkJrOWpTbVliUTRoRnhwNFFwMTRyaWNiSUdRN0JDN29n?oc=5
-
-Sensex falls 100 points to 84,350: Nifty decreases by 50 points; heavy selling in IT and metal shares Bhaskar English
-
-### 51. Sensex Falls 153 Points, Nifty 50 Below 25,900; PSU Bank Stocks Buck the Trend - Dalal Street Investment Journal
-
-- Source: Dalal Street Investment Journal
-- Published: 2026-12-10T06:53:27+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMUQzdFRMZ3JfdU9MdW45a094RHBQQzZTZHJfLXJOU01aa2xra3FCU1JjaVliaEhjYnI0WWtNWGp4aG5HRHp4NDBxdHZCZ0o5djJBbVFoNVdFOVVadlg2X3F3NlphVld4dlQ4R3Y3d1kxOXkzUG5UVThZR25QdTVnQUpfZTFhZ3JiYjhSQlR2TUxaeGJEb0V1MmxSVmNQMXhvWld5Q1B0dk5Gak9hSnN6MTBSNFhqanQ5YXlnanZ4TmU4UQ?oc=5
-
-Sensex Falls 153 Points, Nifty 50 Below 25,900; PSU Bank Stocks Buck the Trend Dalal Street Investment Journal
-
-### 52. Why I’m Buying the AI Selloff: My Top Picks for 2027 - InvestorPlace
-
-- Source: InvestorPlace
-- Published: 2026-12-10T06:06:17+00:00
+- Source: NPR
+- Published: 2026-12-11T10:41:55+00:00
 - Themes: AI / tech risk, market selling
 - Score: 7
-- Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxORC1Halo1QkE5bTVyZ082V19KVzY1NUE1b19oX2hlNEk5M2VXZUtOc2VUaFZZQXVaUENNbkF2bmxSUmlIYmZRT0dzV09oemVWTGJxWnBNZXM2aVFUcXZLak5LaVFGS0otbGJGQmlIZ0VPN1RDdjJvOHB0U0xNTHNYY1N0NmY2dmw1LWpQSkZHYnhEeC03dlJ3aHdDek1KZXN1ZjJ6cVYwaTRZQQ?oc=5
+- Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMU9JNUJHTG5kUHdveUtXOUVYaFdXZmR3V201UzRya3RWVGNrX2pMSFlvYnpqY3FwZnFuSXNESUNUcmpJcHpkMFJCblg2T2l3dHU1blhvRUtqeTJEVjBCVjUyUEpwZVVsM2h5WDB6WEZUaTVfTXBzbU1sTlh2SHVVd3pHUVNoU0hkMXFVdXdYbFQyRWpTbTJLMlp1aTZfMzhvTU1iUW1JSjItNVlqTVJWRTJwT3hyVk1rVG1CY3U5U2ZxMXc?oc=5
 
-Why I’m Buying the AI Selloff: My Top Picks for 2027 InvestorPlace
+Israel's New Prime Minister, Nvidia House Intelligence Hearing, Wall Street Selloff NPR
 
-### 53. SSE Composite Today: Shanghai Slips 0.5% to 3,600.62 as Tech Selloff Meets Politburo Support - BBN Times
+### 62. Hong Kong Stocks Fall on Friday as AI Financing Concerns Weigh on Sentiment; Mininglamp Tumbles 13% - Moomoo
 
-- Source: BBN Times
-- Published: 2026-12-10T06:01:01+00:00
+- Source: Moomoo
+- Published: 2026-12-11T10:03:33+00:00
 - Themes: AI / tech risk, market selling
 - Score: 7
-- Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxPbHJRRTJzaUdKZVcwR0o5dmpDQlBDUktGYnhnY1BHcmdFblhvTGY4U1lQeTRDV0RkQlhJRUtNLW44aklubnNMNnR3bWZDaVpKYmZXMXlYTDVZaDdLYmtSWlNxV2djaDVFSFhpb0E5YXFkeUoyTG5oczRMNVlIcHRVT1EyeUVsRXVsVE1VZXZaN2l3dXAwWFNoWEhWTzRFb3J1a2VRVWs0VXMtcklvN1AzSUtidUxGdVZLT1J1c2VoaXkwQS1TczAzaHd3?oc=5
+- Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkhQUzV6cnNaWXlZU2EyLVM2dEJaSmwwU1FpWWpSam9WWUpvLWUySGt5V0U5LTNIekZBX28tQk9zRWFvcGJ5dk5ocTNadGVVSERWRThWQ3NTZzN0YXBRZUh3SjJFdHJPbUFvNEZpYUpDb2d0ckhmaVBIZjRpY056VjFsSnAwRDJXUlNxZ0IwbXY5Z2k2TVo5QVNlSkxVdU55M2c?oc=5
 
-SSE Composite Today: Shanghai Slips 0.5% to 3,600.62 as Tech Selloff Meets Politburo Support BBN Times
+Hong Kong Stocks Fall on Friday as AI Financing Concerns Weigh on Sentiment; Mininglamp Tumbles 13% Moomoo
 
-### 54. Stock Markets Today: Sensex, Nifty turn negative on IT, metal sell-off - Rediff.com
+### 63. European Stocks Fall to Near Two-Week Lows as AI Financing Concerns Pressure Technology Sector: DAX, CAC, FTSE100 - Yahoo Finance UK
 
-- Source: Rediff.com
-- Published: 2026-12-10T05:42:58+00:00
-- Themes: market selling, India market
+- Source: Yahoo Finance UK
+- Published: 2026-12-11T09:38:25+00:00
+- Themes: AI / tech risk, market selling
 - Score: 7
-- Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxOQURLWkN6N2ZxVnlGVFRybXI2eFhNSDhsblRvNFhVYTBLUWtlSFUwOEh6aVhjeS14dWJHRzMzY05PZlg1YmlYN2NhX2JHemNTMXVCZC1zekh6amxQckxQS2NzQ1ZncUtpbHl4dWVzRVNTTkdlYWtSN19ybk1lVU82bVI1WVZRZmhlb0pnSERMbTVrdERqdERiLUdhRm93dUd3ektTbmc2Sm1fbWJzR2c?oc=5
+- Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxQaG5TenF1RVIzVWRkLW5OLWh6VEtQUXBYZ09fMmtTRzdid3FadkY2N1EtcGpVSWRWc2ZJNno5LW9xdjNuaTAyVG90czlTZ1F5SURkQWRoeEhoNkNEbThXYmFJTzhicnpWNWRTYVAzN1lyUmZUcnUtT1R4R0hfQ1hfSHdERHQ?oc=5
 
-Stock Markets Today: Sensex, Nifty turn negative on IT, metal sell-off Rediff.com
+European Stocks Fall to Near Two-Week Lows as AI Financing Concerns Pressure Technology Sector: DAX, CAC, FTSE100 Yahoo Finance UK
 
-### 55. Sensex falls 350 pts from day's high, Nifty near 25,900: Selling in IT shares among key factors... - Moneycontrol.com
+### 64. 2 Unstoppable AI Stocks to Buy After the Nasdaq Correction - Yahoo Finance
+
+- Source: Yahoo Finance
+- Published: 2026-12-11T09:15:02+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxOZWd4NV9FZTFfdWtlN0FfUk1LcmpBY21acmhvLTVFdG9iWGg2MjNGS0JsNmZHZy1LYkc2bUs5UG1ocjB3UEZlb1NJSVhhOEpjYnNoeHZfQzF5R3ZwMVhYLWp4NDMycFMtZWswU25PUk5sMFpTQzFYQWpaeU9pYzBfbWpGM2c5Q2ttTHpoWnVPejdjbnp2b3Nj?oc=5
+
+2 Unstoppable AI Stocks to Buy After the Nasdaq Correction Yahoo Finance
+
+### 65. 2 Unstoppable AI Stocks to Buy After the Nasdaq Correction - Nasdaq
+
+- Source: Nasdaq
+- Published: 2026-12-11T09:15:00+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQVlWZWYwM2hXQkRQWVoydzM5Wi1sRmQ5NW9aSmx6VnVfV19Zc3F0QTYwLTRWTjNQS2VhQl9feFdTUXBZZTlqYTZVRm5wYm1RWjI1Tll1YVg4MmpRczgzRS1yQmxCTi1oRHo2a2pUczJqU003TUE3Zk9TeF96a0FjV3dXcmJkUlpyVVRj?oc=5
+
+2 Unstoppable AI Stocks to Buy After the Nasdaq Correction Nasdaq
+
+### 66. Infosys, HCL Tech, TCS among top Nifty losers: IT stocks fall despite market rebound; H-1B rules, US Fed... - Moneycontrol.com
 
 - Source: Moneycontrol.com
-- Published: 2026-12-10T04:43:30+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMimAJBVV95cUxNWktUMkdxT2JkZGNXa01lbXd1d1pDY3RxR3A4SkNHZm9xRnFhR0E3Q3h0Q1NyYVFyc1JiYWxwcDcyXzlERFhMT3YwZlVOZlVrQVdZTmVYbEtaa1AwamZ0Y1YtTVFfcTlBaEVhcldzMnd0cWVHQl9QYkNhTlJjbC1UdDMtSC12bXRLMWt0S2t1Y0dEdTQzUDZNS3FOMGlVQzdDTzdnQnRFRWZ1SWpHWFliUldjNElFdTg0NkhDWlVqZF9QOFpvSlI1UUVIbFJkVmpaTXlWYVRvakxYVGp4ZWdUc08zQVZqMFB3cHp5eURLUTR5VnBmUDB1amY3WDN1bXJfNmZGRzRvSm5GV0tPTFhTaGIyRFoxU0x60gGYAkFVX3lxTE1aS1QyR3FPYmRkY1drTWVtd3V3WkNjdHFHcDhKQ0dmb3FGcWFHQTdDeHRDU3JhUXJzUmJhbHBwNzJfOUREWExPdjBmVU5mVWtBV1lOZVhsS1prUDBqZnRjVi1NUV9xOUFoRWFyV3Myd3RxZUdCX1BiQ2FOUmNsLVR0My1ILXZtdEsxa3RLa3VjR0R1NDNQNk1LcU4waVVDN0NPN2dCdEVFZnVJakdYWWJSV2M0SUV1ODQ2SENaVWpkX1A4Wm9KUjVRRUhsUmRWalpNeVZhVG9qTFhUanhlZ1RzTzNBVmowUHdwenl5REtRNHlWcGZQMHVqZjdYM3Vtcl82ZkZHNG9KbkZXS09MWFNoYjJEWjFTTHo?oc=5
-
-Sensex falls 350 pts from day's high, Nifty near 25,900: Selling in IT shares among key factors... Moneycontrol.com
-
-### 56. Sensex falls 350 pts from day's high, Nifty near 25,900: Selling in IT shares among key factors behind markets turning red - TradingView
-
-- Source: TradingView
-- Published: 2026-12-10T04:43:00+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMikAJBVV95cUxNSGo4MTR6ZHFudDBlcUFkM3I4RUIydjRCZlRvZkhuUEV1RGpqSkh1ZFZHaU1WZG9LZ2haM3VwV0NfRWU2NHNUTWNFRnREd0x2QlQ3V1JsYUs5VmZQWDRHRmdKSHJIYnUyZVcwQk5nM2J5QTVaT25JRERXb2JYNTgzLXFjV29OekdUMUd5S2tYcG5sUVNTTWJFQ3VidEtRM3pZYURxV2Z0YVk0MGdsUGtRUFBoTDZ1blNzUkFuZHpQUkVQdGlhcC1GS0VDYlVhWk1xejlGRFBFZTRUUlBNSHRfZHBSWHlrV3VLWTc5aU5JeEVidmhFWTVLT0wxU3ducVlRNjliNjdRVHdzaFpZZkNTeQ?oc=5
-
-Sensex falls 350 pts from day's high, Nifty near 25,900: Selling in IT shares among key factors behind markets turning red TradingView
-
-### 57. Sensex falls 500 pts from day's high, Nifty near 25,850: Selling in IT shares among key factors behind markets turning red - TradingView
-
-- Source: TradingView
-- Published: 2026-12-10T04:43:00+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMikgJBVV95cUxQVlRrVldsanBnLWZBdXVBUExRaThjYTNFcTJDZHVDT3R2Uk85TXpFSmVPVmZJa2c2eGduay1VdXFMam9vVk5oMkxSUDZPc2NNNDNHcmJpUGNKT19veFBwbk4tNXdZWFBtWjJTdjIteUdVOEl2ZUNSMVJyTmc0cUFpYjIwaDBwOGpBVDR4VDBsd2lYYXZUcG5QWkR1T2NXems2c3k2UjFZV3g2aFdkUEFqSlFiQTRVQnM2dnVpR0s2QUwxOTZrd2NucGJRV3FHcGVnWld4QW1XUEc3Q3dKS3dYa3B6OTNIdnAxVzdWSzBfTmhQNlU1THB5NU5nUXRDbF95RWJ0ekR6Tk52YlNEWkZBcmtB?oc=5
-
-Sensex falls 500 pts from day's high, Nifty near 25,850: Selling in IT shares among key factors behind markets turning red TradingView
-
-### 58. Sensex falls 122 points, Nifty slips below 25,900 as IT stocks come under pressure - NewsDrum
-
-- Source: NewsDrum
-- Published: 2026-12-10T04:38:14+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxPUmhPMENYaGQ1T3JLc0p4bU15Q2ptYnlZNzR3cTNvSE5xYUNIWDcwYUlzUjB5ODJSMnpNOWcyZzZQY2pra1FhSVVaSUhzTmdCdkQ4QV9fMlZVQ21YRXJ0NXQzYU41cHR1cWZWc010SGNraW5EQ0xWei0yZUpTaTJXcUlZV1VfN2JVUkRPRjZ5MkNSOVE2ZXI5eHdJMm1JQk9yLWNfMHhyMUxTVTVaSHdSTGhibjhpT2xNRHluMlNiONIBvwFBVV95cUxPUmhPMENYaGQ1T3JLc0p4bU15Q2ptYnlZNzR3cTNvSE5xYUNIWDcwYUlzUjB5ODJSMnpNOWcyZzZQY2pra1FhSVVaSUhzTmdCdkQ4QV9fMlZVQ21YRXJ0NXQzYU41cHR1cWZWc010SGNraW5EQ0xWei0yZUpTaTJXcUlZV1VfN2JVUkRPRjZ5MkNSOVE2ZXI5eHdJMm1JQk9yLWNfMHhyMUxTVTVaSHdSTGhibjhpT2xNRHluMlNiOA?oc=5
-
-Sensex falls 122 points, Nifty slips below 25,900 as IT stocks come under pressure NewsDrum
-
-### 59. Live: Fed Hikes Rates by 25 bps | Brent falls below $90| Nifty to open lower | Opening Bell - Moneycontrol.com
-
-- Source: Moneycontrol.com
-- Published: 2026-12-10T03:08:08+00:00
+- Published: 2026-12-11T09:14:16+00:00
 - Themes: market selling, India market, macro / flows
 - Score: 7
-- Link: https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ0llUEVMOXBVMEF3b0hyeE1pVmFLUk11cjY4OGdySk5qOHNPMFFEbDhVd0s1ZTR1WkpmTkRWTS1ubUh0YzZOekJaVXVMeG5idHlEa29GTHRDXzl2N09uTjJUTVBLZXZTTVk2MDRPTkh3WVNOUTFtbDUtMlNSXzNicVI5Vlg4czRzQ29ubE8xa2JkZUdNZWRjRmc1dmozeEhwWWZhdHFtMkgxX2xDaWxmRHJ1X29STkk2LU93bk5oOUNoam5MYTBHS1Jyd1czN0lielQxM2N4ODRMb25QU09IYjc0cW5xQ1Z0czlfMC1n0gHzAUFVX3lxTE1pb3BVS2cwWkttSkRuYm1FUHNiYzU5OG9tdFJTbTNLQXB1bW5XSkRQUWpkNEt0XzZsaC1pMjVwWndDQTRBdFV0QTBfcDhuTFRNVFcxQTVWZGRLUGRGOVp0TXlGWmhTeUVxenVic2dHeVVRakNNXzdXSW10MTI1QkQ5Tmd3dVc0S05WcFpQSDVIeGQtUVNCZ1h0azNmdVJpb29EQ3pHM3lwWVF0OUNMMHhKYVl4TmIwZ2o5Mm5CWVgzZEdMZWJTQ1BoXzc5aGgzbXdscmQ1VmZwd3RPTUwycTJ1SUdrM2hnNGp4TXFaWkowTWxmOA?oc=5
+- Link: https://news.google.com/rss/articles/CBMi_wFBVV95cUxNaHNTTUdOck1SVTdhVWNYOU56NWhNVlRuUFBCMGdyOE5lLURyNzdDOGplc1FUV0NEXzJFemNjc3RZMmV2MVdJenZmeHRkcWZYMndkc2VqaU9PSkRTTmdlc0h3eW5peGlWc3J4eUxXZXlFb002VGVFVkhuTjhYNUFKSTJHRXlvNVY0dXFobjdCaTV3UDV3aEQ4LVk2N3pNM21wa05KR214aDExT1d3RWdrMk9qZlJ4ZXIydjUxaGJhU0N2Sm9VNG5BdkN2RjVRcG5pWVBuaDN5ZDdieVl3U2I5TmE3WDU3SGpuT2NhTVlPbkdHR3c1Q2JkUXVMaExDNEHSAYQCQVVfeXFMT1VvTG9XSXVwRENNV2Y1ZWZWakRkbXNlTVotNnNuRVBnUnE4dVFtVVFmV0lkSmFqMUJsUENiU3J5dHVnUzV1QVNfckh5VVNTTndxTlBkVmhSVEZzc3JnZ3dINlkwUUhJazNoQzdrYkFfNHhmaVRVR2VZOGVVRFk1NWZBWS14blE3VWdCVWNJUi02dnFtN1dpaldNR2dhU19xY0lWNDBlWFpzZG83M2tjNWlObUZVUWxPaUctOHFOUFJHMEt6RW9qUklFclVfb0lEVE11VS10MXItVzUwVG50RHdxOUprZVpuTjlIVC14RnFhWjVXZGlvd3owdERkWWY5ZFQzc00?oc=5
 
-Live: Fed Hikes Rates by 25 bps | Brent falls below $90| Nifty to open lower | Opening Bell Moneycontrol.com
+Infosys, HCL Tech, TCS among top Nifty losers: IT stocks fall despite market rebound; H-1B rules, US Fed... Moneycontrol.com
 
-### 60. AI trade selloff: Nasdaq down 2.1%, Ticker reports - Digg
+### 67. Hong Kong Stocks Fall on Friday as AI Financing Concerns Weigh on Sentiment; Mininglamp Tumbles 13% - marketscreener.com
 
-- Source: Digg
-- Published: 2026-12-10T01:43:57+00:00
+- Source: marketscreener.com
+- Published: 2026-12-11T08:51:28+00:00
 - Themes: AI / tech risk, market selling
 - Score: 7
-- Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZZ09jOGQ5QTdvQzlwcUpHbkstTzI2WEhIaFR6clRkVVd1YWtOczh4N1Z5Nm51Sm0tVGFMcWlWb3FYRms1UG01YzlFZ01zaVpZM3c?oc=5
+- Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVTFxMFhhN1ZoRTNmVTJreHZjWjNWMlMwSDh5RXZlc256RmtGNllBTS1DdWtaUV9Lc1ZYRm00QWhTcWdFNEtMNm84dHBwNWFNVkY0VWhOczh6VnVVU2xwdlFTZDE3M3NJbDZzYzRiMmJva1ROS210aDNWZzBwWmhOQnlabFpXU2tFcHJtS2NkNnRBVFNsYmFrX2NwcWtmZ1ZKYm56NVgtN2xjRHRkZTF6NjN2RWlrZE4tb2FBZU91ZVNMWkppdS1Eb0VORWFRWGwyTnVreVlLblU2YW9IVVRmcDB5eTk?oc=5
 
-AI trade selloff: Nasdaq down 2.1%, Ticker reports Digg
+Hong Kong Stocks Fall on Friday as AI Financing Concerns Weigh on Sentiment; Mininglamp Tumbles 13% marketscreener.com
 
-### 61. David Marcus links crypto selloff to AI cryptography fears - Digg
+### 68. Watch Markets: Stocks Fall as AI Concerns Mount, Bonds Rally - Bloomberg.com
 
-- Source: Digg
-- Published: 2026-12-10T00:34:54+00:00
+- Source: Bloomberg.com
+- Published: 2026-12-11T08:43:52+00:00
 - Themes: AI / tech risk, market selling
 - Score: 7
-- Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DQkJtbEhlakczTUxKLVdnSFFjZldCUE5lNXhvaEpnWDdteWFuTF9GWTh0RERlck9mNUY0cVB0TW5RTXo3SWJ1bWtzekhTRDhfNVE?oc=5
+- Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFdxZlJTdmRCbDlUYmNtX18xcTdwQlR2ZllGUDJ5XzhXcUpZMi1WMThQRjVIZTNWXzlYUEZFYi1EaTFVS25QUl9sYjdueFltMzAzQUNBam9uV1J3SkxMXzFuSUZ3VncyNHpEelo3LVNibWxLQ1ZLeDJ6QkVjMGtyVEtUZEZnSmN0TzdvQnJscjg?oc=5
 
-David Marcus links crypto selloff to AI cryptography fears Digg
+Watch Markets: Stocks Fall as AI Concerns Mount, Bonds Rally Bloomberg.com
 
-### 62. Will Semiconductor Stocks Fall Further, or Is Now the Time to Buy? Investors Looking to Buy the Dip - 아시아경제
-
-- Source: 아시아경제
-- Published: 2026-12-10T00:27:00+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMiZEFVX3lxTE4ybXJEOEpJN0xtMldoLV93dkJQVkR0eXY2RTBwam1Ualk0LUhxVWdvdGZoTUtIR0ZOZURVRml2eVZqcU53T2k2RWZ6ODhKeU1RUUs0TDUtLUhjTTY2RVYzZUx1dHE?oc=5
-
-Will Semiconductor Stocks Fall Further, or Is Now the Time to Buy? Investors Looking to Buy the Dip 아시아경제
-
-### 63. GIFT Nifty Falls After US Fed Rate Hike, Hawkish Outlook; Index Signals Cautious Start For Indian Markets O - News18
-
-- Source: News18
-- Published: 2026-12-09T19:56:57+00:00
-- Themes: market selling, India market, macro / flows
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMi8wFBVV95cUxQaElXRW5NcXJlMDlXc3BUTkU2NkZtVWFmWXBWSVBWNUhrWWkyUG1yNzJJQkNxQXhMNEYxY3BMQXpFYzlWZkJGd3Y0MnVleGxiQTRoMlQ4am9TU2hBa1RuU0NwNWRLM0JZd2pHT19Pbnc4VEZNYTBQMk1Zb1EwdlVMX3hEUk9DV3plSk5lcjVJQXRRV3VwYnNaQ1VGZ0tVZVo3YVBQeVZzYkFQZEluS2lCTTdWaFpxdGpvaGUtMlBXNXZQaEdENjk4RGw3dHhZczNHdFJlckZyWnNrcWp6SUtaZ2t3V2F1SzhCNjFjSUlwSy1LMzDSAfgBQVVfeXFMTjJzTFFuUVNVSlpld2NwOU9UbU1HQ1FSX0w3S2ZFQTE2Szk4cENTaXJiSldIRXRJTldwNnNrb08tNk1OMFhPb0tSU2hNaGZhZ2Zpa2s0T2p3SXF4eWFEVHFLUVlqaTI0Z1Z5ZjN0azRVdFBjQkJqaTR0N3BtcXhSQTRxU29TQXlreTNySUpGa3J3dlFQdmZ0cGNNOHItdDUyblJZMmdkZEhLcDFab3RBQ0ZFRzVXUXY5bVgyNFlpcGhMN3dXVE5GeDVmaXR2Tlh3eHBtbkFUS3pOSk5PcEtHRm00MFVoVk0yb1ZaNHRrbnl2akw3TGY3aWs?oc=5
-
-GIFT Nifty Falls After US Fed Rate Hike, Hawkish Outlook; Index Signals Cautious Start For Indian Markets O News18
-
-### 64. EIOPA Warns AI, Geopolitical Risks Could Trigger Correction - Law360
-
-- Source: Law360
-- Published: 2026-12-09T19:39:00+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTE00bzZKN0xmNEktV2JmejJjcm43SlpmMWpUeDk1cDFGR1JKXzZ1WkpxSUprVVphYjdoeERaa1FFTHlLb2U1LU83aFk1WHc4czVRVlpVVjJ30gFWQVVfeXFMTTRvNko3TGY0SS1XYmZ6MmNybjdKWmYxalR4OTVwMUZHUkpfNnVaSnFJSmtVWmFiN2h4RFprUUVMeUtvZTUtTzdoWTVYdzhzNVFWWlVWMnc?oc=5
-
-EIOPA Warns AI, Geopolitical Risks Could Trigger Correction Law360
-
-### 65. SK hynix Stocks Fall 3.23% as Memory Names Sell Off on AI Spending Doubts - TradingView
-
-- Source: TradingView
-- Published: 2026-12-09T19:19:26+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxOVG4zT0FxVTNhQXdyb1dmM0w4OEJ1UVFNa1lWWXdJbjZ6ck53Y3Rna2Z2bHNKODc4akg5S0o3NUxKY1NGTDdVclRrYVZ6UUY5VEw5TV8zVlo2UlJNOGNXV19iNUVxbnB6SlBaZHoyVmh0cEVkVUVBSm5yVVozOUFQNlp1anBnczZDWm5IbzVnRHJ3WmRVODFkTk80MHljMjdSX2VzTVV4NDJEYkZ4b3F2c2dPVDNCZjByR0RhTXExbXNBV28zR1hoczRpY3g?oc=5
-
-SK hynix Stocks Fall 3.23% as Memory Names Sell Off on AI Spending Doubts TradingView
-
-### 66. Sensex falls nearly 700 points: Key factors behind market decline - NewsBytes
+### 69. Sensex falls 522.32 points, Nifty slips 169.55 points early trade - NewsBytes
 
 - Source: NewsBytes
-- Published: 2026-12-10T11:16:31+00:00
+- Published: 2026-12-11T08:42:47+00:00
 - Themes: market selling, India market
-- Score: 6
-- Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1B0SnE4bTdqeHNPcURIZGxnSC1McWNNdDY2amFRa3lGTmMyT1BmUm1jU1BCNWVDeVJPZXNhZDFyd0ZZb2VqelltdUFJMVhSV1NKN0d3d1NVRTJkQ1ZaV202cDE5ZC1NejBPSHYySS03MExOUENZNUtYT2gwWmIwRFBUREg4ZncxUVRJbTR6LUZtaWxOYXJmTTg0TEZVZ2hhRmJVZzRhaTVQbFh0UFRGOGs3MA?oc=5
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPMEVVUFdMYXE1QnY4TkpNa25vU3hsWnNtd05XcVdSOEpheGtvLVJIZGRRVlZWdnhBMWdha2l1eW5tMHotSUhsV05ZZzIwRktYR3hjYXZHeW93cVpfNUY1LWFrREhsWXBDVmpHY2t6aThrc0Nmakl4bzNtSk9aTENBZVZtZ0tCaE1aM2x6TnlvazFqVUtFZ28xTEVsbGtscDBxWG14Zk5aSjFsdGVXZmJv?oc=5
 
-Sensex falls nearly 700 points: Key factors behind market decline NewsBytes
+Sensex falls 522.32 points, Nifty slips 169.55 points early trade NewsBytes
 
-### 67. Nifty At 25,500: Market Correction Deepens | Pharma, CDMO, Textiles & IT Stocks In Focus - ET Now
+### 70. European Stocks Fall Most in Three Weeks on Mounting AI Fears - Yahoo Finance UK
 
-- Source: ET Now
-- Published: 2026-12-10T10:51:43+00:00
+- Source: Yahoo Finance UK
+- Published: 2026-12-11T08:20:30+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxPV2VxWVkwbGhFbThmcTM1ODc3LUNoQVJ0Y2hBazlEbnNIMmRnWm5iUnNZVU93RVF4N2l6b1Z6M01qbG9qcnZ0UjdyOEpUZThnem8tandzQVVpOGN1dmtYaFU3aDhpaVZhTXppSzBLc0xiMldvQjktVlEwbXkwS0p2cTkxaFlxQ3M?oc=5
+
+European Stocks Fall Most in Three Weeks on Mounting AI Fears Yahoo Finance UK
+
+### 71. South Korea shares log weekly decline on AI selloff - marketscreener.com
+
+- Source: marketscreener.com
+- Published: 2026-12-11T08:03:44+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxQRDdEQndrNFJCeFp3V05jS216X2ZtNTNGZWxXYTU4cVpkMmpjMHpUZEw4ZjRERXBQdU1UeUFSRjl1ZmlCY3Rhc1p5R0dFVVJRa093SkJnSm5lMjgyRlhadDh4dzdsdVA4Q0pTdlh6TkNxVFotenhhZTQ1ZFEtU01tN1JsNEJKT2hoSW9GTEpmeTF0Wk9KWWRpVjZLbUpzN09fZURRSnVacw?oc=5
+
+South Korea shares log weekly decline on AI selloff marketscreener.com
+
+### 72. Japan Bonds Rally as AI-Driven Stock Selloff Spurs Haven Demand - Bloomberg.com
+
+- Source: Bloomberg.com
+- Published: 2026-12-11T06:18:00+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxOM01pd25FMjRYb3dyeXVpSl9BQWtGQjV1dTZIcU4zeEhWQUpmTUlwczA1dWlfZG5rZnMzc1FQNW96UjBjMzBEam1mUTcteU5WOHNCNC02NGRTV0VKc0RfNjF4SjFVMnpFMkFzWXgtbmxrRUkzS3ZsVklNbXlyRm0xS1kza3BoQnA2eVFETkxya0FCMWFGMThiNlNQei1iNndjSHdOcXdsd2JIM2h3ZElrMTEtelI?oc=5
+
+Japan Bonds Rally as AI-Driven Stock Selloff Spurs Haven Demand Bloomberg.com
+
+### 73. Asia markets tumble on Wall Street tech selloff; KOSPI plunges nearly 5% - Seeking Alpha
+
+- Source: Seeking Alpha
+- Published: 2026-12-11T06:15:37+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxOMjBnNlBZaHllbmZZOE4ycDRPZENNRFFScEhXd0tPalBuLUFsRlFFM3NNelJFUHNfX3ZJaVBYYnRLb3JrSlZ0YUZZdkhwTjJ6VHEtbktJQmVTYkNabDVfaHd5TlVnS2piLTlOV2w5bXY0cFVMMWhnWTI3X05Jdld4OVBpQlNFd3BYQ2J2bjlMallTY052OWpBUGV0c2o1R3d5UGwwRGg3Q2w4c05i?oc=5
+
+Asia markets tumble on Wall Street tech selloff; KOSPI plunges nearly 5% Seeking Alpha
+
+### 74. Asian stocks tumble as US inflation data, AI concerns trigger selloff - Business Standard
+
+- Source: Business Standard
+- Published: 2026-12-11T05:36:08+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQjMtVUk1dVhLWmxSX25IS1pzRk5PUlljWXY0dzk2UFRtTG1lYmhNRWYxSndQNEgyV1JSQXp6MmJCdHhCOE1hNGt2ay1FZjE1bjc3MDVlMU83WVROMno3bGIwSTdVcXYyLTh6Z0pYb0ZXWHNaX2d0a2tZVmpUcWVFLUh1NWUwMUVkUGwwWkRKVU9ZYUdlY0ExbEludkxwelhBQ2k4ZWlKRFNVbGNMX0RCdUpIZWFxV29DQi1ZYnpSaWtsaW9walhQZHV2aDlncjZN0gHWAUFVX3lxTFBtN1IyY2w4eG9JZ19CU2Y0WmJodE5lQmVfR1ZnZEVwanNmNmlPRW9oQjBpMkJsc0ZYc1Yza2poc0w1SmJWdDlHYkxnRUFVSXhwSkxia0JqejVDSkZaNlU0R0h3cmRyZzQ2WnRIR2xBOHV0blBWaWdwXzd4di1BVmpHUnNhNVVDd0pUdWtfcjNrRF8wY3VWNUJMcEVYcU5PcU11X282WHhGNUptTTA4Tmxxdi1GYThoaGdRdDF4b2RIZTNubUpOQ3NuUHhscTNtczZqQkJvX0E?oc=5
+
+Asian stocks tumble as US inflation data, AI concerns trigger selloff Business Standard
+
+### 75. Constructive on Japan despite AI sell-off, expect BoJ to hike gradually: Nomura - CNBC
+
+- Source: CNBC
+- Published: 2026-12-11T05:29:00+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHlQTFJoamRqVTZXdlJLWVlUWmVWQmdUU3hJQ3BUSFdZd2hudG5XT1FGWWJKVnFyWk5VQnl5UjYweHA1NXJybkN1TlZpVzdQYkMtUU1OZjhZTk1KRUVMN1BlUmhnUG9QT3hLdURLTVpBaE9hR3RqUnZfaVVGSl80MjdQMWg2eHNPSC1rS3hfZEkzZmQzUDNIb3VvVTRKTU8tWlBuNUlyT3M2LWFMZ21rU1Bn?oc=5
+
+Constructive on Japan despite AI sell-off, expect BoJ to hike gradually: Nomura CNBC
+
+### 76. Passport Portfolio: US Markets Tumble Amid Tech Selloff, Asian Stocks Trail Wall Street Losses - Yahoo Finance
+
+- Source: Yahoo Finance
+- Published: 2026-12-11T05:24:00+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxNeDI4Qm5LZ2NkRl9NRzI0QWlPaWl2eW9BeGRXRmtFMTVBVjgtaW1yZGU4MFdwTHd2UzQ5M3BRMnptazVxaGg2aDZpTm9LQ1hNVVlTNUtIdkZ6aFFTOFJ1d002VFVpdDQ4LWsxN0RzLXMyWnJfbkhZd0Vyb1l5eno4V2E3ejlkbzh0ZHF0NExnQUdQYlB2ZWZNdFN1SnFFQnJ6RUFZ?oc=5
+
+Passport Portfolio: US Markets Tumble Amid Tech Selloff, Asian Stocks Trail Wall Street Losses Yahoo Finance
+
+### 77. Entertainment Network (India) Ltd Falls to 52-Week Low of Rs 70.01 as Sell-Off Deepens - MarketsMojo
+
+- Source: MarketsMojo
+- Published: 2026-12-11T05:03:44+00:00
 - Themes: market selling, India market
-- Score: 6
-- Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeGhJMGl4eUZ0eGdleEhTQkpKbWxlT0VVd1BUZkc1dmZBRzJVMmI5RVFCSzQ4MWdQaWxkMks1YUdENFU5dXMxSUI0M0dQZDRYQUNGMzdyN2oybTNnNVZ1VEJyeUU2TkZHcVlOaUN1ZUEzaU1BbURyOWZOdUk1cmZDWjhvQTZ1QUZheTRWR2d5U1F0aHNiT3I0SjhHbjVvYVVsaUVGM3VYcWtFV2djeHpqWHlweXhNSVpEVEZOTTcwbno1eThqUEVaenhxRHBXdzVwRm5McUxqeDN6SWFSQnVCY0dR?oc=5
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSlRfSGFITGJXelduYTJNQ1BCMmZJUnpBUk0yZngwd3h6aXdfRWwzY05ZRDBqWjQwVkdDdWhEY01pLTlVMnhBeGZjVWhrampDT2FRMTZzb1J0TnNvVnh3amQ1Y09BQlFmcG9tcU45cEtoSU5DaHBDd2d5WVh2MlpyendDZkJyeU1HVldlYW5BMk9ZX1B1NHRDd0FqWnJqWEY0RWQ4ekdXbnVaX1kzVEpyZ0M1X1VFYndXd1FjRThLcFNtNlhJSzZvOElBX3BCS3Va?oc=5
 
-Nifty At 25,500: Market Correction Deepens | Pharma, CDMO, Textiles & IT Stocks In Focus ET Now
+Entertainment Network (India) Ltd Falls to 52-Week Low of Rs 70.01 as Sell-Off Deepens MarketsMojo
 
-### 68. Wipro Share Price Falls Nearly 2% as Nifty IT Snaps Four-Day Rally With Infosys, HCLTech and TCS Trading Lower - Kotak Neo
+### 78. Indian stocks rebound modestly after an AI-led global selloff - The Week
 
-- Source: Kotak Neo
-- Published: 2026-12-10T07:29:47+00:00
+- Source: The Week
+- Published: 2026-12-11T04:37:27+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxOVktOSDFpcjZHSXIzVjZTSEVoaUt3QzhQYms0RFJaNElpVWZQR0pPX2czRmtlNmFSRF9IaDYweXRMZm9lT2NET3Nnajl1d3V1d3NVYjhmM1RfVzV3TW9CcWxSQkFpSFA3aFdyZmh6bmQ2U2RwNVBlY3VTdmRUNWxPa2RnMWJwTjU5RkxKSHdpMDF0OVhnNFRtUV85TW3SAaIBQVVfeXFMTi1UVlZfb1NQTjhjT19fX1VlbnFEZFNfai1JN3VnYjNRTXdSZWNLaVNrZ20tX1lQMWE4SDNJVG9mdFN1c0M1T0M3LU5fSFJRRUpuZ1hkWnkxakR3ZUFUaTNHcUNoVG1LRmJtTWNYSTZYYTh3WnhzVFZid19IYW1XLVBVejNkVXdQSXZvamFiR21iRHlmOFg4OHdIQld2SFo1VGhn?oc=5
+
+Indian stocks rebound modestly after an AI-led global selloff The Week
+
+### 79. US inflation concerns rattle Indian markets; Sensex falls 292 points, Nifty slips 129 points at open - Lokmat Times
+
+- Source: Lokmat Times
+- Published: 2026-12-11T04:20:00+00:00
 - Themes: market selling, India market
-- Score: 6
-- Link: https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSTVhSXBCVEJJM05oaHJVS3c2alJSNjB3djB5Q2hGWkpHT2RLTGFaeXdkR0s4dUNCeHZLVXVFeXgzVTdYd2d5VnNzb1ZKY3JxZjBBX0ZDa3IwS0I0WXh2YlZ0cHNfZUpZNVFaQUJmOHZOMWdldlBsMDMtYW9sUEkybDZkb3BTdjlRNGt4ZlphbXFDVkV3T0VmWHU0Vnp1XzYzMURXUmpnMi1xY0ZlU3RlTjRZcmJPdlNHaFU0bG9WODdGZC1CWmNPRkhINUNjaEtFMHN2LUpKY3NEY3VlRkFqZjFQeHRvYVZRdkE?oc=5
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcV9xcWx5cGJ5Z0ZFZmo1TU5iMWVmZWVqUlNvQjF6TkdzSDBSZWZQZ1dhLTZyQXN5dFBvUFpqT1M3aXEzN01saklGUkVZM0ptUEV6T0hybGkxUVJTWEhtcjZRbUtCVzJPZXBFVmVUc3pZanE0QVRvZ1JJQmhydEx1SW1xUklvZ0RvOGdUZVVhXzQ5VGM2cTdJaHFEWmxISUNfOFdsdUJLYlUyVy1BbFM0OWNLTHMwbkVGOGxCanNULTBOZEZTcXJ6MU00dmdIaFQ3WF9QdlFkVTdPbEpFQ1HSAeMBQVVfeXFMUHFiclBubW81bTdBMlYtbmF1VlVvb0drU1RFU1o0NGU4MlNaUnJZbUN0RzNBYjg1WWJxekduT19ZRGZDQU5kaVlraTI3X1gxcmNIODNTMTA2WVZpYWF5OVNTNFdvRDljVjZCV1RvckR4T0pHczBUbWZ6M01xMDJ3TFpCWExSUWYwaUdvRkZkZWN1bEpJc1B2RjQyb0JDYlg0RmxSd3NZNUFvRHY4ZUV5M3pxeEVsZVJ2YklzdkpNdUJHSDRKVnlVaU0xZXVWVXU1LUJRY0RlNHU2azBkT044UUFaWTQ?oc=5
 
-Wipro Share Price Falls Nearly 2% as Nifty IT Snaps Four-Day Rally With Infosys, HCLTech and TCS Trading Lower Kotak Neo
+US inflation concerns rattle Indian markets; Sensex falls 292 points, Nifty slips 129 points at open Lokmat Times
 
-### 69. Stock market cues to watch today: US-India trade deal, US Fed rate hike, GIFT Nifty, FII, crude, US Dollar, and other data - ET Now
+### 80. Sensex Sinks Over 500 Points In Early Trade, Wall Street Selloff Drags Nifty Below 25,550 - Free Press Journal
 
-- Source: ET Now
-- Published: 2026-12-10T01:15:47+00:00
-- Themes: India market, macro / flows
-- Score: 6
-- Link: https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMjFuOVZ1NlZ1dnJ5QTRTSFhuVl9xM2o1TUJqZ0YzajQtVEowcGZ1WWpaQmUtRkt3QTl6Y25mX3R6ekp3YWJKeWhGZW1Jdlo2REY5TFZZM1hWYnVfYlJzSzZ2enZKb1BKOXNnUUE3di1LSEw3RVBKbVNieWNxT3ozNENIUHVjaktHTnRuYW9Ub1JZOS1JdTkwUTRTRTZvNC1rTC02UW5hZ2dHVGZZcjlRUHhQNmVWcTN5UEg3S09yZkR3MDkwSDZMc0Z4a2kxcUFpX2dIWG0zTXphODdtSW84UGNTNlFwRGJfUnFhVTdld21YNG5yZTNKel9sRdIBgAJBVV95cUxQVjdaX1JVOGwzT3pQQnZnVEpTTlZwUnZnOVR6dnVRUjdYZWtPaGgwRk9MTXpmTU5UQmN3bE1lbHZDNk9KOTFvb3NHVkdUT1R3VlZjTm1ZRDJ6SkVpcjV2aERUVEdHc3pZZkp1REdpYUpkeXNiTk0tYm5GcEdmVy1JSXJnR2FXTWo2a0xGcmIweUtyMkpDUFVrVzRFRGwtSjRrNTZoQzZ3Si1mdi1WVk1zYVZzVlFBWFpIZ3ZZQUt0QVA5bVpuU0RtUFFPdE5jMFNodmdETkdoc19QUXFYUmNfdUpUTm93SlJKM3JrTW82TllOejZ4aWZ3d1lZeEM0emNz?oc=5
+- Source: Free Press Journal
+- Published: 2026-12-11T04:15:09+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxPSnJOcGpySTVxcmxqMmx2THMzWm9DMFladmNQR1RYbVhqRWdyYUg1VkE0N2pMa1NXNGc1Rl9zczlFNW5PSnRpR3FYUjJpakxtVEx5RklmdGRyZmxWTXF2OGo0d3JVaXpuSm1IS1NMdG1Fcm1iV0hhSXBLaDBYaEVhMWhObmFuMkN2V2lpZVBSZW9xd1NfdjB1VmxLLWJPSVJBNUozM01sbHNvcURvczZoVFFzbXlqOTJVMkkwc2xiNTB0bXR6ektr0gHMAUFVX3lxTE5QeHB6Mkd5aWRXZlFQNjkzODVRdmRvR1ZjaXFMN25XanBORE1kMFVEUmZ0aFVXcVVsMVdETzJ4YVVfNkNhd3JybFdPWFVfQllxaFM1bUZod25GVDlCM1RBdEpYN0lmLTVVZlNXVUxCV2J0U1R6by1RcGJFdWdVWDctdTRwdEE4XzAxYVhnMVVHYzQ5YTRpcV94UmpNUXNKZ1Y1bWdWZkxIN1FIRGZmU0VYZHBITUlma0N3M3NLMGhtTlpja3dLQ2t0LUJkag?oc=5
 
-Stock market cues to watch today: US-India trade deal, US Fed rate hike, GIFT Nifty, FII, crude, US Dollar, and other data ET Now
-
-### 70. Zee Business. . #TheKwalaShow | Mutual Funds में निवेश कैसे शुरू करें ? पहली बार Mutual Funds में निवेश करने वालों को किन बातों का ध्यान रखना चाहिए ? Oil Marketing और Oil Production कंपनियों में क्या अंतर है ? कैसे करें Retirement के लिए निवेश की प्लानिंग ? FIIs की खरीदारी का असर कंपनियों पर कैसे पड़ता है ? #TheKwalaShow #MutualFunds #SIP #Investment #RetirementPlanning #FinancialPlanning #PersonalFinance #MoneyManagement #OilAndGas #FII - Facebook
-
-- Source: Facebook
-- Published: 2026-12-10T11:55:20+00:00
-- Themes: India market, macro / flows
-- Score: 5
-- Link: https://news.google.com/rss/articles/CBMiwgRBVV95cUxNNEE4NXAzb0RDRzJWVWowMF91NzNtdWM5SnBrTXFrZ1hVeVcxUWNmcHFxMi0teG8wZmFhTHc0SHp6aE82VVRfZ0p1cHBySDd4TmtTZzBzME1LVlhrRFdmSGU3Vm9OUWtDRlEtOHFXR0pLUHg0b3JYVWNZN0lJU3VYT0dlY2lfRTRfMXpFeUVQcWdoSU1EY2F0ek95aHZYNHNzNzNJNVJKdDFlRmNYUWlfZ2p6VG9nTWNoa1htcnYzYm1DSVk1UkpfRDhaS250Yi1pc2syU3pPdnJsZUVNQXoxc28yeFprem9FQ3g0LTVyOEQyNTdRTXdvQmM0b3pXdHlUNDJVMl9LWTZlSGhCVFQyaE15cWJuNXFmNDI3TGxkUW82NU9Dd2Nvc0FlNW5DWnBtVVYwbHFfMWkzUnU5Rm43X3JKNElBV0FuNzM5WjFON3lhTGQ1QTFPeGgyd2VmbEQwWDMxTlRDT3dFLWtZMTJXaE4xZExEUUF4WGx3VnZRdlc0ZEFIY2pXRVFyMy1McEtWa1JQU2FTNzFnRXFITXd3RGkxNkxTemZXdWx6WDgyOGJ0VFNfSUsteTVmazljUXhodXN2VzdNVW5UU2lDS01fcWd1N3NBTkxLMFgzS0MyTC01dElKYXZYM0J3REEtN0RPWkVhbWRJSWk4d3NXYlNsZmtWNFlaSWMwZHdUQ0Y5S2tjR0FpdFl0V1lmSUpjTlJNRmt4c3hIazNCOHEwMWV2dWJkM05SRGpHSDVDMGcxbW9xdw?oc=5
-
-Zee Business. . #TheKwalaShow | Mutual Funds में निवेश कैसे शुरू करें ? पहली बार Mutual Funds में निवेश करने वालों को किन बातों का ध्यान रखना चाहिए ? Oil Marketing और Oil Production कंपनियों में क्या अंतर है ? कैसे करें Retirement के लिए निवेश की प्लानिंग ? FIIs की खरीदारी का असर कंपनियों पर कैसे पड़ता है ? #TheKwalaShow #MutualFunds #SIP #Investment #RetirementPlanning #FinancialPlanning #PersonalFinance #MoneyManagement #OilAndGas #FII Facebook
-
-### 71. Mutual fund SIP in flows decline marginally to Rs 31,965 crore in November - The Economic Times
-
-- Source: The Economic Times
-- Published: 2026-12-10T10:31:59+00:00
-- Themes: India market, macro / flows
-- Score: 5
-- Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZWlQb0k1QTF5UTlxYXFRdHZ0bjJYYXAyYTVIRXA1TjEyZG1Lb3VSTTBhalZXUHJTclAycFRRZHkzWXpyOW1fUnRSSnZlbjFjWklLOXNWYmViZEJqa2JUQmdqTklFbDVfTTVySkFYMGE1eW92eld2cXczTVFfTjQ0dEJCZ3B6M2VPbUpwR1RUaC1qY0R4NDVUdFpaU3pZb2kzZWVtZlZ4Q2lxSXpjNUwyclV1OHlrcm5DekhVTWVscE1CeHVYSGx0Z3NXYkN3bHNDeVM1ZnRsSEfSAd4BQVVfeXFMTzFJZ3l0bm40SUJXQm9CM2hoTnFGcVZ1d3ZzSDMyLTZkTV9ma09Xa01wdkRkUDJET3lnOWN6UzUyZHNVYlJVSFFpUzdoTGZBR1JOSFV0S0preUN2R2M0eFhWTjdiTmVEM2czRDdXTF81bjRhN3U5MTBwdFZramY3cVFTOGdvbDl1UmtoekhFY1FkYnVwUTdxaHZ5S1FVenlkMjE0alF1dmVkbVdMcmxGRzhnallXbmJpTmF1azE3aXRFV1ctWHdvWW1NSXV3QklrZW1JTFVKcmREa0tYdThn?oc=5
-
-Mutual fund SIP in flows decline marginally to Rs 31,965 crore in November The Economic Times
-
-### 72. Equity mutual fund inflows plunge 79% in Nov as investors book profits: AMFI data - Fortune India
-
-- Source: Fortune India
-- Published: 2026-12-10T07:03:51+00:00
-- Themes: India market
-- Score: 5
-- Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNWVuTkhSSWxLVDVSeXdHaEJZODJySTdWeV9rSjZlNWp6dEs3eF9fa0FTQl9RSkV6TWQ1YVllRE1BT0NEbzU1V3d2Wmt6bkdJejJPUDNOVVpJWnNVVDU3Zk9sdjhON2JLMVNyODdXdS1DaDZqZTlndWNRMHEwNldLcVpnUEROcE80YW9hSV9tMDhJM2NOZXNleG12bUdxMGE3THl1ZW9TRjlObTNFOGxKWVYtdjFHQWZnb0dBak94b3lEMEFkMlo1etIB1gFBVV95cUxOOEhaRllrWW96UmtEYkV2MnNGR1FNM2xsZVR1bUtKTGlseXRrWFQ3NkdjSF8xU0ZDYXh6WHRJMWVEQVdCYmxkOFoyN3lDdE1JWVRheWlmZktQaVE3YlZkbmRpTlhiUnNsUjROcVdlVldhck1ucFFpREs3MVJEYzdvUFVpSjRNY0MySjJKcUZaX3FiZF9GR1NVMklaVnE5U2lKTFlZclQ5b0ZUT2Z6MFlFRFc1N2Z5UnpVZW9WUmgxcC05YkdpMDNDeVdLbmFCLXdzbE5GUkJB?oc=5
-
-Equity mutual fund inflows plunge 79% in Nov as investors book profits: AMFI data Fortune India
-
-### 73. Equity mutual fund inflows hit 42-month low in November, plunging 79%. What happened? - India Today
-
-- Source: India Today
-- Published: 2026-12-10T06:22:07+00:00
-- Themes: India market
-- Score: 5
-- Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxObEJxczFyU1NwTkNWWmlseURIQ1d2ekFpRWlQUElOWVRKRkFRc0MtNnRBY2NxcHZJVC1FVm5pQldZYS1HSC1iOUVGeGpsNWNZQS05c3hIVEVxallkSUtOS1BGYWNGZ3lFZEFuTTNsd2dyNVBaRTl3QjdhZmo2MTRudU9tR09ZY1oyZlpleXVmQ2xEMWJKTUdnSWI3RS1BRzdHVl9Tal9Wd0JZMUhaVF9jVG5wdE0xNEJXa0tYTmpiN3B4STV2bDJob29RNk9VVURESUZTQURjSjhBekQ4UEFN?oc=5
-
-Equity mutual fund inflows hit 42-month low in November, plunging 79%. What happened? India Today
-
-### 74. Mutual fund flows may stabilise from December as investors turn to smallcaps, gold and silver ETFs - CNBC TV18
-
-- Source: CNBC TV18
-- Published: 2026-12-10T06:02:22+00:00
-- Themes: India market, macro / flows
-- Score: 5
-- Link: https://news.google.com/rss/articles/CBMi6AFBVV95cUxPejJOTzJCa3dZVUhaUE1OS2ZFalJLMTZINXhEZl9pVTBCZFA3MlNXUmcwZmZTZ3lrZGR4ZDJ2SEtSQVJpS0g4Um5JbEwtek02Umk5ZlN0bloyOFRKVFpWVGRYZnlhV0pTLWgzX2p3eTFmaU13Q2t0TTZVVUNKVmNxZTFjaHV3ak5TbXo5RzJPaTZuTkF3MGxYam16SzBuWEhpS3FiNy1EZDBPampkUnlOTE9KSUxFUGd4MHRRQlBHd25XNnlsU1RnaEVqLUhSTkE5NVk4dGdOeUVpb1dLWFBubmhVXzVtUEVt0gHuAUFVX3lxTFBpNU5MWGxYeF9za1IxZzUxYW5JakQ3T29CLURpR2d5aWY3WF9YWGFvVzFyVmJRd3pjOUtKMXpyamo1NWttNnJhV1FqUm1PaGNfSkROQ3hyZ3VjRmFxNWc4RV9fVFdLMGU2MjNzRFpEbnNNdEJ3MlJKY212R2p1MVNiemZXVlgxTXpNSjJEN0gwclpmX3ZRejdxYUhwMmhrNE1NaVdSU2RBTWR2M3B6aGVIWWJkYkFfOG9IeGhWRTBzSGV5SzVITkpWZXlnR1N4Tm13aW1fOFU0V3pjSnh5RXBSTGtHNVBQRjRnQU5MOEE?oc=5
-
-Mutual fund flows may stabilise from December as investors turn to smallcaps, gold and silver ETFs CNBC TV18
-
-### 75. 12 Best Mutual Funds to Invest in 2027 (As per Gemini AI) - Myinvestmentideas
-
-- Source: Myinvestmentideas
-- Published: 2026-12-10T15:50:34+00:00
-- Themes: AI / tech risk
-- Score: 4
-- Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxNaVJIN2ZsbDRaTEJBTVh3LWVZcG51VU9OM2NzWjhjSVA1LUtjSGk2ZkI5aEVPMEpfS0NEUkItQXRUZVp5N2FuWEJRQXE5dWltUnVhZ2xYUzN0Ry1idWJpWHRVTGlIM0dzTTNPZkQ3R21BYmNjWUlFSTVQa21hWUtac05BVnZhX0R2bTBWMnhwT2wybjV1?oc=5
-
-12 Best Mutual Funds to Invest in 2027 (As per Gemini AI) Myinvestmentideas
-
-### 76. SIP investments remain steady as equity fund inflows fall 79% in Nov - Inshorts
-
-- Source: Inshorts
-- Published: 2026-12-10T13:37:10+00:00
-- Themes: market selling
-- Score: 4
-- Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxNUFVjWlpWODNKYWxOVUE1Y056VTN4dVB0dENoamxHSHpQYS1TajY3MzRoTUpFLVFEWnVxWGlJbnhDa29wVTc5TUZUSWY0VzdoWGdKaW4xNVdDMG1OZXd3T0J5T0NlcjZmcmdic0JCYUtJT1AxbHZ2TDNVZ3MxaG9kTFBXN3hLVDJPYmxTNlhsMmt4NVhHVk5yeWpjM0lBUGk2UTBFMlJlcDdST2NCSVd4cw?oc=5
-
-SIP investments remain steady as equity fund inflows fall 79% in Nov Inshorts
-
-### 77. Gold and silver ETFs outshine equity funds as mutual fund inflows slump: AMFI data shows - The Hindu
-
-- Source: The Hindu
-- Published: 2026-12-10T12:41:43+00:00
-- Themes: India market
-- Score: 4
-- Link: https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYl8yWTFLa2F0ZThaOV81OW5MTE5Ic3lTMmw3ZUVjdkZMT2d5eUlBb0ZPZTlmMlVodDNMNi05RkFHVzY0d2VTWHI2UFFWLVpaQTNIVXE4c0t4S3I1ZlZrWlYyZERhdXBsSTVSaFhyZlFwUW93SUd5VW92V09CeUZYUHpHdmlQZGtQeVpCanZHbzcwNHBRUDIxTmIyV0x0endWWmk4S3BKRGZvb2Y1TkpiVzdBYkZOZmpEZHJWc3dzdFZaYl9YejQ4RGlZVUV3bkozX1phTThRZklmSmxudlpFcTJGQdIB6gFBVV95cUxONzZWSGxXS3pfcHdZaUtGelpSX3drYzUwZnEzNzJ3QzEza1lzUHBnN2hUZmxFLUlRX0ZWMkh5UHJxYzZfVUNucHFoMEpnZHplb2c0VUhrMEQycDFxY0Y3NzlKY1N5TTEzU0Y4NVRoS2xhalNzLXRpWHVwWVg2SjFFQVN4TGt2Y0luNzVmUnFtNjBDN2Rnb3M0NnNQaW5GQ3c4ZXA2bjdZRlowaW1WNExKcDhTMlpGLUFsMXl3clVncDJCbVpzaGNpYzdacHptSzhXV3VTbFBISUJ0NVVUdDhwYW1lU3cyY1dGV2c?oc=5
-
-Gold and silver ETFs outshine equity funds as mutual fund inflows slump: AMFI data shows The Hindu
-
-### 78. AMFI: Equity mutual fund inflows hit a 3.5-year low in Nov, falling 79%: What drove the sharp decline? Experts explain - Livemint
-
-- Source: Livemint
-- Published: 2026-12-10T10:37:00+00:00
-- Themes: India market
-- Score: 4
-- Link: https://news.google.com/rss/articles/CBMijgJBVV95cUxQZFdoZ0JwWWhwTnQ1TnhrUDdzNHg1N29XU0ZfYndmS0tsMURCVzI4Z040MXAzLW9IWVBuTnNJUlpZdVViMmVveXQ3b0d4QjhlRFZhT3R6djh1LXlueFY1QTI4clhUdmMzYVdNNXhkV0ZoODNjb1ZWYVM1ZWhDU0xMM1RrdDBiLXNzckplRktXQVVfdlJ3Wi1Gc0hfWEgyUFg3dHRXbXF3ODFEZUU3b3RKMUJMVEFFYzF0QXdnSnhuSVNpMWVGdG5KbkpkZ2FTTGRBNHNWeU1CcmpWcV9FUE1HQ09haHR3QVZTd3JIU19BbmdYNkFadDRZZVZGT3hMS01ESFlsWGd1MkhoYVBrSXfSAZMCQVVfeXFMTWRIX3ltNHBCa213R3NCWUFNZmZRMmNzaTBjS2h0OWdFMWU4RTlGaEdXaFY2RGNIai1pOU83UGgxR0JjZmE0d2ozMUpwNS0zLWY4c1JiR0FlYXZRR284eWRFY1F2MzlOVXl3SzlMb0kwUlNxam9RbVpTVExpQ3lBV0lUeGlGTEp6UWpXbkx5cXNYWW9XOHgtaEFxVldyS0pBLXlRS1ZESm5PMmhiSGliQllTamVkcHFkMmswRWw2NkJxOHl4X1VpNDRELTJTVXNLUG9XMmxScHA3eDMwUjdFdDBFYUpuMmtEMHN6TkRjLUFVTlBGYTB3a0VQM3ctR3FvWVdsY0ZlaUZ1RklIbHNmU2VqV00?oc=5
-
-AMFI: Equity mutual fund inflows hit a 3.5-year low in Nov, falling 79%: What drove the sharp decline? Experts explain Livemint
-
-### 79. Quote on December 2026 AMFI Data by Suranjana Borthakur, Head of Distribution & Strategic Alliances, Mirae Asset Investment Managers (India) - Investment Guru
-
-- Source: Investment Guru
-- Published: 2026-12-10T10:15:50+00:00
-- Themes: India market
-- Score: 4
-- Link: https://news.google.com/rss/articles/CBMilwJBVV95cUxPcGNMMldEdUpya2U2aHNldWVmX0FFU3FZRWNPYTdscGhzZjB4c1dJY1F2TTZqal9TSXV6U2NYV1BCeG12dC1xUWJYUUVBVVBLRmJQaXh3c1hJUHFINGFQUy1sb3ZJN2sybEUyRGtJTGN0R0hKZF85d3gtVlMzQ3czWm5EM0VUZENqcXVmb3cwZzAtU2w4UGg3OUZob2g2RVo0T1hDZHo1elludGd0ZG00TFExRjktRnpjYW05T09zX1JUUnBZSmFfX3pZZWQxWjZZalc3OU44c2ZWakhwS0hyWk1pYnYzTzd0ZGlnMlNOYk5EQlZXbHVKaG1kUzhKRFRLWVNtc2N0SkFGTE5QNXpGSHYwYjVEV28?oc=5
-
-Quote on December 2026 AMFI Data by Suranjana Borthakur, Head of Distribution & Strategic Alliances, Mirae Asset Investment Managers (India) Investment Guru
-
-### 80. Where Did Mutual Fund Money Go in November? Gold and Silver Drew Rs 18,355 Crore as Equity Inflows Fell 79% - NiftyTrader
-
-- Source: NiftyTrader
-- Published: 2026-12-10T09:31:48+00:00
-- Themes: India market
-- Score: 4
-- Link: https://news.google.com/rss/articles/CBMicEFVX3lxTE15Nm1ybTFNYnVhSmJOR19selZHemhCS3RxOGhNWlNkVmRua29DVnpNVlJVVEw2NGFtaU1ONFBkZjlocUNDSFFicGdPcnNJd29wSmpGaFJuSzVHdUpocm5SLThvVUIxYV92MEdiQ3FhdzI?oc=5
-
-Where Did Mutual Fund Money Go in November? Gold and Silver Drew Rs 18,355 Crore as Equity Inflows Fell 79% NiftyTrader
+Sensex Sinks Over 500 Points In Early Trade, Wall Street Selloff Drags Nifty Below 25,550 Free Press Journal
