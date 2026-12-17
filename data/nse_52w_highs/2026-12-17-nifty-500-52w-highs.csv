@@ -1,0 +1,501 @@
+symbol,company,ticker,last_date,last_price,open,day_high,day_low,previous_close,change_pct,year_high,year_low,distance_from_52w_high_pct,fresh_52w_high,within_3pct_52w_high,volume,traded_value,source
+ATHERENERG,Ather Energy Ltd.,ATHERENERG.NS,2026-12-17,2175.0,,2175.0,2032.0,2050.1,6.09,2175.0,589.0,0.0,True,True,3813985,,Nifty Indices constituents + Yahoo history
+NAVINFLUOR,Navin Fluorine International Ltd.,NAVINFLUOR.NS,2026-12-17,11959.0,,11959.0,11629.0,11689.0,2.31,11959.0,5606.5,0.0,True,True,146363,,Nifty Indices constituents + Yahoo history
+ANANDRATHI,Anand Rathi Wealth Ltd.,ANANDRATHI.NS,2026-12-17,2505.0,,2514.0,2395.0,2408.0,4.03,2514.0,1353.85,-0.36,True,True,639369,,Nifty Indices constituents + Yahoo history
+GLENMARK,Glenmark Pharmaceuticals Ltd.,GLENMARK.NS,2026-12-17,3291.0,,3309.0,3105.1,3125.2,5.31,3309.0,1842.0,-0.54,True,True,2191269,,Nifty Indices constituents + Yahoo history
+SAILIFE,Sai Life Sciences Ltd.,SAILIFE.NS,2026-12-17,2157.0,,2168.7,2045.7,2068.8,4.26,2168.7,783.85,-0.54,True,True,858524,,Nifty Indices constituents + Yahoo history
+POONAWALLA,Poonawalla Fincorp Ltd.,POONAWALLA.NS,2026-12-17,536.15,,539.35,520.0,520.65,2.98,539.35,361.2,-0.59,True,True,2180052,,Nifty Indices constituents + Yahoo history
+PVRINOX,PVR INOX Ltd.,PVRINOX.NS,2026-12-17,1740.1,,1752.4,1676.2,1721.9,1.06,1752.4,907.4,-0.7,True,True,996200,,Nifty Indices constituents + Yahoo history
+SUNPHARMA,Sun Pharmaceutical Industries Ltd.,SUNPHARMA.NS,2026-12-17,2075.0,,2095.2,2070.6,2084.3,-0.45,2095.2,1583.7,-0.96,True,True,3105367,,Nifty Indices constituents + Yahoo history
+APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,APOLLOHOSP.NS,2026-12-17,9575.5,,9669.0,9505.0,9566.0,0.1,9669.0,6696.5,-0.97,True,True,284292,,Nifty Indices constituents + Yahoo history
+THELEELA,Leela Palaces Hotels & Resorts Ltd.,THELEELA.NS,2026-12-17,782.75,,791.2,760.8,768.75,1.82,791.2,385.1,-1.07,True,True,1307965,,Nifty Indices constituents + Yahoo history
+DATAPATTNS,Data Patterns (India) Ltd.,DATAPATTNS.NS,2026-12-17,5068.0,,5147.0,4997.8,5049.0,0.38,5147.0,2131.0,-1.53,True,True,2117267,,Nifty Indices constituents + Yahoo history
+JUBLPHARMA,Jubilant Pharmova Ltd.,JUBLPHARMA.NS,2026-12-17,1155.15,,1174.85,1109.0,1115.85,3.52,1174.85,786.05,-1.68,True,True,318173,,Nifty Indices constituents + Yahoo history
+ZYDUSLIFE,Zydus Lifesciences Ltd.,ZYDUSLIFE.NS,2026-12-17,1333.5,,1357.1,1238.1,1253.2,6.41,1357.1,835.5,-1.74,True,True,5641120,,Nifty Indices constituents + Yahoo history
+HONASA,Honasa Consumer Ltd.,HONASA.NS,2026-12-17,558.85,,572.0,530.0,527.85,5.87,572.0,250.5,-2.3,True,True,19935670,,Nifty Indices constituents + Yahoo history
+MARICO,Marico Ltd.,MARICO.NS,2026-12-17,957.35,,960.0,945.05,950.1,0.76,960.9,708.3,-0.37,False,True,948664,,Nifty Indices constituents + Yahoo history
+ETERNAL,Eternal Ltd.,ETERNAL.NS,2026-12-17,412.35,,413.4,401.5,406.95,1.33,413.95,212.6,-0.39,False,True,20189478,,Nifty Indices constituents + Yahoo history
+RKFORGE,Ramkrishna Forgings Ltd.,RKFORGE.NS,2026-12-17,925.1,,929.9,902.45,906.65,2.03,930.9,460.15,-0.62,False,True,907709,,Nifty Indices constituents + Yahoo history
+INDGN,Indegene Ltd.,INDGN.NS,2026-12-17,709.4,,713.65,687.25,683.35,3.81,714.4,414.0,-0.7,False,True,706002,,Nifty Indices constituents + Yahoo history
+SONACOMS,Sona BLW Precision Forgings Ltd.,SONACOMS.NS,2026-12-17,1005.0,,1005.0,976.1,981.0,2.45,1013.4,437.7,-0.83,False,True,1448055,,Nifty Indices constituents + Yahoo history
+ANURAS,Anupam Rasayan India Ltd.,ANURAS.NS,2026-12-17,1423.8,,1430.0,1412.0,1425.3,-0.11,1438.0,1067.8,-0.99,False,True,285163,,Nifty Indices constituents + Yahoo history
+DLF,DLF Ltd.,DLF.NS,2026-12-17,807.05,,808.8,791.15,797.0,1.26,816.0,489.4,-1.1,False,True,1402549,,Nifty Indices constituents + Yahoo history
+ITCHOTELS,ITC Hotels Ltd.,ITCHOTELS.NS,2026-12-17,204.86,,205.23,199.05,201.54,1.65,207.35,137.3,-1.2,False,True,7535492,,Nifty Indices constituents + Yahoo history
+CIPLA,Cipla Ltd.,CIPLA.NS,2026-12-17,1520.5,,1531.8,1503.2,1508.4,0.8,1539.7,1165.7,-1.25,False,True,1289701,,Nifty Indices constituents + Yahoo history
+MANKIND,Mankind Pharma Ltd.,MANKIND.NS,2026-12-17,2810.7,,2832.0,2770.5,2806.0,0.17,2849.9,1909.7,-1.38,False,True,616101,,Nifty Indices constituents + Yahoo history
+NYKAA,FSN E-Commerce Ventures Ltd.,NYKAA.NS,2026-12-17,379.1,,382.5,370.3,376.1,0.8,384.55,232.0,-1.42,False,True,4548275,,Nifty Indices constituents + Yahoo history
+ICICIBANK,ICICI Bank Ltd.,ICICIBANK.NS,2026-12-17,1659.5,,1665.0,1630.1,1633.3,1.6,1685.1,1187.6,-1.52,False,True,13393515,,Nifty Indices constituents + Yahoo history
+TORNTPHARM,Torrent Pharmaceuticals Ltd.,TORNTPHARM.NS,2026-12-17,5176.5,,5226.0,5110.0,5184.5,-0.15,5257.5,3695.0,-1.54,False,True,164387,,Nifty Indices constituents + Yahoo history
+BOSCHLTD,Bosch Ltd.,BOSCHLTD.NS,2026-12-17,57950.0,,58175.0,57290.0,58100.0,-0.26,58900.0,28610.0,-1.61,False,True,48032,,Nifty Indices constituents + Yahoo history
+BHEL,Bharat Heavy Electricals Ltd.,BHEL.NS,2026-12-17,455.7,,457.6,448.0,447.05,1.93,464.0,239.17,-1.79,False,True,11680749,,Nifty Indices constituents + Yahoo history
+MINDACORP,Minda Corporation Ltd.,MINDACORP.NS,2026-12-17,801.3,,805.6,781.25,807.45,-0.76,816.2,468.5,-1.83,False,True,521551,,Nifty Indices constituents + Yahoo history
+ACE,Action Construction Equipment Ltd.,ACE.NS,2026-12-17,1342.6,,1346.4,1311.0,1321.8,1.57,1368.0,745.1,-1.86,False,True,247995,,Nifty Indices constituents + Yahoo history
+INDIGO,InterGlobe Aviation Ltd.,INDIGO.NS,2026-12-17,5710.0,,5739.0,5616.0,5800.0,-1.55,5822.0,3895.2,-1.92,False,True,841769,,Nifty Indices constituents + Yahoo history
+COFORGE,Coforge Ltd.,COFORGE.NS,2026-12-17,2258.0,,2286.5,2223.1,2258.0,0.0,2302.6,1008.1,-1.94,False,True,1527851,,Nifty Indices constituents + Yahoo history
+EICHERMOT,Eicher Motors Ltd.,EICHERMOT.NS,2026-12-17,8356.0,,8405.0,8262.0,8430.0,-0.88,8525.0,6442.0,-1.98,False,True,232529,,Nifty Indices constituents + Yahoo history
+AUROPHARMA,Aurobindo Pharma Ltd.,AUROPHARMA.NS,2026-12-17,1916.1,,1924.8,1870.7,1882.0,1.81,1956.4,1106.0,-2.06,False,True,780594,,Nifty Indices constituents + Yahoo history
+MEDANTA,Global Health Ltd.,MEDANTA.NS,2026-12-17,1533.5,,1537.9,1500.2,1505.0,1.89,1568.8,956.0,-2.25,False,True,175667,,Nifty Indices constituents + Yahoo history
+DIVISLAB,Divi's Laboratories Ltd.,DIVISLAB.NS,2026-12-17,12734.0,,12790.0,12519.0,12602.0,1.05,13039.0,5647.5,-2.34,False,True,523076,,Nifty Indices constituents + Yahoo history
+CYIENT,Cyient Ltd.,CYIENT.NS,2026-12-17,1445.2,,1450.9,1420.4,1453.4,-0.56,1483.5,750.3,-2.58,False,True,227041,,Nifty Indices constituents + Yahoo history
+360ONE,360 ONE WAM Ltd.,360ONE.NS,2026-12-17,1263.0,,1276.0,1232.7,1243.4,1.58,1296.9,906.05,-2.61,False,True,825112,,Nifty Indices constituents + Yahoo history
+NH,Narayana Hrudayalaya Ltd.,NH.NS,2026-12-17,2076.6,,2088.3,2037.0,2056.7,0.97,2135.0,1589.0,-2.74,False,True,137168,,Nifty Indices constituents + Yahoo history
+AEGISVOPAK,Aegis Vopak Terminals Ltd.,AEGISVOPAK.NS,2026-12-17,311.9,,314.9,306.5,309.1,0.91,320.95,158.0,-2.82,False,True,766109,,Nifty Indices constituents + Yahoo history
+GROWW,Billionbrains Garage Ventures Ltd.,GROWW.NS,2026-12-17,236.02,,237.2,231.1,235.74,0.12,242.88,142.4,-2.82,False,True,16024299,,Nifty Indices constituents + Yahoo history
+CRAFTSMAN,Craftsman Automation Ltd.,CRAFTSMAN.NS,2026-12-17,13433.0,,13545.0,13080.0,13296.0,1.03,13830.0,6451.5,-2.87,False,True,24889,,Nifty Indices constituents + Yahoo history
+ANGELONE,Angel One Ltd.,ANGELONE.NS,2026-12-17,398.6,,401.25,389.3,393.5,1.3,410.85,208.63,-2.98,False,True,6170618,,Nifty Indices constituents + Yahoo history
+MCX,Multi Commodity Exchange of India Ltd.,MCX.NS,2026-12-17,4053.0,,4063.1,3955.0,3955.0,2.48,4178.9,1990.0,-3.01,False,False,2445417,,Nifty Indices constituents + Yahoo history
+KALYANKJIL,Kalyan Jewellers India Ltd.,KALYANKJIL.NS,2026-12-17,707.0,,711.65,694.1,702.85,0.59,729.35,327.05,-3.06,False,False,5439520,,Nifty Indices constituents + Yahoo history
+CHALET,Chalet Hotels Ltd.,CHALET.NS,2026-12-17,910.6,,915.0,881.5,880.9,3.37,939.95,691.35,-3.12,False,False,307870,,Nifty Indices constituents + Yahoo history
+LALPATHLAB,Dr. Lal Path Labs Ltd.,LALPATHLAB.NS,2026-12-17,2013.9,,2055.0,2005.8,2019.8,-0.29,2079.0,1272.6,-3.13,False,False,389845,,Nifty Indices constituents + Yahoo history
+LGEINDIA,LG Electronics India Ltd.,LGEINDIA.NS,2026-12-17,1778.0,,1790.6,1762.4,1788.6,-0.59,1836.0,1304.1,-3.16,False,False,299699,,Nifty Indices constituents + Yahoo history
+MOTILALOFS,Motilal Oswal Financial Services Ltd.,MOTILALOFS.NS,2026-12-17,1286.7,,1323.8,1236.9,1257.1,2.35,1330.0,614.9,-3.26,False,False,2806709,,Nifty Indices constituents + Yahoo history
+RBLBANK,RBL Bank Ltd.,RBLBANK.NS,2026-12-17,415.3,,417.25,404.0,405.5,2.42,429.6,287.2,-3.33,False,False,4001674,,Nifty Indices constituents + Yahoo history
+COHANCE,Cohance Lifesciences Ltd.,COHANCE.NS,2026-12-17,565.4,,567.9,539.0,540.8,4.55,585.15,266.7,-3.38,False,False,1870784,,Nifty Indices constituents + Yahoo history
+KOTAKBANK,Kotak Mahindra Bank Ltd.,KOTAKBANK.NS,2026-12-17,518.9,,522.5,514.8,517.0,0.37,537.05,345.5,-3.38,False,False,10607249,,Nifty Indices constituents + Yahoo history
+LT,Larsen & Toubro Ltd.,LT.NS,2026-12-17,4290.0,,4295.0,4237.0,4290.0,0.0,4440.0,3288.1,-3.38,False,False,1525641,,Nifty Indices constituents + Yahoo history
+MOTHERSON,Samvardhana Motherson International Ltd.,MOTHERSON.NS,2026-12-17,169.0,,172.48,167.85,168.37,0.37,174.98,102.82,-3.42,False,False,20255581,,Nifty Indices constituents + Yahoo history
+AXISBANK,Axis Bank Ltd.,AXISBANK.NS,2026-12-17,1429.7,,1442.3,1422.8,1440.0,-0.72,1481.0,1150.3,-3.46,False,False,4807915,,Nifty Indices constituents + Yahoo history
+ASTERDM,Aster DM Quality Care Ltd.,ASTERDM.NS,2026-12-17,860.4,,872.75,850.4,872.85,-1.43,891.3,519.1,-3.47,False,False,924602,,Nifty Indices constituents + Yahoo history
+WELSPUNLIV,Welspun Living Ltd.,WELSPUNLIV.NS,2026-12-17,292.3,,293.95,283.05,286.2,2.13,302.85,107.1,-3.48,False,False,2985305,,Nifty Indices constituents + Yahoo history
+MAXHEALTH,Max Healthcare Institute Ltd.,MAXHEALTH.NS,2026-12-17,1127.0,,1133.0,1109.0,1106.5,1.85,1167.9,797.0,-3.5,False,False,2462560,,Nifty Indices constituents + Yahoo history
+FLUOROCHEM,Gujarat Fluorochemicals Ltd.,FLUOROCHEM.NS,2026-12-17,5548.2,,5605.0,5480.5,5519.4,0.52,5750.0,2916.6,-3.51,False,False,122877,,Nifty Indices constituents + Yahoo history
+LAURUSLABS,Laurus Labs Ltd.,LAURUSLABS.NS,2026-12-17,2745.0,,2748.0,2663.3,2662.0,3.12,2846.0,917.95,-3.55,False,False,2117904,,Nifty Indices constituents + Yahoo history
+PPLPHARMA,Piramal Pharma Ltd.,PPLPHARMA.NS,2026-12-17,266.0,,269.79,263.31,268.72,-1.01,276.4,132.3,-3.76,False,False,2804857,,Nifty Indices constituents + Yahoo history
+BIOCON,Biocon Ltd.,BIOCON.NS,2026-12-17,430.0,,432.55,419.9,422.25,1.84,447.15,318.4,-3.84,False,False,5171363,,Nifty Indices constituents + Yahoo history
+DRREDDY,Dr. Reddy's Laboratories Ltd.,DRREDDY.NS,2026-12-17,1395.1,,1398.5,1365.3,1371.0,1.76,1452.3,1101.0,-3.94,False,False,1530096,,Nifty Indices constituents + Yahoo history
+ACUTAAS,Acutaas Chemicals Ltd.,ACUTAAS.NS,2026-12-17,4208.0,,4242.6,4170.0,4205.0,0.07,4382.3,1570.0,-3.98,False,False,203076,,Nifty Indices constituents + Yahoo history
+UNOMINDA,UNO Minda Ltd.,UNOMINDA.NS,2026-12-17,1414.5,,1441.2,1401.0,1441.1,-1.85,1475.7,994.0,-4.15,False,False,714949,,Nifty Indices constituents + Yahoo history
+JSWSTEEL,JSW Steel Ltd.,JSWSTEEL.NS,2026-12-17,1312.4,,1321.1,1295.5,1312.5,-0.01,1370.0,1073.2,-4.2,False,False,1455302,,Nifty Indices constituents + Yahoo history
+STARHEALTH,Star Health and Allied Insurance Company Ltd.,STARHEALTH.NS,2026-12-17,617.2,,620.75,606.95,613.5,0.6,646.0,416.55,-4.46,False,False,432856,,Nifty Indices constituents + Yahoo history
+INDHOTEL,Indian Hotels Co. Ltd.,INDHOTEL.NS,2026-12-17,892.3,,910.6,885.55,907.0,-1.62,934.1,565.0,-4.47,False,False,5542236,,Nifty Indices constituents + Yahoo history
+LENSKART,Lenskart Solutions Ltd.,LENSKART.NS,2026-12-17,727.5,,733.25,714.6,720.55,0.96,762.75,402.0,-4.62,False,False,4973202,,Nifty Indices constituents + Yahoo history
+HAL,Hindustan Aeronautics Ltd.,HAL.NS,2026-12-17,5426.0,,5528.5,5410.0,5485.0,-1.08,5696.0,3479.1,-4.74,False,False,406768,,Nifty Indices constituents + Yahoo history
+FORCEMOT,Force Motors Ltd.,FORCEMOT.NS,2026-12-17,25190.0,,25985.0,24950.0,25640.0,-1.76,26450.0,16184.0,-4.76,False,False,157869,,Nifty Indices constituents + Yahoo history
+JYOTICNC,Jyoti CNC Automation Ltd.,JYOTICNC.NS,2026-12-17,1164.0,,1170.8,1119.1,1132.3,2.8,1222.9,580.1,-4.82,False,False,308364,,Nifty Indices constituents + Yahoo history
+URBANCO,Urban Company Ltd.,URBANCO.NS,2026-12-17,191.35,,193.9,190.0,192.82,-0.76,201.09,100.7,-4.84,False,False,4511507,,Nifty Indices constituents + Yahoo history
+TECHM,Tech Mahindra Ltd.,TECHM.NS,2026-12-17,931.5,,952.9,917.0,945.0,-1.43,978.9,652.05,-4.84,False,False,4518405,,Nifty Indices constituents + Yahoo history
+ABB,ABB India Ltd.,ABB.NS,2026-12-17,7540.0,,7808.0,7447.5,7448.0,1.24,7924.5,4637.5,-4.85,False,False,655893,,Nifty Indices constituents + Yahoo history
+PETRONET,Petronet LNG Ltd.,PETRONET.NS,2026-12-17,335.5,,335.5,327.3,326.3,2.82,353.4,235.35,-5.07,False,False,1887224,,Nifty Indices constituents + Yahoo history
+GLAND,Gland Pharma Ltd.,GLAND.NS,2026-12-17,3353.1,,3405.0,3323.9,3328.1,0.75,3533.9,1573.6,-5.12,False,False,331008,,Nifty Indices constituents + Yahoo history
+ENDURANCE,Endurance Technologies Ltd.,ENDURANCE.NS,2026-12-17,2914.3,,3014.9,2881.8,2969.9,-1.87,3072.0,2142.8,-5.13,False,False,181494,,Nifty Indices constituents + Yahoo history
+NEULANDLAB,Neuland Laboratories Ltd.,NEULANDLAB.NS,2026-12-17,22950.0,,23060.0,22600.0,22850.0,0.44,24225.0,11500.0,-5.26,False,False,19777,,Nifty Indices constituents + Yahoo history
+MEESHO,Meesho Ltd.,MEESHO.NS,2026-12-17,263.75,,265.45,257.35,261.9,0.71,278.45,125.56,-5.28,False,False,4713108,,Nifty Indices constituents + Yahoo history
+LTTS,L&T Technology Services Ltd.,LTTS.NS,2026-12-17,4461.9,,4486.0,4420.0,4497.6,-0.79,4719.9,3010.0,-5.47,False,False,36377,,Nifty Indices constituents + Yahoo history
+ABCAPITAL,Aditya Birla Capital Ltd.,ABCAPITAL.NS,2026-12-17,406.7,,409.0,402.25,409.05,-0.57,430.7,287.7,-5.57,False,False,868088,,Nifty Indices constituents + Yahoo history
+KPRMILL,K.P.R. Mill Ltd.,KPRMILL.NS,2026-12-17,1258.2,,1262.4,1231.7,1241.8,1.32,1334.0,796.1,-5.68,False,False,529415,,Nifty Indices constituents + Yahoo history
+CPPLUS,Aditya Infotech Ltd.,CPPLUS.NS,2026-12-17,4414.7,,4475.0,4312.0,4351.5,1.45,4681.8,1348.3,-5.71,False,False,195865,,Nifty Indices constituents + Yahoo history
+VIJAYA,Vijaya Diagnostic Centre Ltd.,VIJAYA.NS,2026-12-17,1565.3,,1586.9,1558.3,1560.6,0.3,1663.2,848.0,-5.89,False,False,91245,,Nifty Indices constituents + Yahoo history
+PERSISTENT,Persistent Systems Ltd.,PERSISTENT.NS,2026-12-17,6195.0,,6280.0,6165.5,6292.5,-1.55,6599.0,4244.5,-6.12,False,False,272961,,Nifty Indices constituents + Yahoo history
+CASTROLIND,Castrol India Ltd.,CASTROLIND.NS,2026-12-17,190.88,,192.1,190.25,192.13,-0.65,203.4,170.1,-6.16,False,False,1125797,,Nifty Indices constituents + Yahoo history
+BHARTIARTL,Bharti Airtel Ltd.,BHARTIARTL.NS,2026-12-17,2038.0,,2040.0,1998.2,2020.8,0.85,2172.9,1726.3,-6.21,False,False,3944168,,Nifty Indices constituents + Yahoo history
+PIDILITIND,Pidilite Industries Ltd.,PIDILITIND.NS,2026-12-17,1600.7,,1631.6,1598.0,1628.1,-1.68,1707.5,1259.0,-6.25,False,False,654949,,Nifty Indices constituents + Yahoo history
+TVSMOTOR,TVS Motor Company Ltd.,TVSMOTOR.NS,2026-12-17,4345.0,,4361.0,4291.1,4340.0,0.12,4636.1,3228.0,-6.28,False,False,767194,,Nifty Indices constituents + Yahoo history
+ASAHIINDIA,Asahi India Glass Ltd.,ASAHIINDIA.NS,2026-12-17,1170.2,,1214.6,1159.0,1215.1,-3.7,1249.8,775.1,-6.37,False,False,120061,,Nifty Indices constituents + Yahoo history
+ANTHEM,Anthem Biosciences Ltd.,ANTHEM.NS,2026-12-17,1037.6,,1043.0,1020.1,1022.3,1.5,1109.0,579.15,-6.44,False,False,314228,,Nifty Indices constituents + Yahoo history
+HDFCAMC,HDFC Asset Management Company Ltd.,HDFCAMC.NS,2026-12-17,2701.0,,2722.7,2659.3,2691.9,0.34,2901.5,2205.6,-6.91,False,False,507351,,Nifty Indices constituents + Yahoo history
+CDSL,Central Depository Services (India) Ltd.,CDSL.NS,2026-12-17,1416.0,,1425.6,1383.6,1401.2,1.06,1524.0,1116.3,-7.09,False,False,1457195,,Nifty Indices constituents + Yahoo history
+EIHOTEL,EIH Ltd.,EIHOTEL.NS,2026-12-17,365.1,,374.95,363.45,375.0,-2.64,393.3,271.15,-7.17,False,False,197225,,Nifty Indices constituents + Yahoo history
+ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,ADANIPORTS.NS,2026-12-17,1832.2,,1842.0,1810.5,1837.2,-0.27,1979.0,1292.0,-7.42,False,False,1318607,,Nifty Indices constituents + Yahoo history
+OBEROIRLTY,Oberoi Realty Ltd.,OBEROIRLTY.NS,2026-12-17,1852.0,,1865.2,1825.0,1855.3,-0.18,2002.3,1391.2,-7.51,False,False,227799,,Nifty Indices constituents + Yahoo history
+IPCALAB,Ipca Laboratories Ltd.,IPCALAB.NS,2026-12-17,1883.9,,1895.0,1800.0,1800.1,4.66,2038.0,1361.7,-7.56,False,False,455586,,Nifty Indices constituents + Yahoo history
+ENGINERSIN,Engineers India Ltd.,ENGINERSIN.NS,2026-12-17,298.85,,301.7,295.55,301.5,-0.88,323.65,163.55,-7.66,False,False,1087783,,Nifty Indices constituents + Yahoo history
+IDFCFIRSTB,IDFC First Bank Ltd.,IDFCFIRSTB.NS,2026-12-17,82.7,,83.24,80.05,80.35,2.92,89.61,58.08,-7.71,False,False,23130329,,Nifty Indices constituents + Yahoo history
+SYRMA,Syrma SGS Technology Ltd.,SYRMA.NS,2026-12-17,1680.0,,1685.0,1587.0,1595.0,5.33,1822.6,634.5,-7.82,False,False,1551047,,Nifty Indices constituents + Yahoo history
+PNBHOUSING,PNB Housing Finance Ltd.,PNBHOUSING.NS,2026-12-17,1129.9,,1135.2,1111.1,1129.8,0.01,1226.3,729.6,-7.86,False,False,358827,,Nifty Indices constituents + Yahoo history
+GAIL,GAIL (India) Ltd.,GAIL.NS,2026-12-17,187.01,,189.4,185.48,187.26,-0.13,203.0,134.36,-7.88,False,False,8864664,,Nifty Indices constituents + Yahoo history
+GRANULES,Granules India Ltd.,GRANULES.NS,2026-12-17,849.75,,857.85,842.15,854.2,-0.52,923.65,531.8,-8.0,False,False,373648,,Nifty Indices constituents + Yahoo history
+RADICO,Radico Khaitan Ltd,RADICO.NS,2026-12-17,4422.4,,4448.3,4355.5,4395.0,0.62,4808.6,2500.0,-8.03,False,False,404245,,Nifty Indices constituents + Yahoo history
+PNB,Punjab National Bank,PNB.NS,2026-12-17,143.86,,145.59,143.1,143.1,0.53,156.49,98.5,-8.07,False,False,15372395,,Nifty Indices constituents + Yahoo history
+ULTRACEMCO,UltraTech Cement Ltd.,ULTRACEMCO.NS,2026-12-17,12050.0,,12100.0,11900.0,11990.0,0.5,13110.0,10325.0,-8.09,False,False,158642,,Nifty Indices constituents + Yahoo history
+EMCURE,Emcure Pharmaceuticals Ltd.,EMCURE.NS,2026-12-17,2207.5,,2226.9,2150.0,2178.2,1.35,2403.8,1356.0,-8.17,False,False,141780,,Nifty Indices constituents + Yahoo history
+LODHA,Lodha Developers Ltd.,LODHA.NS,2026-12-17,1235.0,,1272.0,1230.0,1249.0,-1.12,1344.95,650.8,-8.18,False,False,1201291,,Nifty Indices constituents + Yahoo history
+SIEMENS,Siemens Ltd.,SIEMENS.NS,2026-12-17,3807.0,,4064.4,3787.1,3765.0,1.12,4149.4,2826.0,-8.25,False,False,2940265,,Nifty Indices constituents + Yahoo history
+GRAPHITE,Graphite India Ltd.,GRAPHITE.NS,2026-12-17,802.1,,811.9,778.4,774.7,3.54,874.35,522.75,-8.26,False,False,1174847,,Nifty Indices constituents + Yahoo history
+ABBOTINDIA,Abbott India Ltd.,ABBOTINDIA.NS,2026-12-17,26790.0,,27075.0,26670.0,26925.0,-0.5,29250.0,24650.0,-8.41,False,False,3247,,Nifty Indices constituents + Yahoo history
+IGIL,International Gemological Institute Ltd.,IGIL.NS,2026-12-17,464.4,,465.8,449.8,448.85,3.46,507.35,287.0,-8.47,False,False,928828,,Nifty Indices constituents + Yahoo history
+FEDERALBNK,Federal Bank Ltd.,FEDERALBNK.NS,2026-12-17,346.0,,348.35,340.85,344.5,0.44,378.05,242.3,-8.48,False,False,4277768,,Nifty Indices constituents + Yahoo history
+INDUSINDBK,IndusInd Bank Ltd.,INDUSINDBK.NS,2026-12-17,985.7,,988.75,963.15,981.85,0.39,1077.85,750.5,-8.55,False,False,1855206,,Nifty Indices constituents + Yahoo history
+AEGISLOG,Aegis Logistics Ltd.,AEGISLOG.NS,2026-12-17,1396.3,,1400.0,1340.6,1349.8,3.44,1528.7,576.1,-8.66,False,False,637636,,Nifty Indices constituents + Yahoo history
+PTCIL,PTC Industries Ltd.,PTCIL.NS,2026-12-17,25475.0,,25720.0,25270.0,25265.0,0.83,27890.0,14499.0,-8.66,False,False,24065,,Nifty Indices constituents + Yahoo history
+SHYAMMETL,Shyam Metalics and Energy Ltd.,SHYAMMETL.NS,2026-12-17,1303.2,,1319.9,1292.3,1306.5,-0.25,1427.0,746.0,-8.68,False,False,115852,,Nifty Indices constituents + Yahoo history
+BAJFINANCE,Bajaj Finance Ltd.,BAJFINANCE.NS,2026-12-17,1072.6,,1086.7,1043.6,1079.2,-0.61,1176.4,787.9,-8.82,False,False,6043611,,Nifty Indices constituents + Yahoo history
+LICI,Life Insurance Corporation of India,LICI.NS,2026-12-17,413.9,,415.7,410.3,414.0,-0.02,454.0,360.75,-8.83,False,False,4712201,,Nifty Indices constituents + Yahoo history
+GRASIM,Grasim Industries Ltd.,GRASIM.NS,2026-12-17,3107.8,,3177.0,3078.0,3137.1,-0.93,3411.1,2502.5,-8.89,False,False,394126,,Nifty Indices constituents + Yahoo history
+M&M,Mahindra & Mahindra Ltd.,M&M.NS,2026-12-17,3492.4,,3498.3,3405.0,3489.2,0.09,3839.9,2744.3,-9.05,False,False,2137769,,Nifty Indices constituents + Yahoo history
+NAUKRI,Info Edge (India) Ltd.,NAUKRI.NS,2026-12-17,1262.2,,1276.5,1248.2,1263.0,-0.06,1391.0,908.3,-9.26,False,False,401529,,Nifty Indices constituents + Yahoo history
+DELHIVERY,Delhivery Ltd.,DELHIVERY.NS,2026-12-17,475.4,,476.4,468.35,472.1,0.7,524.0,364.65,-9.27,False,False,1429084,,Nifty Indices constituents + Yahoo history
+POLYMED,Poly Medicure Ltd.,POLYMED.NS,2026-12-17,1733.5,,1740.0,1686.1,1702.3,1.83,1913.7,1182.0,-9.42,False,False,127263,,Nifty Indices constituents + Yahoo history
+UNIONBANK,Union Bank of India,UNIONBANK.NS,2026-12-17,198.94,,200.2,195.8,195.65,1.68,219.72,148.12,-9.46,False,False,9963211,,Nifty Indices constituents + Yahoo history
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd.,BAJAJHLDNG.NS,2026-12-17,11676.0,,11941.0,11520.0,11736.0,-0.51,12899.0,8588.0,-9.48,False,False,27869,,Nifty Indices constituents + Yahoo history
+TITAN,Titan Company Ltd.,TITAN.NS,2026-12-17,4694.6,,4757.7,4683.0,4734.0,-0.83,5186.7,3825.0,-9.49,False,False,777946,,Nifty Indices constituents + Yahoo history
+GLAXO,Glaxosmithkline Pharmaceuticals Ltd.,GLAXO.NS,2026-12-17,2817.6,,2863.0,2796.0,2817.5,0.0,3120.7,2088.1,-9.71,False,False,114627,,Nifty Indices constituents + Yahoo history
+PARADEEP,Paradeep Phosphates Ltd.,PARADEEP.NS,2026-12-17,153.65,,155.4,148.97,152.0,1.09,170.5,99.7,-9.88,False,False,3100160,,Nifty Indices constituents + Yahoo history
+PHOENIXLTD,Phoenix Mills Ltd.,PHOENIXLTD.NS,2026-12-17,2306.0,,2320.0,2272.6,2293.2,0.56,2564.7,1465.6,-10.09,False,False,385393,,Nifty Indices constituents + Yahoo history
+UNITDSPR,United Spirits Ltd.,UNITDSPR.NS,2026-12-17,1405.1,,1419.9,1392.8,1420.0,-1.05,1563.4,1210.8,-10.13,False,False,211072,,Nifty Indices constituents + Yahoo history
+CHOICEIN,Choice International Ltd.,CHOICEIN.NS,2026-12-17,773.25,,802.9,760.5,789.85,-2.1,860.5,568.7,-10.14,False,False,1265260,,Nifty Indices constituents + Yahoo history
+PRESTIGE,Prestige Estates Projects Ltd.,PRESTIGE.NS,2026-12-17,1698.9,,1729.0,1688.3,1736.7,-2.18,1891.9,1090.0,-10.2,False,False,1328228,,Nifty Indices constituents + Yahoo history
+BELRISE,Belrise Industries Ltd.,BELRISE.NS,2026-12-17,240.44,,243.5,239.31,244.57,-1.69,268.2,155.25,-10.35,False,False,1576610,,Nifty Indices constituents + Yahoo history
+BANKINDIA,Bank of India,BANKINDIA.NS,2026-12-17,164.82,,167.69,163.0,163.3,0.93,184.0,123.64,-10.42,False,False,9697016,,Nifty Indices constituents + Yahoo history
+TATACONSUM,Tata Consumer Products Ltd.,TATACONSUM.NS,2026-12-17,1149.0,,1156.8,1139.4,1152.9,-0.34,1282.7,916.0,-10.42,False,False,691343,,Nifty Indices constituents + Yahoo history
+INDIANB,Indian Bank,INDIANB.NS,2026-12-17,896.4,,905.8,893.9,896.2,0.02,1000.9,767.9,-10.44,False,False,1220475,,Nifty Indices constituents + Yahoo history
+BANKBARODA,Bank of Baroda,BANKBARODA.NS,2026-12-17,291.15,,293.5,284.75,287.2,1.38,325.5,223.82,-10.55,False,False,8826636,,Nifty Indices constituents + Yahoo history
+BEL,Bharat Electronics Ltd.,BEL.NS,2026-12-17,423.0,,426.2,419.95,423.2,-0.05,473.45,354.55,-10.66,False,False,7814764,,Nifty Indices constituents + Yahoo history
+MGL,Mahanagar Gas Ltd.,MGL.NS,2026-12-17,1117.4,,1124.9,1115.6,1120.1,-0.24,1252.0,900.0,-10.75,False,False,46922,,Nifty Indices constituents + Yahoo history
+KFINTECH,Kfin Technologies Ltd.,KFINTECH.NS,2026-12-17,995.45,,1009.0,976.05,988.9,0.66,1115.8,784.0,-10.79,False,False,1274933,,Nifty Indices constituents + Yahoo history
+CHOLAFIN,Cholamandalam Investment and Finance Company Ltd.,CHOLAFIN.NS,2026-12-17,1741.9,,1755.4,1719.7,1745.7,-0.22,1952.5,1299.4,-10.79,False,False,1521096,,Nifty Indices constituents + Yahoo history
+GABRIEL,Gabriel India Ltd.,GABRIEL.NS,2026-12-17,1506.7,,1510.0,1444.0,1478.0,1.94,1690.0,795.7,-10.85,False,False,260270,,Nifty Indices constituents + Yahoo history
+LICHSGFIN,LIC Housing Finance Ltd.,LICHSGFIN.NS,2026-12-17,557.25,,565.7,555.5,561.8,-0.81,625.8,458.9,-10.95,False,False,977766,,Nifty Indices constituents + Yahoo history
+BSE,BSE Ltd.,BSE.NS,2026-12-17,3953.0,,4037.0,3923.0,4038.0,-2.11,4446.8,2530.0,-11.1,False,False,3603495,,Nifty Indices constituents + Yahoo history
+ICICIPRULI,ICICI Prudential Life Insurance Company Ltd.,ICICIPRULI.NS,2026-12-16,467.15,,469.55,462.55,463.5,0.79,525.75,401.65,-11.15,False,False,601040,,Nifty Indices constituents + Yahoo history
+PWL,Physicswallah Ltd.,PWL.NS,2026-12-17,141.63,,142.35,137.16,139.6,1.45,159.43,77.72,-11.16,False,False,5263118,,Nifty Indices constituents + Yahoo history
+BEML,BEML Ltd.,BEML.NS,2026-12-17,2312.7,,2363.9,2300.1,2346.4,-1.44,2607.0,1355.0,-11.29,False,False,205085,,Nifty Indices constituents + Yahoo history
+FORTIS,Fortis Healthcare Ltd.,FORTIS.NS,2026-12-17,894.7,,904.0,879.0,888.25,0.73,1010.1,704.95,-11.42,False,False,851932,,Nifty Indices constituents + Yahoo history
+LTFOODS,LT Foods Ltd.,LTFOODS.NS,2026-12-17,433.7,,438.5,421.0,431.2,0.58,490.7,333.15,-11.62,False,False,409731,,Nifty Indices constituents + Yahoo history
+ABDL,Allied Blenders and Distillers Ltd.,ABDL.NS,2026-12-17,810.25,,835.85,806.6,831.0,-2.5,916.75,382.1,-11.62,False,False,211245,,Nifty Indices constituents + Yahoo history
+CAMS,Computer Age Management Services Ltd.,CAMS.NS,2026-12-17,746.6,,747.5,730.85,740.5,0.82,844.9,611.4,-11.63,False,False,1256301,,Nifty Indices constituents + Yahoo history
+KPIL,Kalpataru Projects International Ltd.,KPIL.NS,2026-12-17,1314.1,,1319.9,1278.0,1277.9,2.83,1490.0,1007.1,-11.81,False,False,167374,,Nifty Indices constituents + Yahoo history
+ALKEM,Alkem Laboratories Ltd.,ALKEM.NS,2026-12-17,5219.5,,5254.0,5162.0,5210.0,0.18,5933.5,4811.0,-12.03,False,False,83237,,Nifty Indices constituents + Yahoo history
+NHPC,NHPC Ltd.,NHPC.NS,2026-12-17,76.36,,76.6,75.8,76.28,0.1,86.83,68.79,-12.06,False,False,3820360,,Nifty Indices constituents + Yahoo history
+JSWINFRA,JSW Infrastructure Ltd.,JSWINFRA.NS,2026-12-17,330.05,,330.4,320.55,321.85,2.55,375.5,233.42,-12.1,False,False,2057300,,Nifty Indices constituents + Yahoo history
+ASIANPAINT,Asian Paints Ltd.,ASIANPAINT.NS,2026-12-17,2559.4,,2575.0,2532.0,2583.3,-0.93,2914.5,2115.0,-12.18,False,False,451073,,Nifty Indices constituents + Yahoo history
+AJANTPHARM,Ajanta Pharmaceuticals Ltd.,AJANTPHARM.NS,2026-12-17,3329.7,,3344.6,3236.7,3284.7,1.37,3796.0,2545.8,-12.28,False,False,110392,,Nifty Indices constituents + Yahoo history
+SBIN,State Bank of India,SBIN.NS,2026-12-17,1082.8,,1092.8,1070.7,1074.0,0.82,1234.7,933.9,-12.3,False,False,8010970,,Nifty Indices constituents + Yahoo history
+KIMS,Krishna Institute of Medical Sciences Ltd.,KIMS.NS,2026-12-17,752.25,,755.0,736.25,742.65,1.29,858.0,575.8,-12.33,False,False,327021,,Nifty Indices constituents + Yahoo history
+KAJARIACER,Kajaria Ceramics Ltd.,KAJARIACER.NS,2026-12-17,1117.8,,1131.7,1112.8,1121.8,-0.36,1275.0,869.6,-12.33,False,False,86516,,Nifty Indices constituents + Yahoo history
+SOLARINDS,Solar Industries India Ltd.,SOLARINDS.NS,2026-12-17,19900.0,,20235.0,19800.0,19985.0,-0.43,22700.0,11646.0,-12.33,False,False,68432,,Nifty Indices constituents + Yahoo history
+BAJAJFINSV,Bajaj Finserv Ltd.,BAJAJFINSV.NS,2026-12-17,1855.0,,1871.2,1844.6,1872.4,-0.93,2118.5,1597.0,-12.44,False,False,628453,,Nifty Indices constituents + Yahoo history
+ZENTEC,Zen Technologies Ltd.,ZENTEC.NS,2026-12-17,1857.7,,1893.9,1830.4,1859.4,-0.09,2124.0,1223.0,-12.54,False,False,285973,,Nifty Indices constituents + Yahoo history
+HINDUNILVR,Hindustan Unilever Ltd.,HINDUNILVR.NS,2026-12-17,2167.0,,2191.0,2151.8,2175.0,-0.37,2479.6,1758.2,-12.61,False,False,856499,,Nifty Indices constituents + Yahoo history
+TATACAP,Tata Capital Ltd.,TATACAP.NS,2026-12-17,340.45,,342.2,333.15,336.5,1.17,390.2,296.0,-12.75,False,False,783234,,Nifty Indices constituents + Yahoo history
+HDFCBANK,HDFC Bank Ltd.,HDFCBANK.NS,2026-12-17,877.5,,878.05,858.0,879.0,-0.17,1006.4,669.2,-12.81,False,False,29840170,,Nifty Indices constituents + Yahoo history
+PGEL,PG Electroplast Ltd.,PGEL.NS,2026-12-17,561.5,,565.0,546.1,560.65,0.15,644.4,436.55,-12.86,False,False,626333,,Nifty Indices constituents + Yahoo history
+LUPIN,Lupin Ltd.,LUPIN.NS,2026-12-17,2202.1,,2208.0,2120.0,2151.0,2.38,2529.5,1892.9,-12.94,False,False,1662083,,Nifty Indices constituents + Yahoo history
+MAHABANK,Bank of Maharashtra,MAHABANK.NS,2026-12-17,93.56,,95.35,93.25,94.85,-1.36,107.56,56.0,-13.02,False,False,29024965,,Nifty Indices constituents + Yahoo history
+HEROMOTOCO,Hero MotoCorp Ltd.,HEROMOTOCO.NS,2026-12-17,5253.0,,5293.0,5220.0,5273.5,-0.39,6049.0,4671.5,-13.16,False,False,274394,,Nifty Indices constituents + Yahoo history
+ENRIN,Siemens Energy India Ltd.,ENRIN.NS,2026-12-17,3444.0,,3509.8,3390.3,3405.0,1.15,3968.0,2115.0,-13.21,False,False,647321,,Nifty Indices constituents + Yahoo history
+WOCKPHARMA,Wockhardt Ltd.,WOCKPHARMA.NS,2026-12-17,2247.7,,2279.0,2206.9,2252.4,-0.21,2596.0,1086.7,-13.42,False,False,835416,,Nifty Indices constituents + Yahoo history
+BLUESTARCO,Blue Star Ltd.,BLUESTARCO.NS,2026-12-17,1754.4,,1770.8,1707.1,1720.0,2.0,2029.6,1432.3,-13.56,False,False,182021,,Nifty Indices constituents + Yahoo history
+DOMS,DOMS Industries Ltd.,DOMS.NS,2026-12-17,2379.8,,2396.0,2305.0,2348.7,1.32,2755.0,1775.0,-13.62,False,False,13728,,Nifty Indices constituents + Yahoo history
+CEATLTD,Ceat Ltd.,CEATLTD.NS,2026-12-17,3565.7,,3645.0,3545.2,3649.5,-2.3,4128.3,3012.6,-13.63,False,False,74517,,Nifty Indices constituents + Yahoo history
+TBOTEK,TBO Tek Ltd.,TBOTEK.NS,2026-12-17,1530.2,,1534.2,1496.3,1521.1,0.6,1772.5,1004.2,-13.67,False,False,41034,,Nifty Indices constituents + Yahoo history
+JSWCEMENT,JSW Cement Ltd.,JSWCEMENT.NS,2026-12-17,123.32,,123.69,121.24,122.08,1.02,143.4,109.6,-14.0,False,False,586039,,Nifty Indices constituents + Yahoo history
+ELGIEQUIP,Elgi Equipments Ltd.,ELGIEQUIP.NS,2026-12-17,561.8,,574.25,559.6,573.2,-1.99,653.4,408.25,-14.02,False,False,167038,,Nifty Indices constituents + Yahoo history
+NUVAMA,Nuvama Wealth Management Ltd.,NUVAMA.NS,2026-12-17,1775.0,,1788.0,1745.6,1767.8,0.41,2066.0,1096.9,-14.09,False,False,194926,,Nifty Indices constituents + Yahoo history
+TATACOMM,Tata Communications Ltd.,TATACOMM.NS,2026-12-17,1805.3,,1860.0,1799.9,1839.5,-1.86,2110.0,1322.5,-14.44,False,False,179262,,Nifty Indices constituents + Yahoo history
+ACMESOLAR,ACME Solar Holdings Ltd.,ACMESOLAR.NS,2026-12-17,407.8,,413.6,402.0,405.3,0.62,476.9,195.9,-14.49,False,False,632481,,Nifty Indices constituents + Yahoo history
+GESHIP,Great Eastern Shipping Co. Ltd.,GESHIP.NS,2026-12-17,1536.7,,1560.6,1503.0,1543.8,-0.46,1798.0,1065.0,-14.53,False,False,473823,,Nifty Indices constituents + Yahoo history
+DEEPAKNTR,Deepak Nitrite Ltd.,DEEPAKNTR.NS,2026-12-17,1620.5,,1648.0,1611.0,1633.5,-0.8,1897.9,1280.0,-14.62,False,False,177463,,Nifty Indices constituents + Yahoo history
+BALKRISIND,Balkrishna Industries Ltd.,BALKRISIND.NS,2026-12-17,2369.4,,2401.8,2341.3,2396.6,-1.13,2775.0,1964.7,-14.62,False,False,127698,,Nifty Indices constituents + Yahoo history
+GODREJPROP,Godrej Properties Ltd.,GODREJPROP.NS,2026-12-17,1860.0,,1916.9,1851.0,1911.1,-2.67,2180.0,1434.0,-14.68,False,False,920667,,Nifty Indices constituents + Yahoo history
+CGCL,Capri Global Capital Ltd.,CGCL.NS,2026-12-17,245.09,,247.0,243.74,246.96,-0.76,287.45,151.1,-14.74,False,False,4995950,,Nifty Indices constituents + Yahoo history
+SBILIFE,SBI Life Insurance Company Ltd.,SBILIFE.NS,2026-12-17,1812.5,,1839.5,1786.0,1804.1,0.47,2132.0,1607.7,-14.99,False,False,1122984,,Nifty Indices constituents + Yahoo history
+SRF,SRF Ltd.,SRF.NS,2026-12-17,2668.0,,2670.6,2608.2,2629.0,1.48,3143.0,2178.3,-15.11,False,False,267337,,Nifty Indices constituents + Yahoo history
+TRIDENT,Trident Ltd.,TRIDENT.NS,2026-12-17,26.22,,26.6,25.4,25.62,2.34,30.94,20.15,-15.26,False,False,21101931,,Nifty Indices constituents + Yahoo history
+PAYTM,One 97 Communications Ltd.,PAYTM.NS,2026-12-17,1660.8,,1662.4,1626.0,1650.4,0.63,1960.0,930.6,-15.27,False,False,2681182,,Nifty Indices constituents + Yahoo history
+DIXON,Dixon Technologies (India) Ltd.,DIXON.NS,2026-12-17,12680.0,,12769.0,12352.0,12507.0,1.38,15000.0,9600.0,-15.47,False,False,243253,,Nifty Indices constituents + Yahoo history
+JINDALSTEL,Jindal Steel Ltd.,JINDALSTEL.NS,2026-12-17,1104.0,,1117.9,1093.5,1101.0,0.27,1306.2,979.1,-15.48,False,False,298244,,Nifty Indices constituents + Yahoo history
+BHARATFORG,Bharat Forge Ltd.,BHARATFORG.NS,2026-12-17,1932.8,,1941.0,1910.0,1932.2,0.03,2295.0,1366.7,-15.78,False,False,566498,,Nifty Indices constituents + Yahoo history
+GILLETTE,Gillette India Ltd.,GILLETTE.NS,2026-12-17,7513.5,,7582.0,7430.0,7556.0,-0.56,8925.0,6860.0,-15.82,False,False,11284,,Nifty Indices constituents + Yahoo history
+MRF,MRF Ltd.,MRF.NS,2026-12-17,130690.0,,131560.0,130100.0,131625.0,-0.71,155385.0,115190.0,-15.89,False,False,2287,,Nifty Indices constituents + Yahoo history
+SAREGAMA,Saregama India Ltd,SAREGAMA.NS,2026-12-17,582.15,,584.8,536.2,541.95,7.42,693.4,307.05,-16.04,False,False,1112110,,Nifty Indices constituents + Yahoo history
+COROMANDEL,Coromandel International Ltd.,COROMANDEL.NS,2026-12-17,2095.5,,2105.6,2035.0,2055.9,1.93,2499.0,1651.1,-16.15,False,False,228511,,Nifty Indices constituents + Yahoo history
+NESTLEIND,Nestle India Ltd.,NESTLEIND.NS,2026-12-17,1302.0,,1316.2,1292.0,1315.0,-0.99,1553.0,1147.4,-16.16,False,False,967015,,Nifty Indices constituents + Yahoo history
+BALRAMCHIN,Balrampur Chini Mills Ltd.,BALRAMCHIN.NS,2026-12-17,654.45,,663.95,641.4,649.0,0.84,780.95,393.55,-16.2,False,False,675551,,Nifty Indices constituents + Yahoo history
+USHAMART,Usha Martin Ltd.,USHAMART.NS,2026-12-17,454.55,,456.15,433.25,446.75,1.75,542.6,380.0,-16.23,False,False,762216,,Nifty Indices constituents + Yahoo history
+DEEPAKFERT,Deepak Fertilisers & Petrochemicals Corp. Ltd.,DEEPAKFERT.NS,2026-12-17,1407.5,,1415.0,1372.9,1399.5,0.57,1681.0,866.4,-16.27,False,False,96498,,Nifty Indices constituents + Yahoo history
+AUBANK,AU Small Finance Bank Ltd.,AUBANK.NS,2026-12-17,957.0,,958.9,946.0,956.5,0.05,1144.1,831.65,-16.35,False,False,1006003,,Nifty Indices constituents + Yahoo history
+SCHAEFFLER,Schaeffler India Ltd.,SCHAEFFLER.NS,2026-12-17,3728.7,,3760.6,3675.0,3682.9,1.24,4467.7,3420.0,-16.54,False,False,132496,,Nifty Indices constituents + Yahoo history
+APOLLOTYRE,Apollo Tyres Ltd.,APOLLOTYRE.NS,2026-12-17,442.25,,446.1,438.05,446.6,-0.97,532.0,365.3,-16.87,False,False,626022,,Nifty Indices constituents + Yahoo history
+SHREECEM,Shree Cement Ltd.,SHREECEM.NS,2026-12-17,23335.0,,23430.0,22850.0,23395.0,-0.26,28090.0,21355.0,-16.93,False,False,34573,,Nifty Indices constituents + Yahoo history
+CGPOWER,CG Power and Industrial Solutions Ltd.,CGPOWER.NS,2026-12-17,814.0,,831.95,801.0,792.0,2.78,980.9,525.5,-17.01,False,False,6898599,,Nifty Indices constituents + Yahoo history
+SUNTV,Sun TV Network Ltd.,SUNTV.NS,2026-12-17,592.0,,599.45,583.2,588.3,0.63,713.85,447.2,-17.07,False,False,204662,,Nifty Indices constituents + Yahoo history
+BAJAJ-AUTO,Bajaj Auto Ltd.,BAJAJ-AUTO.NS,2026-12-17,10311.0,,10478.0,10291.0,10480.0,-1.61,12470.0,8624.0,-17.31,False,False,272908,,Nifty Indices constituents + Yahoo history
+CRISIL,CRISIL Ltd.,CRISIL.NS,2026-12-17,4025.0,,4069.9,3880.0,3886.0,3.58,4872.7,3686.0,-17.4,False,False,164942,,Nifty Indices constituents + Yahoo history
+JKCEMENT,J.K. Cement Ltd.,JKCEMENT.NS,2026-12-17,5042.5,,5059.5,5001.0,5061.0,-0.37,6105.0,4671.5,-17.4,False,False,16932,,Nifty Indices constituents + Yahoo history
+POWERINDIA,Hitachi Energy India Ltd.,POWERINDIA.NS,2026-12-17,32020.0,,32550.0,31535.0,31110.0,2.93,38785.0,16111.0,-17.44,False,False,162752,,Nifty Indices constituents + Yahoo history
+BLS,BLS International Services Ltd.,BLS.NS,2026-12-17,280.5,,289.0,253.37,248.37,12.94,340.0,203.15,-17.5,False,False,44145465,,Nifty Indices constituents + Yahoo history
+TMCV,Tata Motors Ltd.,TMCV.NS,2026-12-17,419.65,,422.65,409.8,413.8,1.41,509.0,357.05,-17.55,False,False,5066494,,Nifty Indices constituents + Yahoo history
+KARURVYSYA,Karur Vysya Bank Ltd.,KARURVYSYA.NS,2026-12-17,327.15,,328.25,321.4,322.55,1.43,397.85,245.26,-17.77,False,False,2792539,,Nifty Indices constituents + Yahoo history
+POWERGRID,Power Grid Corporation of India Ltd.,POWERGRID.NS,2026-12-17,267.05,,267.6,262.45,264.15,1.1,324.95,242.3,-17.82,False,False,5849778,,Nifty Indices constituents + Yahoo history
+NUVOCO,Nuvoco Vistas Corporation Ltd.,NUVOCO.NS,2026-12-17,326.95,,333.75,322.5,335.05,-2.42,398.0,276.25,-17.85,False,False,226138,,Nifty Indices constituents + Yahoo history
+SOBHA,Sobha Ltd.,SOBHA.NS,2026-12-17,1315.1,,1329.6,1280.1,1290.6,1.9,1601.8,1112.1,-17.9,False,False,81570,,Nifty Indices constituents + Yahoo history
+FSL,Firstsource Solutions Ltd.,FSL.NS,2026-12-17,293.85,,300.0,292.35,299.55,-1.9,358.0,202.0,-17.92,False,False,501454,,Nifty Indices constituents + Yahoo history
+BRIGADE,Brigade Enterprises Ltd.,BRIGADE.NS,2026-12-17,601.4,,607.95,587.55,596.65,0.8,735.0,450.75,-18.18,False,False,120685,,Nifty Indices constituents + Yahoo history
+ICICIGI,ICICI Lombard General Insurance Company Ltd.,ICICIGI.NS,2026-12-17,1644.3,,1675.1,1644.3,1660.0,-0.95,2021.5,1423.1,-18.66,False,False,504078,,Nifty Indices constituents + Yahoo history
+ERIS,Eris Lifesciences Ltd.,ERIS.NS,2026-12-17,1287.3,,1300.0,1260.0,1269.4,1.41,1583.5,1069.0,-18.71,False,False,27475,,Nifty Indices constituents + Yahoo history
+AARTIIND,Aarti Industries Ltd.,AARTIIND.NS,2026-12-17,448.25,,452.0,434.55,437.15,2.54,551.75,338.05,-18.76,False,False,503970,,Nifty Indices constituents + Yahoo history
+MPHASIS,MphasiS Ltd.,MPHASIS.NS,2026-12-17,2415.0,,2460.4,2410.0,2462.0,-1.91,2975.0,2013.0,-18.82,False,False,947690,,Nifty Indices constituents + Yahoo history
+BHARTIHEXA,Bharti Hexacom Ltd.,BHARTIHEXA.NS,2026-12-17,1498.9,,1517.0,1495.5,1510.6,-0.77,1850.5,1359.2,-19.0,False,False,104780,,Nifty Indices constituents + Yahoo history
+RAINBOW,Rainbow Childrens Medicare Ltd.,RAINBOW.NS,2026-12-17,1304.0,,1337.9,1301.0,1326.1,-1.67,1610.0,1084.0,-19.01,False,False,216420,,Nifty Indices constituents + Yahoo history
+HCLTECH,HCL Technologies Ltd.,HCLTECH.NS,2026-12-17,1433.5,,1463.4,1432.6,1462.0,-1.95,1780.1,1030.0,-19.47,False,False,2792490,,Nifty Indices constituents + Yahoo history
+APARINDS,Apar Industries Ltd.,APARINDS.NS,2026-12-17,15492.0,,15684.0,14733.0,14669.0,5.61,19265.0,6801.0,-19.58,False,False,481409,,Nifty Indices constituents + Yahoo history
+BAJAJHFL,Bajaj Housing Finance Ltd.,BAJAJHFL.NS,2026-12-17,79.02,,79.13,77.41,78.19,1.06,98.29,72.65,-19.61,False,False,3156965,,Nifty Indices constituents + Yahoo history
+GMRAIRPORT,GMR Airports Ltd.,GMRAIRPORT.NS,2026-12-17,92.9,,94.24,92.35,93.6,-0.75,115.64,84.11,-19.66,False,False,8976861,,Nifty Indices constituents + Yahoo history
+HYUNDAI,Hyundai Motor India Ltd.,HYUNDAI.NS,2026-12-17,1900.0,,1941.1,1887.8,1931.0,-1.61,2366.8,1658.0,-19.72,False,False,474257,,Nifty Indices constituents + Yahoo history
+CARBORUNIV,Carborundum Universal Ltd.,CARBORUNIV.NS,2026-12-17,1098.0,,1102.0,1073.1,1093.2,0.44,1368.9,735.2,-19.79,False,False,192418,,Nifty Indices constituents + Yahoo history
+SAGILITY,Sagility Ltd.,SAGILITY.NS,2026-12-17,43.55,,43.93,43.14,43.88,-0.75,54.3,35.83,-19.8,False,False,15730669,,Nifty Indices constituents + Yahoo history
+JSWENERGY,JSW Energy Ltd.,JSWENERGY.NS,2026-12-17,495.0,,496.35,488.0,493.05,0.4,617.35,427.75,-19.82,False,False,773445,,Nifty Indices constituents + Yahoo history
+OIL,Oil India Ltd.,OIL.NS,2026-12-17,423.6,,424.35,413.1,419.35,1.01,531.0,396.3,-20.23,False,False,1567598,,Nifty Indices constituents + Yahoo history
+AFFLE,Affle 3i Ltd.,AFFLE.NS,2026-12-17,1454.4,,1471.5,1435.0,1455.0,-0.04,1829.1,1251.3,-20.49,False,False,306763,,Nifty Indices constituents + Yahoo history
+CEMPRO,Cemindia Projects Ltd.,CEMPRO.NS,2026-12-17,1310.2,,1323.8,1289.6,1324.4,-1.07,1649.2,503.3,-20.56,False,False,99891,,Nifty Indices constituents + Yahoo history
+NAM-INDIA,Nippon Life India Asset Management Ltd.,NAM-INDIA.NS,2026-12-17,1008.4,,1034.9,1006.1,1024.0,-1.52,1269.5,795.8,-20.57,False,False,2057277,,Nifty Indices constituents + Yahoo history
+MSUMI,Motherson Sumi Wiring India Ltd.,MSUMI.NS,2026-12-17,42.56,,42.7,41.64,42.51,0.12,53.59,32.7,-20.58,False,False,7092207,,Nifty Indices constituents + Yahoo history
+EXIDEIND,Exide Industries Ltd.,EXIDEIND.NS,2026-12-17,393.9,,398.05,389.45,396.45,-0.64,496.4,287.0,-20.65,False,False,519959,,Nifty Indices constituents + Yahoo history
+ICICIAMC,ICICI Prudential Asset Management Company Ltd.,ICICIAMC.NS,2026-12-17,2862.1,,2872.3,2831.0,2847.7,0.51,3611.0,2530.0,-20.74,False,False,143820,,Nifty Indices constituents + Yahoo history
+CENTRALBK,Central Bank of India,CENTRALBK.NS,2026-12-17,32.43,,32.82,32.39,32.76,-1.01,40.92,28.26,-20.75,False,False,9954214,,Nifty Indices constituents + Yahoo history
+COALINDIA,Coal India Ltd.,COALINDIA.NS,2026-12-17,387.3,,388.2,381.85,382.2,1.33,491.25,380.4,-21.16,False,False,4846382,,Nifty Indices constituents + Yahoo history
+CCL,CCL Products (I) Ltd.,CCL.NS,2026-12-17,978.8,,989.1,973.0,984.2,-0.55,1242.2,885.7,-21.2,False,False,65581,,Nifty Indices constituents + Yahoo history
+WHIRLPOOL,Whirlpool of India Ltd.,WHIRLPOOL.NS,2026-12-17,809.85,,818.0,802.45,807.45,0.3,1029.95,706.0,-21.37,False,False,586969,,Nifty Indices constituents + Yahoo history
+TIMKEN,Timken India Ltd.,TIMKEN.NS,2026-12-17,3081.1,,3099.7,3040.6,3084.6,-0.11,3925.0,2687.9,-21.5,False,False,81390,,Nifty Indices constituents + Yahoo history
+GICRE,General Insurance Corporation of India,GICRE.NS,2026-12-17,328.05,,331.85,325.4,329.7,-0.5,417.95,308.0,-21.51,False,False,203961,,Nifty Indices constituents + Yahoo history
+TATAINVEST,Tata Investment Corporation Ltd.,TATAINVEST.NS,2026-12-17,595.15,,599.6,589.25,596.55,-0.23,762.25,538.85,-21.92,False,False,144114,,Nifty Indices constituents + Yahoo history
+INDUSTOWER,Indus Towers Ltd.,INDUSTOWER.NS,2026-12-17,375.9,,379.5,375.9,377.0,-0.29,481.5,355.55,-21.93,False,False,1914246,,Nifty Indices constituents + Yahoo history
+VBL,Varun Beverages Ltd.,VBL.NS,2026-12-17,433.0,,441.75,408.4,416.8,3.89,555.8,381.0,-22.09,False,False,11981171,,Nifty Indices constituents + Yahoo history
+CANFINHOME,Can Fin Homes Ltd.,CANFINHOME.NS,2026-12-17,756.85,,759.25,739.35,747.4,1.26,971.5,693.0,-22.09,False,False,63394,,Nifty Indices constituents + Yahoo history
+DEVYANI,Devyani International Ltd.,DEVYANI.NS,2026-12-17,124.39,,125.19,121.46,123.24,0.93,159.66,91.55,-22.09,False,False,5398081,,Nifty Indices constituents + Yahoo history
+BRITANNIA,Britannia Industries Ltd.,BRITANNIA.NS,2026-12-17,4880.0,,4921.1,4831.7,4935.0,-1.11,6271.0,4499.9,-22.18,False,False,238274,,Nifty Indices constituents + Yahoo history
+LTF,L&T Finance Ltd.,LTF.NS,2026-12-17,263.45,,268.5,262.1,265.6,-0.81,338.6,229.2,-22.19,False,False,9219576,,Nifty Indices constituents + Yahoo history
+MARUTI,Maruti Suzuki India Ltd.,MARUTI.NS,2026-12-17,13507.0,,13615.0,13271.0,13600.0,-0.68,17370.0,10985.0,-22.24,False,False,220968,,Nifty Indices constituents + Yahoo history
+HINDALCO,Hindalco Industries Ltd.,HINDALCO.NS,2026-12-17,914.15,,930.7,910.3,925.0,-1.17,1176.0,835.95,-22.27,False,False,6309381,,Nifty Indices constituents + Yahoo history
+NIVABUPA,Niva Bupa Health Insurance Company Ltd.,NIVABUPA.NS,2026-12-17,71.04,,73.54,70.51,73.44,-3.27,91.4,67.5,-22.28,False,False,983374,,Nifty Indices constituents + Yahoo history
+CARTRADE,Cartrade Tech Ltd.,CARTRADE.NS,2026-12-17,2525.4,,2629.0,2512.1,2627.4,-3.88,3254.0,1600.0,-22.39,False,False,161411,,Nifty Indices constituents + Yahoo history
+JSL,Jindal Stainless Ltd.,JSL.NS,2026-12-17,685.1,,691.2,683.4,690.6,-0.8,884.0,652.25,-22.5,False,False,94369,,Nifty Indices constituents + Yahoo history
+IREDA,Indian Renewable Energy Development Agency Ltd.,IREDA.NS,2026-12-17,115.84,,116.85,115.11,116.86,-0.87,149.48,98.78,-22.5,False,False,2109208,,Nifty Indices constituents + Yahoo history
+HDFCLIFE,HDFC Life Insurance Company Ltd.,HDFCLIFE.NS,2026-12-17,604.0,,612.75,598.75,612.65,-1.41,779.9,508.05,-22.55,False,False,2176251,,Nifty Indices constituents + Yahoo history
+IOB,Indian Overseas Bank,IOB.NS,2026-12-17,29.43,,29.8,29.34,29.71,-0.94,38.02,28.32,-22.59,False,False,3288328,,Nifty Indices constituents + Yahoo history
+TATACHEM,Tata Chemicals Ltd.,TATACHEM.NS,2026-12-17,661.1,,672.95,658.9,670.15,-1.35,854.85,570.05,-22.66,False,False,360382,,Nifty Indices constituents + Yahoo history
+VTL,Vardhman Textiles Ltd.,VTL.NS,2026-12-17,531.75,,535.0,512.95,525.0,1.29,688.0,391.0,-22.71,False,False,309879,,Nifty Indices constituents + Yahoo history
+IKS,Inventurus Knowledge Solutions Ltd.,IKS.NS,2026-12-17,1522.3,,1556.3,1515.9,1552.9,-1.97,1970.0,1262.0,-22.73,False,False,96746,,Nifty Indices constituents + Yahoo history
+LINDEINDIA,Linde India Ltd.,LINDEINDIA.NS,2026-12-17,6215.5,,6288.5,6195.5,6286.0,-1.12,8049.0,5544.0,-22.78,False,False,11276,,Nifty Indices constituents + Yahoo history
+RELIANCE,Reliance Industries Ltd.,RELIANCE.NS,2026-12-17,1244.0,,1247.2,1227.3,1240.0,0.32,1611.8,1152.2,-22.82,False,False,18361461,,Nifty Indices constituents + Yahoo history
+BERGEPAINT,Berger Paints India Ltd.,BERGEPAINT.NS,2026-12-17,439.0,,453.9,438.15,455.35,-3.59,569.15,391.1,-22.87,False,False,283728,,Nifty Indices constituents + Yahoo history
+CANBK,Canara Bank,CANBK.NS,2026-12-17,125.4,,126.75,125.31,126.01,-0.48,162.89,114.63,-23.02,False,False,16684975,,Nifty Indices constituents + Yahoo history
+TATATECH,Tata Technologies Ltd.,TATATECH.NS,2026-12-17,685.7,,698.0,681.25,695.6,-1.42,891.0,507.4,-23.04,False,False,454480,,Nifty Indices constituents + Yahoo history
+WELCORP,Welspun Corp Ltd.,WELCORP.NS,2026-12-17,2228.8,,2260.0,2198.3,2189.2,1.81,2900.0,710.0,-23.14,False,False,549474,,Nifty Indices constituents + Yahoo history
+HINDPETRO,Hindustan Petroleum Corporation Ltd.,HINDPETRO.NS,2026-12-17,390.75,,390.75,381.9,390.5,0.06,508.45,316.2,-23.15,False,False,2055993,,Nifty Indices constituents + Yahoo history
+NTPC,NTPC Ltd.,NTPC.NS,2026-12-17,318.0,,319.25,315.55,318.6,-0.19,414.4,292.05,-23.26,False,False,4233140,,Nifty Indices constituents + Yahoo history
+VOLTAS,Voltas Ltd.,VOLTAS.NS,2026-12-17,1211.3,,1235.0,1203.1,1231.4,-1.63,1582.5,930.5,-23.46,False,False,356704,,Nifty Indices constituents + Yahoo history
+CUB,City Union Bank Ltd.,CUB.NS,2026-12-17,194.3,,198.52,193.87,195.19,-0.46,253.99,169.84,-23.5,False,False,3834521,,Nifty Indices constituents + Yahoo history
+TARIL,Transformers And Rectifiers (India) Ltd.,TARIL.NS,2026-12-17,284.3,,288.9,281.55,281.35,1.05,372.0,224.05,-23.58,False,False,861694,,Nifty Indices constituents + Yahoo history
+SAPPHIRE,Sapphire Foods India Ltd.,SAPPHIRE.NS,2026-12-17,201.73,,205.4,198.67,202.22,-0.24,265.4,139.91,-23.99,False,False,182701,,Nifty Indices constituents + Yahoo history
+DMART,Avenue Supermarts Ltd.,DMART.NS,2026-12-17,3519.9,,3549.8,3488.5,3538.0,-0.51,4644.0,3102.3,-24.21,False,False,236778,,Nifty Indices constituents + Yahoo history
+CANHLIFE,Canara HSBC Life Insurance Company Ltd.,CANHLIFE.NS,2026-12-17,126.12,,128.65,125.81,128.39,-1.77,166.69,119.16,-24.34,False,False,255408,,Nifty Indices constituents + Yahoo history
+NETWEB,Netweb Technologies India Ltd.,NETWEB.NS,2026-12-17,4395.2,,4466.9,4361.0,4370.7,0.56,5813.0,3006.1,-24.39,False,False,352106,,Nifty Indices constituents + Yahoo history
+SHRIRAMFIN,Shriram Finance Ltd.,SHRIRAMFIN.NS,2026-12-17,871.6,,886.0,866.6,887.9,-1.84,1153.7,810.1,-24.45,False,False,7288897,,Nifty Indices constituents + Yahoo history
+GVT&D,GE Vernova T&D India Ltd.,GVT&D.NS,2026-12-17,4267.0,,4306.0,4193.4,4173.0,2.25,5650.0,2523.2,-24.48,False,False,699213,,Nifty Indices constituents + Yahoo history
+BPCL,Bharat Petroleum Corporation Ltd.,BPCL.NS,2026-12-17,295.3,,295.3,288.1,297.05,-0.59,391.65,266.6,-24.6,False,False,5954050,,Nifty Indices constituents + Yahoo history
+IOC,Indian Oil Corporation Ltd.,IOC.NS,2026-12-17,142.42,,143.29,141.1,142.94,-0.36,188.96,124.92,-24.63,False,False,5853269,,Nifty Indices constituents + Yahoo history
+SIGNATURE,Signatureglobal (India) Ltd.,SIGNATURE.NS,2026-12-17,869.35,,874.0,834.0,836.65,3.91,1153.9,695.0,-24.66,False,False,292845,,Nifty Indices constituents + Yahoo history
+ADANIPOWER,Adani Power Ltd.,ADANIPOWER.NS,2026-12-17,191.52,,192.3,189.14,191.58,-0.03,254.2,128.1,-24.66,False,False,16814823,,Nifty Indices constituents + Yahoo history
+MFSL,Max Financial Services Ltd.,MFSL.NS,2026-12-17,1421.3,,1446.8,1411.3,1447.7,-1.82,1892.5,1172.6,-24.9,False,False,705351,,Nifty Indices constituents + Yahoo history
+TENNIND,Tenneco Clean Air India Ltd.,TENNIND.NS,2026-12-17,493.1,,497.3,488.05,497.3,-0.84,657.0,419.1,-24.95,False,False,622205,,Nifty Indices constituents + Yahoo history
+IIFL,IIFL Finance Ltd.,IIFL.NS,2026-12-17,527.95,,535.25,524.45,532.15,-0.79,705.0,409.1,-25.11,False,False,1042652,,Nifty Indices constituents + Yahoo history
+ELECON,Elecon Engineering Co. Ltd.,ELECON.NS,2026-12-17,433.5,,435.95,415.65,425.45,1.89,579.0,352.0,-25.13,False,False,753011,,Nifty Indices constituents + Yahoo history
+CONCOR,Container Corporation of India Ltd.,CONCOR.NS,2026-12-17,407.0,,408.85,399.65,403.15,0.95,543.7,398.35,-25.14,False,False,1308310,,Nifty Indices constituents + Yahoo history
+JSWDULUX,JSW Dulux Ltd.,JSWDULUX.NS,2026-12-17,252.6,,258.45,249.55,258.45,-2.26,337.62,249.55,-25.18,False,False,416597,,Nifty Indices constituents + Yahoo history
+CIEINDIA,CIE Automotive India Ltd.,CIEINDIA.NS,2026-12-17,393.45,,394.85,385.05,390.55,0.74,526.0,341.0,-25.2,False,False,106276,,Nifty Indices constituents + Yahoo history
+ZENSARTECH,Zensar Technolgies Ltd.,ZENSARTECH.NS,2026-12-17,562.65,,564.7,545.0,555.0,1.38,752.5,416.15,-25.23,False,False,436639,,Nifty Indices constituents + Yahoo history
+BLUEDART,Blue Dart Express Ltd.,BLUEDART.NS,2026-12-17,4513.4,,4536.0,4450.2,4493.5,0.44,6039.5,4141.0,-25.27,False,False,4422,,Nifty Indices constituents + Yahoo history
+AIIL,Authum Investment & Infrastructure Ltd.,AIIL.NS,2026-12-17,510.15,,520.85,502.15,521.55,-2.19,683.0,400.0,-25.31,False,False,112585,,Nifty Indices constituents + Yahoo history
+ITI,ITI Ltd.,ITI.NS,2026-12-17,247.75,,251.0,247.05,250.5,-1.1,331.75,210.76,-25.32,False,False,126457,,Nifty Indices constituents + Yahoo history
+HBLENGINE,HBL Engineering Ltd.,HBLENGINE.NS,2026-12-17,734.2,,737.1,715.1,721.35,1.78,984.9,613.0,-25.45,False,False,708505,,Nifty Indices constituents + Yahoo history
+TCS,Tata Consultancy Services Ltd.,TCS.NS,2026-12-17,2495.0,,2560.0,2482.0,2562.1,-2.62,3350.0,1976.8,-25.52,False,False,3894654,,Nifty Indices constituents + Yahoo history
+GODREJIND,Godrej Industries Ltd.,GODREJIND.NS,2026-12-17,1074.4,,1113.9,1070.0,1108.4,-3.07,1443.0,744.2,-25.54,False,False,140509,,Nifty Indices constituents + Yahoo history
+REDINGTON,Redington Ltd.,REDINGTON.NS,2026-12-17,312.2,,314.8,305.05,309.8,0.77,419.5,191.31,-25.58,False,False,2328823,,Nifty Indices constituents + Yahoo history
+TRAVELFOOD,Travel Food Services Ltd.,TRAVELFOOD.NS,2026-12-17,1094.6,,1107.2,1089.1,1105.2,-0.96,1470.9,1035.3,-25.58,False,False,17376,,Nifty Indices constituents + Yahoo history
+SPLPETRO,Supreme Petrochem Ltd.,SPLPETRO.NS,2026-12-17,668.7,,674.0,666.0,674.25,-0.82,899.0,462.3,-25.62,False,False,14059,,Nifty Indices constituents + Yahoo history
+ITC,ITC Ltd.,ITC.NS,2026-12-17,304.4,,304.4,292.2,298.7,1.91,409.5,252.8,-25.67,False,False,22285696,,Nifty Indices constituents + Yahoo history
+TRENT,Trent Ltd.,TRENT.NS,2026-12-17,3221.0,,3249.6,3140.1,3155.3,2.08,4338.4,2183.67,-25.76,False,False,1061126,,Nifty Indices constituents + Yahoo history
+EMAMILTD,Emami Ltd.,EMAMILTD.NS,2026-12-17,404.8,,411.0,403.35,410.4,-1.36,545.75,357.0,-25.83,False,False,777844,,Nifty Indices constituents + Yahoo history
+LLOYDSME,Lloyds Metals And Energy Ltd.,LLOYDSME.NS,2026-12-17,1575.1,,1596.7,1557.7,1580.0,-0.31,2125.0,1042.9,-25.88,False,False,279560,,Nifty Indices constituents + Yahoo history
+FACT,Fertilisers and Chemicals Travancore Ltd.,FACT.NS,2026-12-17,784.55,,792.65,780.0,788.35,-0.48,1058.6,652.1,-25.89,False,False,38886,,Nifty Indices constituents + Yahoo history
+UCOBANK,UCO Bank,UCOBANK.NS,2026-12-17,23.14,,23.28,23.12,23.35,-0.9,31.25,21.34,-25.95,False,False,2899262,,Nifty Indices constituents + Yahoo history
+ADANIENT,Adani Enterprises Ltd.,ADANIENT.NS,2026-12-17,2401.7,,2429.6,2388.1,2423.9,-0.92,3245.0,1753.0,-25.99,False,False,1322329,,Nifty Indices constituents + Yahoo history
+JUBLFOOD,Jubilant Foodworks Ltd.,JUBLFOOD.NS,2026-12-17,427.0,,427.5,414.05,421.0,1.43,577.45,397.3,-26.05,False,False,1658965,,Nifty Indices constituents + Yahoo history
+OFSS,Oracle Financial Services Software Ltd.,OFSS.NS,2026-12-17,9270.0,,9365.5,9231.0,9390.0,-1.28,12540.0,6234.5,-26.08,False,False,145582,,Nifty Indices constituents + Yahoo history
+LEMONTREE,Lemon Tree Hotels Ltd.,LEMONTREE.NS,2026-12-17,123.02,,123.83,120.92,122.7,0.26,166.5,99.61,-26.11,False,False,3303765,,Nifty Indices constituents + Yahoo history
+DABUR,Dabur India Ltd.,DABUR.NS,2026-12-17,394.35,,401.0,392.0,401.8,-1.85,534.0,354.3,-26.15,False,False,1114507,,Nifty Indices constituents + Yahoo history
+GRAVITA,Gravita India Ltd.,GRAVITA.NS,2026-12-17,1411.6,,1452.2,1402.5,1423.4,-0.83,1913.6,1266.9,-26.23,False,False,146738,,Nifty Indices constituents + Yahoo history
+COLPAL,Colgate Palmolive (India) Ltd.,COLPAL.NS,2026-12-17,1698.0,,1722.6,1690.1,1724.4,-1.53,2301.6,1563.9,-26.23,False,False,129022,,Nifty Indices constituents + Yahoo history
+FINCABLES,Finolex Cables Ltd.,FINCABLES.NS,2026-12-17,1102.5,,1118.0,1090.0,1101.2,0.12,1499.0,700.8,-26.45,False,False,465444,,Nifty Indices constituents + Yahoo history
+BLUEJET,Blue Jet Healthcare Ltd.,BLUEJET.NS,2026-12-17,476.25,,481.9,472.35,474.35,0.4,647.8,325.0,-26.48,False,False,351448,,Nifty Indices constituents + Yahoo history
+IGL,Indraprastha Gas Ltd.,IGL.NS,2026-12-17,146.45,,146.77,144.0,145.89,0.38,199.2,125.63,-26.48,False,False,822475,,Nifty Indices constituents + Yahoo history
+PIRAMALFIN,Piramal Finance Ltd.,PIRAMALFIN.NS,2026-12-17,1710.2,,1768.2,1699.9,1763.6,-3.03,2326.4,1490.1,-26.49,False,False,268184,,Nifty Indices constituents + Yahoo history
+SAIL,Steel Authority of India Ltd.,SAIL.NS,2026-12-17,153.95,,155.68,153.49,154.49,-0.35,209.7,124.0,-26.59,False,False,10114238,,Nifty Indices constituents + Yahoo history
+POLYCAB,Polycab India Ltd.,POLYCAB.NS,2026-12-17,7431.5,,7522.0,7420.0,7408.0,0.32,10126.0,6663.0,-26.61,False,False,221087,,Nifty Indices constituents + Yahoo history
+ADANIENSOL,Adani Energy Solutions Ltd.,ADANIENSOL.NS,2026-12-17,1313.0,,1328.7,1300.4,1327.1,-1.06,1789.0,803.1,-26.61,False,False,1735038,,Nifty Indices constituents + Yahoo history
+HINDZINC,Hindustan Zinc Ltd.,HINDZINC.NS,2026-12-17,537.8,,543.8,534.05,532.5,1.0,733.0,484.0,-26.63,False,False,3115913,,Nifty Indices constituents + Yahoo history
+SUNDARMFIN,Sundaram Finance Ltd.,SUNDARMFIN.NS,2026-12-17,4131.2,,4224.2,4118.0,4237.5,-2.51,5642.0,3816.0,-26.78,False,False,37298,,Nifty Indices constituents + Yahoo history
+TITAGARH,Titagarh Rail Systems Ltd.,TITAGARH.NS,2026-12-17,708.65,,714.5,696.2,709.25,-0.08,971.0,568.7,-27.02,False,False,461521,,Nifty Indices constituents + Yahoo history
+3MINDIA,3M India Ltd.,3MINDIA.NS,2026-12-17,27720.0,,28045.0,27180.0,27435.0,1.04,38030.0,26410.0,-27.11,False,False,4018,,Nifty Indices constituents + Yahoo history
+AMBER,Amber Enterprises India Ltd.,AMBER.NS,2026-12-17,6528.0,,6686.5,6362.0,6702.0,-2.6,8974.0,5400.5,-27.26,False,False,307950,,Nifty Indices constituents + Yahoo history
+SARDAEN,Sarda Energy and Minerals Ltd.,SARDAEN.NS,2026-12-17,452.9,,461.95,440.95,444.15,1.97,624.0,424.05,-27.42,False,False,270822,,Nifty Indices constituents + Yahoo history
+UBL,United Breweries Ltd.,UBL.NS,2026-12-17,1290.6,,1303.6,1280.7,1300.8,-0.78,1779.1,1128.6,-27.46,False,False,178711,,Nifty Indices constituents + Yahoo history
+JINDALSAW,Jindal Saw Ltd.,JINDALSAW.NS,2026-12-17,232.11,,235.46,230.0,235.01,-1.23,320.0,154.0,-27.47,False,False,379566,,Nifty Indices constituents + Yahoo history
+CONCORDBIO,Concord Biotech Ltd.,CONCORDBIO.NS,2026-12-17,585.4,,587.0,574.3,584.1,0.22,807.5,493.5,-27.5,False,False,99049,,Nifty Indices constituents + Yahoo history
+RECLTD,REC Ltd.,RECLTD.NS,2026-12-17,280.9,,283.0,276.35,282.0,-0.39,387.8,276.35,-27.57,False,False,3237373,,Nifty Indices constituents + Yahoo history
+CHOLAHLDNG,Cholamandalam Financial Holdings Ltd.,CHOLAHLDNG.NS,2026-12-17,1420.1,,1424.2,1386.8,1401.4,1.33,1965.0,1236.7,-27.73,False,False,46780,,Nifty Indices constituents + Yahoo history
+TATASTEEL,Tata Steel Ltd.,TATASTEEL.NS,2026-12-17,162.11,,163.39,160.71,162.26,-0.09,224.4,156.7,-27.76,False,False,15095140,,Nifty Indices constituents + Yahoo history
+APLAPOLLO,APL Apollo Tubes Ltd.,APLAPOLLO.NS,2026-12-17,1670.0,,1674.9,1584.6,1589.7,5.05,2312.3,1342.2,-27.78,False,False,14565927,,Nifty Indices constituents + Yahoo history
+SBFC,SBFC Finance Ltd.,SBFC.NS,2026-12-17,79.25,,80.33,78.08,78.93,0.41,109.75,77.25,-27.79,False,False,507226,,Nifty Indices constituents + Yahoo history
+SUPREMEIND,Supreme Industries Ltd.,SUPREMEIND.NS,2026-12-17,2940.8,,2994.0,2877.5,2978.9,-1.28,4074.8,2877.5,-27.83,False,False,938627,,Nifty Indices constituents + Yahoo history
+JUBLINGREA,Jubilant Ingrevia Ltd.,JUBLINGREA.NS,2026-12-17,573.05,,577.8,556.25,563.6,1.68,795.0,537.3,-27.92,False,False,462332,,Nifty Indices constituents + Yahoo history
+ONESOURCE,Onesource Specialty Pharma Ltd.,ONESOURCE.NS,2026-12-17,1374.8,,1408.7,1370.0,1394.5,-1.41,1917.8,1057.0,-28.31,False,False,156994,,Nifty Indices constituents + Yahoo history
+HSCL,Himadri Speciality Chemical Ltd.,HSCL.NS,2026-12-17,585.2,,586.85,561.05,571.55,2.39,819.5,421.0,-28.59,False,False,1200795,,Nifty Indices constituents + Yahoo history
+ABREL,Aditya Birla Real Estate Ltd.,ABREL.NS,2026-12-17,1262.9,,1269.3,1220.1,1237.9,2.02,1769.0,995.0,-28.61,False,False,137072,,Nifty Indices constituents + Yahoo history
+GODIGIT,Go Digit General Insurance Ltd.,GODIGIT.NS,2026-12-17,250.45,,251.85,247.4,250.65,-0.08,350.95,231.65,-28.64,False,False,1680684,,Nifty Indices constituents + Yahoo history
+BDL,Bharat Dynamics Ltd.,BDL.NS,2026-12-17,1137.0,,1143.9,1124.3,1135.2,0.16,1593.9,974.0,-28.67,False,False,587992,,Nifty Indices constituents + Yahoo history
+JMFINANCIL,JM Financial Ltd.,JMFINANCIL.NS,2026-12-17,108.34,,110.57,105.78,109.07,-0.67,151.9,103.0,-28.68,False,False,4505658,,Nifty Indices constituents + Yahoo history
+HAVELLS,Havells India Ltd.,HAVELLS.NS,2026-12-17,1080.0,,1088.0,1068.3,1084.4,-0.41,1514.7,999.2,-28.7,False,False,436855,,Nifty Indices constituents + Yahoo history
+AADHARHFC,Aadhar Housing Finance Ltd.,AADHARHFC.NS,2026-12-17,401.2,,404.4,394.9,399.8,0.35,563.0,394.9,-28.74,False,False,180673,,Nifty Indices constituents + Yahoo history
+PFIZER,Pfizer Ltd.,PFIZER.NS,2026-12-17,3746.4,,3785.4,3733.6,3766.6,-0.54,5257.0,3589.0,-28.74,False,False,10942,,Nifty Indices constituents + Yahoo history
+MRPL,Mangalore Refinery & Petrochemicals Ltd.,MRPL.NS,2026-12-17,151.14,,153.75,146.2,148.43,1.83,212.31,136.02,-28.81,False,False,6930539,,Nifty Indices constituents + Yahoo history
+ABSLAMC,Aditya Birla Sun Life AMC Ltd.,ABSLAMC.NS,2026-12-17,871.35,,880.0,854.0,880.3,-1.02,1224.9,739.6,-28.86,False,False,230667,,Nifty Indices constituents + Yahoo history
+NAVA,Nava Ltd.,NAVA.NS,2026-12-17,525.75,,533.1,513.0,524.15,0.31,739.4,456.0,-28.9,False,False,229310,,Nifty Indices constituents + Yahoo history
+CAPLIPOINT,Caplin Point Laboratories Ltd.,CAPLIPOINT.NS,2026-12-17,2113.4,,2124.0,2025.1,2043.2,3.44,2990.0,1500.3,-29.32,False,False,147829,,Nifty Indices constituents + Yahoo history
+IDEA,Vodafone Idea Ltd.,IDEA.NS,2026-12-17,11.16,,11.25,11.11,11.21,-0.45,15.79,8.13,-29.32,False,False,204747774,,Nifty Indices constituents + Yahoo history
+ZYDUSWELL,Zydus Wellness Ltd.,ZYDUSWELL.NS,2026-12-17,432.4,,434.45,422.0,428.5,0.91,611.85,367.55,-29.33,False,False,87198,,Nifty Indices constituents + Yahoo history
+CLEAN,Clean Science and Technology Ltd.,CLEAN.NS,2026-12-17,645.65,,657.85,615.4,625.75,3.18,915.9,615.4,-29.51,False,False,452789,,Nifty Indices constituents + Yahoo history
+TATAPOWER,Tata Power Co. Ltd.,TATAPOWER.NS,2026-12-17,327.0,,327.2,322.1,325.05,0.6,464.9,319.1,-29.66,False,False,3388110,,Nifty Indices constituents + Yahoo history
+GODREJCP,Godrej Consumer Products Ltd.,GODREJCP.NS,2026-12-17,895.9,,902.8,881.0,906.5,-1.17,1273.9,777.2,-29.67,False,False,1029065,,Nifty Indices constituents + Yahoo history
+J&KBANK,Jammu & Kashmir Bank Ltd.,J&KBANK.NS,2026-12-17,141.87,,146.03,141.04,147.23,-3.64,201.75,97.35,-29.68,False,False,1785087,,Nifty Indices constituents + Yahoo history
+ARE&M,Amara Raja Energy & Mobility Ltd.,ARE&M.NS,2026-12-17,714.8,,720.2,713.0,719.6,-0.67,1017.3,670.0,-29.74,False,False,173010,,Nifty Indices constituents + Yahoo history
+ONGC,Oil & Natural Gas Corporation Ltd.,ONGC.NS,2026-12-17,215.5,,216.3,214.2,214.51,0.46,307.5,214.18,-29.92,False,False,8006939,,Nifty Indices constituents + Yahoo history
+CUMMINSIND,Cummins India Ltd.,CUMMINSIND.NS,2026-12-17,4275.0,,4356.0,4253.2,4300.0,-0.58,6100.0,3883.1,-29.92,False,False,334197,,Nifty Indices constituents + Yahoo history
+AAVAS,Aavas Financiers Ltd.,AAVAS.NS,2026-12-17,1082.0,,1090.0,1072.9,1081.3,0.06,1544.9,1045.1,-29.96,False,False,38515,,Nifty Indices constituents + Yahoo history
+ATUL,Atul Ltd.,ATUL.NS,2026-12-17,5006.5,,5013.0,4915.0,4980.0,0.53,7180.0,4915.0,-30.27,False,False,17387,,Nifty Indices constituents + Yahoo history
+ASTRAL,Astral Ltd.,ASTRAL.NS,2026-12-17,1233.0,,1234.9,1216.9,1222.6,0.85,1768.7,1215.5,-30.29,False,False,373368,,Nifty Indices constituents + Yahoo history
+RITES,RITES Ltd.,RITES.NS,2026-12-17,179.35,,183.0,175.25,177.39,1.1,257.38,175.0,-30.32,False,False,942429,,Nifty Indices constituents + Yahoo history
+RHIM,RHI MAGNESITA INDIA LTD.,RHIM.NS,2026-12-17,347.6,,350.8,342.55,349.55,-0.56,499.6,323.05,-30.42,False,False,215073,,Nifty Indices constituents + Yahoo history
+PAGEIND,Page Industries Ltd.,PAGEIND.NS,2026-12-17,30505.0,,30715.0,30150.0,30540.0,-0.11,43855.0,29805.0,-30.44,False,False,23632,,Nifty Indices constituents + Yahoo history
+UTIAMC,UTI Asset Management Company Ltd.,UTIAMC.NS,2026-12-17,813.0,,814.8,804.0,813.15,-0.02,1169.0,781.8,-30.45,False,False,38724,,Nifty Indices constituents + Yahoo history
+TEGA,Tega Industries Ltd.,TEGA.NS,2026-12-17,1526.8,,1542.4,1504.2,1529.9,-0.2,2198.0,1473.0,-30.54,False,False,70771,,Nifty Indices constituents + Yahoo history
+PREMIERENE,Premier Energies Ltd.,PREMIERENE.NS,2026-12-17,786.8,,791.0,772.15,775.1,1.51,1134.0,666.9,-30.62,False,False,657799,,Nifty Indices constituents + Yahoo history
+BANDHANBNK,Bandhan Bank Ltd.,BANDHANBNK.NS,2026-12-17,152.65,,153.45,149.92,151.06,1.05,220.76,136.9,-30.85,False,False,7523074,,Nifty Indices constituents + Yahoo history
+JIOFIN,Jio Financial Services Ltd.,JIOFIN.NS,2026-12-17,211.2,,212.65,208.5,210.55,0.31,306.0,202.51,-30.98,False,False,11387151,,Nifty Indices constituents + Yahoo history
+YESBANK,Yes Bank Ltd.,YESBANK.NS,2026-12-17,17.73,,17.75,17.56,17.73,0.0,25.78,15.1,-31.23,False,False,46624065,,Nifty Indices constituents + Yahoo history
+WIPRO,Wipro Ltd.,WIPRO.NS,2026-12-17,187.7,,190.17,183.73,188.67,-0.51,273.1,156.79,-31.27,False,False,6048689,,Nifty Indices constituents + Yahoo history
+ASHOKLEY,Ashok Leyland Ltd.,ASHOKLEY.NS,2026-12-17,147.68,,149.2,146.5,149.35,-1.12,215.42,138.03,-31.45,False,False,16027542,,Nifty Indices constituents + Yahoo history
+NCC,NCC Ltd.,NCC.NS,2026-12-17,117.68,,118.29,116.05,117.62,0.05,171.77,113.5,-31.49,False,False,1471048,,Nifty Indices constituents + Yahoo history
+HOMEFIRST,Home First Finance Company India Ltd.,HOMEFIRST.NS,2026-12-17,900.15,,909.75,888.25,903.75,-0.4,1317.7,888.25,-31.69,False,False,333460,,Nifty Indices constituents + Yahoo history
+CHENNPETRO,Chennai Petroleum Corporation Ltd.,CHENNPETRO.NS,2026-12-17,1144.3,,1158.0,1106.3,1130.3,1.24,1677.5,765.5,-31.79,False,False,568851,,Nifty Indices constituents + Yahoo history
+ADANIGREEN,Adani Green Energy Ltd.,ADANIGREEN.NS,2026-12-17,1112.8,,1135.4,1110.1,1131.5,-1.65,1631.5,765.0,-31.79,False,False,2256053,,Nifty Indices constituents + Yahoo history
+HONAUT,Honeywell Automation India Ltd.,HONAUT.NS,2026-12-17,28260.0,,28360.0,28030.0,28290.0,-0.11,41495.0,26220.0,-31.9,False,False,2256,,Nifty Indices constituents + Yahoo history
+IEX,Indian Energy Exchange Ltd.,IEX.NS,2026-12-17,109.15,,111.2,108.85,111.5,-2.11,160.27,99.5,-31.9,False,False,1754894,,Nifty Indices constituents + Yahoo history
+NATCOPHARM,NATCO Pharma Ltd.,NATCOPHARM.NS,2026-12-17,835.25,,844.2,816.75,823.7,1.4,1226.8,773.6,-31.92,False,False,311944,,Nifty Indices constituents + Yahoo history
+BAYERCROP,Bayer Cropscience Ltd.,BAYERCROP.NS,2026-12-17,3432.2,,3443.9,3370.0,3404.7,0.81,5063.0,3226.1,-32.21,False,False,17654,,Nifty Indices constituents + Yahoo history
+CHAMBLFERT,Chambal Fertilizers & Chemicals Ltd.,CHAMBLFERT.NS,2026-12-17,337.4,,342.4,336.1,342.05,-1.36,497.8,336.1,-32.22,False,False,537354,,Nifty Indices constituents + Yahoo history
+CROMPTON,Crompton Greaves Consumer Electricals Ltd.,CROMPTON.NS,2026-12-17,210.0,,211.99,199.19,204.6,2.64,310.5,189.3,-32.37,False,False,23829023,,Nifty Indices constituents + Yahoo history
+NMDC,NMDC Ltd.,NMDC.NS,2026-12-17,65.81,,66.24,65.5,65.85,-0.06,97.49,65.15,-32.5,False,False,6582021,,Nifty Indices constituents + Yahoo history
+SCHNEIDER,Schneider Electric Infrastructure Ltd.,SCHNEIDER.NS,2026-12-17,1043.4,,1079.0,1038.5,1061.3,-1.69,1548.0,571.85,-32.6,False,False,134709,,Nifty Indices constituents + Yahoo history
+TECHNOE,Techno Electric & Engineering Company Ltd.,TECHNOE.NS,2026-12-17,930.1,,947.0,905.55,912.85,1.89,1383.9,802.0,-32.79,False,False,879409,,Nifty Indices constituents + Yahoo history
+PCBL,PCBL Chemical Ltd.,PCBL.NS,2026-12-17,251.2,,255.0,250.45,254.5,-1.3,374.0,226.5,-32.83,False,False,487224,,Nifty Indices constituents + Yahoo history
+NTPCGREEN,NTPC Green Energy Ltd.,NTPCGREEN.NS,2026-12-17,80.34,,80.59,79.2,80.01,0.41,119.95,79.0,-33.02,False,False,1035491,,Nifty Indices constituents + Yahoo history
+ZFCVINDIA,ZF Commercial Vehicle Control Systems India Ltd.,ZFCVINDIA.NS,2026-12-17,2020.4,,2041.9,2005.0,2029.3,-0.44,3044.0,2005.0,-33.63,False,False,31567,,Nifty Indices constituents + Yahoo history
+MAZDOCK,Mazagoan Dock Shipbuilders Ltd.,MAZDOCK.NS,2026-12-17,1865.0,,1893.5,1851.6,1873.8,-0.47,2810.0,1687.5,-33.63,False,False,360568,,Nifty Indices constituents + Yahoo history
+NATIONALUM,National Aluminium Co. Ltd.,NATIONALUM.NS,2026-12-17,295.05,,296.3,290.9,292.9,0.73,445.15,275.15,-33.72,False,False,4736347,,Nifty Indices constituents + Yahoo history
+MANAPPURAM,Manappuram Finance Ltd.,MANAPPURAM.NS,2026-12-17,252.5,,256.85,251.0,257.0,-1.75,381.55,245.15,-33.82,False,False,1966175,,Nifty Indices constituents + Yahoo history
+SAMMAANCAP,Sammaan Capital Ltd.,SAMMAANCAP.NS,2026-12-17,127.16,,128.89,126.0,128.56,-1.09,192.34,111.42,-33.89,False,False,3509781,,Nifty Indices constituents + Yahoo history
+PFOCUS,Prime Focus Ltd.,PFOCUS.NS,2026-12-17,242.47,,246.8,240.63,246.29,-1.55,367.0,200.91,-33.93,False,False,3165954,,Nifty Indices constituents + Yahoo history
+GPIL,Godawari Power & Ispat Ltd.,GPIL.NS,2026-12-17,211.27,,213.43,206.9,208.94,1.12,320.0,189.15,-33.98,False,False,662348,,Nifty Indices constituents + Yahoo history
+DCMSHRIRAM,DCM Shriram Ltd.,DCMSHRIRAM.NS,2026-12-17,871.4,,874.6,860.0,871.45,-0.01,1325.0,860.0,-34.23,False,False,28217,,Nifty Indices constituents + Yahoo history
+IRB,IRB Infrastructure Developers Ltd.,IRB.NS,2026-12-17,15.73,,15.99,15.64,15.99,-1.63,23.95,15.64,-34.32,False,False,9237584,,Nifty Indices constituents + Yahoo history
+GRSE,Garden Reach Shipbuilders & Engineers Ltd.,GRSE.NS,2026-12-17,2191.6,,2199.0,2108.1,2141.2,2.35,3339.0,1842.0,-34.36,False,False,388913,,Nifty Indices constituents + Yahoo history
+LTM,LTM Ltd.,LTM.NS,2026-12-17,4195.0,,4343.0,4195.0,4324.8,-3.0,6429.5,3528.0,-34.75,False,False,744160,,Nifty Indices constituents + Yahoo history
+BIKAJI,Bikaji Foods International Ltd.,BIKAJI.NS,2026-12-17,500.65,,501.95,493.9,501.55,-0.18,768.5,446.1,-34.85,False,False,79938,,Nifty Indices constituents + Yahoo history
+NSLNISP,NMDC Steel Ltd.,NSLNISP.NS,2026-12-17,34.98,,35.48,34.82,35.42,-1.24,53.75,33.01,-34.92,False,False,2394512,,Nifty Indices constituents + Yahoo history
+WAAREEENER,Waaree Energies Ltd.,WAAREEENER.NS,2026-12-17,2310.2,,2342.0,2301.0,2319.0,-0.38,3557.0,2161.5,-35.05,False,False,416407,,Nifty Indices constituents + Yahoo history
+CESC,CESC Ltd.,CESC.NS,2026-12-17,131.95,,133.15,126.0,128.25,2.88,204.5,122.05,-35.48,False,False,4456187,,Nifty Indices constituents + Yahoo history
+SYNGENE,Syngene International Ltd.,SYNGENE.NS,2026-12-17,437.1,,440.0,413.7,416.9,4.85,678.95,344.45,-35.62,False,False,1385622,,Nifty Indices constituents + Yahoo history
+HDBFS,HDB Financial Services Ltd.,HDBFS.NS,2026-12-17,512.6,,516.4,509.55,516.6,-0.77,796.7,494.15,-35.66,False,False,181472,,Nifty Indices constituents + Yahoo history
+EMMVEE,Emmvee Photovoltaic Power Ltd.,EMMVEE.NS,2026-12-17,239.0,,245.5,237.8,242.45,-1.42,371.55,171.51,-35.67,False,False,1237074,,Nifty Indices constituents + Yahoo history
+AWL,AWL Agri Business Ltd.,AWL.NS,2026-12-17,159.31,,160.3,154.8,157.89,0.9,247.8,154.8,-35.71,False,False,2275097,,Nifty Indices constituents + Yahoo history
+PINELABS,Pine Labs Ltd.,PINELABS.NS,2026-12-17,161.37,,163.0,157.0,158.26,1.97,251.8,134.73,-35.91,False,False,4639971,,Nifty Indices constituents + Yahoo history
+PFC,Power Finance Corporation Ltd.,PFC.NS,2026-12-17,311.3,,313.95,308.05,313.2,-0.61,486.5,308.05,-36.01,False,False,5844791,,Nifty Indices constituents + Yahoo history
+INDIAMART,Indiamart Intermesh Ltd.,INDIAMART.NS,2026-12-17,1475.7,,1498.3,1452.5,1466.3,0.64,2310.7,1452.4,-36.14,False,False,72876,,Nifty Indices constituents + Yahoo history
+TATAELXSI,Tata Elxsi Ltd.,TATAELXSI.NS,2026-12-17,3798.3,,3869.9,3630.0,3658.6,3.82,5950.0,2996.0,-36.16,False,False,1452655,,Nifty Indices constituents + Yahoo history
+MMTC,MMTC Ltd.,MMTC.NS,2026-12-17,49.94,,50.7,49.59,50.42,-0.95,78.35,49.41,-36.26,False,False,643577,,Nifty Indices constituents + Yahoo history
+M&MFIN,Mahindra & Mahindra Financial Services Ltd.,M&MFIN.NS,2026-12-17,264.1,,268.25,262.95,268.1,-1.49,415.0,253.4,-36.36,False,False,1029559,,Nifty Indices constituents + Yahoo history
+HUDCO,Housing & Urban Development Corporation Ltd.,HUDCO.NS,2026-12-17,149.49,,150.12,148.13,150.82,-0.88,235.5,141.81,-36.52,False,False,1216423,,Nifty Indices constituents + Yahoo history
+INFY,Infosys Ltd.,INFY.NS,2026-12-17,1095.2,,1117.5,1093.4,1127.8,-2.89,1728.0,980.4,-36.62,False,False,10246640,,Nifty Indices constituents + Yahoo history
+BBTC,Bombay Burmah Trading Corporation Ltd.,BBTC.NS,2026-12-17,1224.0,,1239.9,1216.1,1234.0,-0.81,1932.0,1107.5,-36.65,False,False,13441,,Nifty Indices constituents + Yahoo history
+SUMICHEM,Sumitomo Chemical India Ltd.,SUMICHEM.NS,2026-12-17,362.15,,364.7,340.0,343.2,5.52,572.05,310.85,-36.69,False,False,838746,,Nifty Indices constituents + Yahoo history
+TIINDIA,Tube Investments of India Ltd.,TIINDIA.NS,2026-12-17,2107.0,,2135.3,2085.3,2092.4,0.7,3335.2,2005.2,-36.83,False,False,211242,,Nifty Indices constituents + Yahoo history
+ANANTRAJ,Anant Raj Ltd.,ANANTRAJ.NS,2026-12-17,409.85,,417.7,408.5,415.4,-1.34,649.0,403.0,-36.85,False,False,960097,,Nifty Indices constituents + Yahoo history
+BATAINDIA,Bata India Ltd.,BATAINDIA.NS,2026-12-17,602.75,,604.0,595.8,600.7,0.34,958.75,593.1,-37.13,False,False,93514,,Nifty Indices constituents + Yahoo history
+RAMCOCEM,The Ramco Cements Ltd.,RAMCOCEM.NS,2026-12-17,763.3,,766.25,754.25,764.9,-0.21,1214.5,658.8,-37.15,False,False,104873,,Nifty Indices constituents + Yahoo history
+KEI,KEI Industries Ltd.,KEI.NS,2026-12-17,3703.0,,3817.8,3698.6,3720.0,-0.46,5899.0,3626.0,-37.23,False,False,402349,,Nifty Indices constituents + Yahoo history
+HFCL,HFCL Ltd.,HFCL.NS,2026-12-17,176.66,,185.0,174.42,183.6,-3.78,282.25,59.82,-37.41,False,False,21976563,,Nifty Indices constituents + Yahoo history
+UPL,UPL Ltd.,UPL.NS,2026-12-17,508.0,,513.5,506.25,508.3,-0.06,812.2,476.45,-37.45,False,False,1160046,,Nifty Indices constituents + Yahoo history
+IDBI,IDBI Bank Ltd.,IDBI.NS,2026-12-17,73.98,,74.31,73.2,74.31,-0.44,118.38,61.01,-37.51,False,False,2290508,,Nifty Indices constituents + Yahoo history
+TORNTPOWER,Torrent Power Ltd.,TORNTPOWER.NS,2026-12-17,1138.7,,1153.9,1131.7,1153.8,-1.31,1824.1,1131.7,-37.57,False,False,103080,,Nifty Indices constituents + Yahoo history
+TMPV,Tata Motors Passenger Vehicles Ltd.,TMPV.NS,2026-12-17,254.0,,259.8,252.7,257.45,-1.34,408.0,251.5,-37.75,False,False,8419707,,Nifty Indices constituents + Yahoo history
+POLICYBZR,PB Fintech Ltd.,POLICYBZR.NS,2026-12-17,1206.0,,1248.5,1199.8,1232.5,-2.15,1939.0,916.0,-37.8,False,False,4003650,,Nifty Indices constituents + Yahoo history
+RAILTEL,Railtel Corporation Of India Ltd.,RAILTEL.NS,2026-12-17,242.29,,245.96,226.7,231.36,4.72,391.0,220.06,-38.03,False,False,2240836,,Nifty Indices constituents + Yahoo history
+SBICARD,SBI Cards and Payment Services Ltd.,SBICARD.NS,2026-12-17,560.0,,561.95,548.6,553.45,1.18,906.4,519.05,-38.22,False,False,475954,,Nifty Indices constituents + Yahoo history
+OLECTRA,Olectra Greentech Ltd.,OLECTRA.NS,2026-12-17,958.0,,984.7,954.0,981.05,-2.35,1556.0,866.6,-38.43,False,False,447295,,Nifty Indices constituents + Yahoo history
+ACC,ACC Ltd.,ACC.NS,2026-12-17,1110.0,,1122.4,1105.2,1113.6,-0.32,1804.8,1102.0,-38.5,False,False,127745,,Nifty Indices constituents + Yahoo history
+ESCORTS,Escorts Kubota Ltd.,ESCORTS.NS,2026-12-17,2445.0,,2470.0,2423.0,2470.0,-1.01,3987.8,2361.0,-38.69,False,False,43972,,Nifty Indices constituents + Yahoo history
+IRCTC,Indian Railway Catering And Tourism Corporation Ltd.,IRCTC.NS,2026-12-17,436.5,,440.0,435.2,438.9,-0.55,712.55,435.0,-38.74,False,False,589875,,Nifty Indices constituents + Yahoo history
+TRITURBINE,Triveni Turbine Ltd.,TRITURBINE.NS,2026-12-17,481.15,,483.65,474.35,474.0,1.51,787.6,428.35,-38.91,False,False,352523,,Nifty Indices constituents + Yahoo history
+HEXT,Hexaware Technologies Ltd.,HEXT.NS,2026-12-17,490.8,,495.65,484.3,497.0,-1.25,805.0,400.2,-39.03,False,False,196031,,Nifty Indices constituents + Yahoo history
+OLAELEC,Ola Electric Mobility Ltd.,OLAELEC.NS,2026-12-17,29.9,,30.68,29.66,30.66,-2.48,49.05,22.25,-39.04,False,False,63732841,,Nifty Indices constituents + Yahoo history
+AIAENG,AIA Engineering Ltd.,AIAENG.NS,2026-12-17,3149.8,,3193.9,3112.1,3124.4,0.81,5180.0,3082.7,-39.19,False,False,106253,,Nifty Indices constituents + Yahoo history
+ECLERX,eClerx Services Ltd.,ECLERX.NS,2026-12-17,1518.7,,1543.0,1505.1,1533.2,-0.95,2497.5,1320.0,-39.19,False,False,54920,,Nifty Indices constituents + Yahoo history
+TEJASNET,Tejas Networks Ltd.,TEJASNET.NS,2026-12-17,390.7,,395.85,387.25,394.4,-0.94,644.75,294.0,-39.4,False,False,505964,,Nifty Indices constituents + Yahoo history
+KIRLOSENG,Kirloskar Oil Eng Ltd.,KIRLOSENG.NS,2026-12-17,1642.1,,1670.0,1622.0,1678.4,-2.16,2720.0,1058.5,-39.63,False,False,572435,,Nifty Indices constituents + Yahoo history
+SJVN,SJVN Ltd.,SJVN.NS,2026-12-17,53.47,,53.92,52.3,53.41,0.11,88.8,46.08,-39.79,False,False,3791714,,Nifty Indices constituents + Yahoo history
+AMBUJACEM,Ambuja Cements Ltd.,AMBUJACEM.NS,2026-12-17,344.85,,352.6,343.0,351.0,-1.75,573.1,341.0,-39.83,False,False,2294721,,Nifty Indices constituents + Yahoo history
+ATGL,Adani Total Gas Ltd.,ATGL.NS,2026-12-17,516.8,,523.0,514.15,521.3,-0.86,859.85,462.8,-39.9,False,False,307136,,Nifty Indices constituents + Yahoo history
+JKTYRE,JK Tyre & Industries Ltd.,JKTYRE.NS,2026-12-17,365.9,,368.0,362.55,369.7,-1.03,611.9,296.75,-40.2,False,False,246311,,Nifty Indices constituents + Yahoo history
+VMM,Vishal Mega Mart Ltd.,VMM.NS,2026-12-17,83.3,,84.94,76.1,78.53,6.07,139.5,76.1,-40.29,False,False,86598882,,Nifty Indices constituents + Yahoo history
+FIVESTAR,Five-Star Business Finance Ltd.,FIVESTAR.NS,2026-12-17,354.9,,365.1,353.5,362.55,-2.11,594.8,338.15,-40.33,False,False,614145,,Nifty Indices constituents + Yahoo history
+EIDPARRY,E.I.D. Parry (India) Ltd.,EIDPARRY.NS,2026-12-17,643.6,,647.25,635.3,647.25,-0.56,1079.9,594.35,-40.4,False,False,126951,,Nifty Indices constituents + Yahoo history
+COCHINSHIP,Cochin Shipyard Ltd.,COCHINSHIP.NS,2026-12-17,1095.0,,1101.8,1079.0,1094.0,0.09,1842.8,1071.1,-40.58,False,False,548995,,Nifty Indices constituents + Yahoo history
+MUTHOOTFIN,Muthoot Finance Ltd.,MUTHOOTFIN.NS,2026-12-17,2464.4,,2518.0,2464.4,2500.4,-1.44,4149.5,2305.0,-40.61,False,False,756778,,Nifty Indices constituents + Yahoo history
+DALBHARAT,Dalmia Bharat Ltd.,DALBHARAT.NS,2026-12-17,1331.2,,1358.6,1327.5,1358.6,-2.02,2260.0,1319.0,-41.1,False,False,175896,,Nifty Indices constituents + Yahoo history
+IRCON,IRCON International Ltd.,IRCON.NS,2026-12-17,108.64,,114.97,101.51,104.42,4.04,186.44,95.76,-41.73,False,False,23064721,,Nifty Indices constituents + Yahoo history
+CREDITACC,CreditAccess Grameen Ltd.,CREDITACC.NS,2026-12-17,951.5,,979.6,946.25,967.05,-1.61,1634.0,926.0,-41.77,False,False,345707,,Nifty Indices constituents + Yahoo history
+TTML,Tata Teleservices (Maharashtra) Ltd.,TTML.NS,2026-12-17,30.84,,31.73,30.62,31.53,-2.19,53.14,30.62,-41.96,False,False,3724923,,Nifty Indices constituents + Yahoo history
+JBMA,JBM Auto Ltd.,JBMA.NS,2026-12-17,428.3,,437.7,425.0,437.4,-2.08,738.5,425.0,-42.0,False,False,423284,,Nifty Indices constituents + Yahoo history
+NBCC,NBCC (India) Ltd.,NBCC.NS,2026-12-17,72.8,,72.98,71.67,72.63,0.23,125.85,67.02,-42.15,False,False,3969183,,Nifty Indices constituents + Yahoo history
+GODFRYPHLP,Godfrey Phillips India Ltd.,GODFRYPHLP.NS,2026-12-17,1676.0,,1696.6,1641.0,1660.0,0.96,2903.7,1641.0,-42.28,False,False,254017,,Nifty Indices constituents + Yahoo history
+NIACL,The New India Assurance Company Ltd.,NIACL.NS,2026-12-17,139.59,,141.44,136.73,138.86,0.53,242.6,116.97,-42.46,False,False,361431,,Nifty Indices constituents + Yahoo history
+SONATSOFTW,Sonata Software Ltd.,SONATSOFTW.NS,2026-12-17,215.05,,216.75,212.2,216.26,-0.56,374.5,207.15,-42.58,False,False,394804,,Nifty Indices constituents + Yahoo history
+KAYNES,Kaynes Technology India Ltd.,KAYNES.NS,2026-12-17,2595.9,,2627.1,2565.0,2605.0,-0.35,4538.6,2565.0,-42.8,False,False,600790,,Nifty Indices constituents + Yahoo history
+SCI,Shipping Corporation of India Ltd.,SCI.NS,2026-12-17,210.9,,223.3,209.54,220.53,-4.37,368.75,195.55,-42.81,False,False,5432330,,Nifty Indices constituents + Yahoo history
+BSOFT,Birlasoft Ltd.,BSOFT.NS,2026-12-17,270.4,,273.1,266.4,272.6,-0.81,474.0,266.4,-42.95,False,False,1321116,,Nifty Indices constituents + Yahoo history
+GALLANTT,Gallantt Ispat Ltd.,GALLANTT.NS,2026-12-17,539.0,,551.0,532.1,540.45,-0.27,948.0,496.25,-43.14,False,False,90691,,Nifty Indices constituents + Yahoo history
+IRFC,Indian Railway Finance Corporation Ltd.,IRFC.NS,2026-12-17,77.4,,78.24,75.8,76.95,0.58,137.17,73.05,-43.57,False,False,12469372,,Nifty Indices constituents + Yahoo history
+GMDCLTD,Gujarat Mineral Development Corporation Ltd.,GMDCLTD.NS,2026-12-17,433.7,,438.0,421.1,421.6,2.87,771.9,394.55,-43.81,False,False,987622,,Nifty Indices constituents + Yahoo history
+SUZLON,Suzlon Energy Ltd.,SUZLON.NS,2026-12-17,33.92,,34.2,33.56,33.75,0.5,60.45,33.15,-43.89,False,False,33280701,,Nifty Indices constituents + Yahoo history
+ABLBL,Aditya Birla Lifestyle Brands Ltd.,ABLBL.NS,2026-12-17,71.9,,72.81,70.92,72.62,-0.99,128.49,69.2,-44.04,False,False,1110669,,Nifty Indices constituents + Yahoo history
+JWL,Jupiter Wagons Ltd.,JWL.NS,2026-12-17,200.21,,204.48,194.22,199.53,0.34,358.25,169.08,-44.11,False,False,2210090,,Nifty Indices constituents + Yahoo history
+NLCINDIA,NLC India Ltd.,NLCINDIA.NS,2026-12-17,215.95,,221.01,215.31,220.07,-1.87,387.8,215.31,-44.31,False,False,1755229,,Nifty Indices constituents + Yahoo history
+ZEEL,Zee Entertainment Enterprises Ltd.,ZEEL.NS,2026-12-17,64.35,,65.9,63.95,65.98,-2.47,118.35,60.6,-45.63,False,False,6586463,,Nifty Indices constituents + Yahoo history
+INDIACEM,India Cements Ltd.,INDIACEM.NS,2026-12-17,263.25,,269.2,262.0,266.25,-1.13,485.8,262.0,-45.81,False,False,432342,,Nifty Indices constituents + Yahoo history
+SWANCORP,Swan Corp Ltd.,SWANCORP.NS,2026-12-17,267.3,,277.0,265.15,278.59,-4.05,493.6,221.85,-45.85,False,False,658966,,Nifty Indices constituents + Yahoo history
+RRKABEL,R R Kabel Ltd.,RRKABEL.NS,2026-12-17,1610.5,,1650.9,1594.6,1616.7,-0.38,2983.8,1281.3,-46.03,False,False,358422,,Nifty Indices constituents + Yahoo history
+PATANJALI,Patanjali Foods Ltd.,PATANJALI.NS,2026-12-17,313.0,,339.9,299.2,330.0,-5.15,582.35,299.2,-46.25,False,False,55114529,,Nifty Indices constituents + Yahoo history
+APTUS,Aptus Value Housing Finance India Ltd.,APTUS.NS,2026-12-17,164.93,,166.32,162.07,163.63,0.79,309.0,162.07,-46.62,False,False,2544322,,Nifty Indices constituents + Yahoo history
+THERMAX,Thermax Ltd.,THERMAX.NS,2026-12-17,2720.6,,2727.0,2674.4,2687.2,1.24,5277.8,2640.1,-48.45,False,False,132827,,Nifty Indices constituents + Yahoo history
+FIRSTCRY,Brainbees Solutions Ltd.,FIRSTCRY.NS,2026-12-17,158.81,,160.6,157.2,159.7,-0.56,312.65,156.4,-49.21,False,False,625497,,Nifty Indices constituents + Yahoo history
+HINDCOPPER,Hindustan Copper Ltd.,HINDCOPPER.NS,2026-12-17,383.3,,386.4,378.0,376.15,1.9,760.05,363.2,-49.57,False,False,3797626,,Nifty Indices constituents + Yahoo history
+SWIGGY,Swiggy Ltd.,SWIGGY.NS,2026-12-17,209.04,,220.18,204.62,219.28,-4.67,420.0,169.0,-50.23,False,False,94986382,,Nifty Indices constituents + Yahoo history
+AFCONS,Afcons Infrastructure Ltd.,AFCONS.NS,2026-12-17,194.35,,195.43,192.81,195.91,-0.8,398.0,192.81,-51.17,False,False,622503,,Nifty Indices constituents + Yahoo history
+IFCI,IFCI Ltd.,IFCI.NS,2026-12-17,51.05,,51.55,50.55,51.24,-0.37,107.5,46.23,-52.51,False,False,7181900,,Nifty Indices constituents + Yahoo history
+INTELLECT,Intellect Design Arena Ltd.,INTELLECT.NS,2026-12-17,506.7,,520.0,504.15,519.7,-2.5,1069.0,478.0,-52.6,False,False,558365,,Nifty Indices constituents + Yahoo history
+JAINREC,Jain Resource Recycling Ltd.,JAINREC.NS,2026-12-17,280.5,,285.5,279.5,284.5,-1.41,593.95,264.3,-52.77,False,False,335659,,Nifty Indices constituents + Yahoo history
+JPPOWER,Jaiprakash Power Ventures Ltd.,JPPOWER.NS,2026-12-17,11.57,,12.08,11.47,12.04,-3.9,24.5,11.47,-52.78,False,False,48345948,,Nifty Indices constituents + Yahoo history
+RVNL,Rail Vikas Nigam Ltd.,RVNL.NS,2026-12-17,185.2,,187.2,178.64,181.36,2.12,400.7,177.86,-53.78,False,False,10042835,,Nifty Indices constituents + Yahoo history
+MAPMYINDIA,C.E. Info Systems Ltd.,MAPMYINDIA.NS,2026-12-17,802.45,,816.6,760.3,780.9,2.76,1752.5,711.45,-54.21,False,False,612324,,Nifty Indices constituents + Yahoo history
+NEWGEN,Newgen Software Technologies Ltd.,NEWGEN.NS,2026-12-17,393.7,,402.85,392.5,401.9,-2.04,874.95,392.5,-55.0,False,False,448432,,Nifty Indices constituents + Yahoo history
+KPITTECH,KPIT Technologies Ltd.,KPITTECH.NS,2026-12-17,554.0,,564.5,531.55,536.15,3.33,1242.7,470.1,-55.42,False,False,3806624,,Nifty Indices constituents + Yahoo history
+HEG,H.E.G. Ltd.,HEG.NS,2026-12-16,334.65,,353.95,332.6,336.6,-0.58,753.9,191.71,-55.61,False,False,2921198,,Nifty Indices constituents + Yahoo history
+ABFRL,Aditya Birla Fashion and Retail Ltd.,ABFRL.NS,2026-12-17,33.88,,34.22,33.35,34.03,-0.44,79.46,33.35,-57.36,False,False,4916891,,Nifty Indices constituents + Yahoo history
+RPOWER,Reliance Power Ltd.,RPOWER.NS,2026-12-17,15.8,,16.01,15.71,15.96,-1.0,39.39,15.71,-59.89,False,False,12552622,,Nifty Indices constituents + Yahoo history
+PIIND,PI Industries Ltd.,PIIND.NS,2026-12-17,1335.0,,1348.6,1312.5,1312.0,1.75,3400.0,1300.0,-60.74,False,False,1119815,,Nifty Indices constituents + Yahoo history
+KEC,Kec International Ltd.,KEC.NS,2026-12-17,296.6,,297.75,291.35,294.45,0.73,764.8,281.15,-61.22,False,False,685947,,Nifty Indices constituents + Yahoo history
+LATENTVIEW,Latent View Analytics Ltd.,LATENTVIEW.NS,2026-12-17,189.92,,191.98,186.3,188.77,0.61,501.5,183.0,-62.13,False,False,216689,,Nifty Indices constituents + Yahoo history
+INOXWIND,Inox Wind Ltd.,INOXWIND.NS,2026-12-17,49.39,,50.69,48.7,49.36,0.06,130.9,48.61,-62.27,False,False,37589867,,Nifty Indices constituents + Yahoo history
+VEDL,Vedanta Ltd.,VEDL.NS,2026-12-17,226.36,,230.1,224.99,226.78,-0.19,795.0,221.6,-71.53,False,False,9300366,,Nifty Indices constituents + Yahoo history
