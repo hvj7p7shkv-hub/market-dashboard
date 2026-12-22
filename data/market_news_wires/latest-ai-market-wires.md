@@ -1,807 +1,807 @@
 # AI and Market-Selling News Wire Digest
 
-Generated: 2026-12-18 16:30
+Generated: 2026-12-22 10:51
 
 Focus: AI/technology risk, broader market selling, Indian equities, flows, mutual funds, and macro triggers.
 
 ## Highest-Relevance Wires
 
-### 1. Sensex falls 300 points, Nifty goes below 25,600 amid renewed interest in AI stocks, rising crude prices | Business News - Hindustan Times
+### 1. Sensex falls 377 points, Nifty declines 166 points amid crude oil prices, PSU bank sell-off - The Hindu
 
-- Source: Hindustan Times
-- Published: 2026-12-18T03:54:33+00:00
-- Themes: AI / tech risk, market selling, India market, macro / flows
-- Score: 14
-- Link: https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZXhXbThiQ0NFMVhtRHQ4eTZUbFU4cHl6TDNSdkNqc0ZtYi1PR2FlTjdwS3FJUlJDUWp2MW1hZ0xmNnFsWnpMam44VnNZTWI5NEVLYUE1c0dIcVBwdnI5SzM2SGQ4WTgxZXNFZjB1cUExZjN1STYtZFhrWi0yZFRvZG14LVdxaklaSzlCVkhyTk51dFJFZjBoNkxwd0wwYmdBbWdNdmZmU3RVLUVkLTk0U29WYmxNekVuZnVhY3JQNmNWWnJ4amp0VHVyRUtuOWJZdTBmMWRmc2wza0RuamZGQTR5WDdoQWt0LWfSAe8BQVVfeXFMUDJDOEx6T2swQ0o0dXdDVDkxc1AzTWE2LU9CUTIzVUJsYnQxYTIzR0hJWWtjYXhETG40TW56WXB2enVPNG5KdTlaZk5LLWVjOEVpWFR3ZklZQXQwT1JyekJ3MWRFU2ZnX0JyNXJGOEUzOG9ESUNnb2dsZHNZMDFQRDJEb2ZQdTBvMjlnV0haV3pSWGVha1l3d2YwdFdnT2lQbHpQbkREc2RITXBBb0ptbEo2THNZeTE2aG9YVGxTTC10RHIwcmp5SW9LbEtVcWN1aTJfOVpmMWxoTmRJQjlYdG9FdEpuS3k4Wl9oTXNnV2M?oc=5
-
-Sensex falls 300 points, Nifty goes below 25,600 amid renewed interest in AI stocks, rising crude prices | Business News Hindustan Times
-
-### 2. Sensex drops 384 points, Nifty slips below 25,600 amid oil supply concerns - Fortune India
-
-- Source: Fortune India
-- Published: 2026-12-18T04:13:38+00:00
+- Source: The Hindu
+- Published: 2026-12-21T11:43:23+00:00
 - Themes: market selling, India market, macro / flows
-- Score: 9
-- Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWp6OEwzUkxpWDlLNHRVNTJrM0Y0MV9TQk9tRS0zZW53MUFrMUpLRXppQ3VmdzlnUnlyZ3V5ejB6Zk4yZW51ZlNGUmNrdkE4djJJTjI4MEVRczJwX0M2aUtNQktyMWRYRVdiM3FwTldfU1hZajJ2SWw5cGR3ZDFSNVBWb2RkTTV5U1ZZSzJSbjBWcHNrV0FzRXZmQmd0VTFUdDE4QkpPRXpXelpNXzQ40gG8AUFVX3lxTE1jQTRFdDBudkRZdmNJQ3Z4NUgzclo0S1hFVXp6Zlh3bXZNTDN0bmZRWmk1YUVXeHRlT1JzT2w1dHc1UlVuV1RVSUwzT0hGcUxTZDlEcm1rM0lNcHM3bzN1YTJkRXlpcndxSnNRUU5CUHFfazJnSEtMM0g5SWRtNmlfZWtLcnR4ZzhfNjd0SE11LTBnMms0aDVPZnhIM1RVb01pZGM0SXQyOXM3THFrWlI1VTdUTzM4d2h0MFdG?oc=5
+- Score: 11
+- Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaTA5UmJtVURYNzJ5US1BbV9pQWs0LXdVUXF6UkFFaGtnWUFuVEVUaFgxamVHaWU5d2FlM0JqRTFTVnBxLVJZVjRwQ1hqZlRuT0VPRE9pdW52YmNLcmZWdDg0WmJWYjQxdWwxY0I5d1BXUDhGN2F6OHB6dzB6TjIwdXlqUkJGUnFza0FJR2VFakROaVhTdkY2R1R5QXU2aUJKdFo2N3NsT0tQT2RWT0JtcUU0bWp6eHRrdGd1encwRW1UTk1EMERScHFsbzM4M21OQVhrbU1zNmtZa1XSAeIBQVVfeXFMUG5mNmtKbk1uXzFFTXRnNUV4dkh5ck1OSEdvVTZQR19Xbk1DMVV0U2IwR3RQMFRfUDRmY1Q1bzB6ekFXbHI0VHZyR3dBbmtibGhFdnFnV19Za1EtVHZhTmFYV2Q3dldUV3IydDVaNEY5MXpHTjVwTnRuQjBGal9JTmI5cF9pNVQ4amNGZkxSZklwU09fWUl3Y2drQy1XMzNhTG9kWVdxVVU1dTZXejl1YlBYbVJ4WGRwcmZNbmFKOTYyMDgweVplcXYwQURqNGN1SXZPdUM1Y2VUZGdCUWNfUDJBQQ?oc=5
 
-Sensex drops 384 points, Nifty slips below 25,600 amid oil supply concerns Fortune India
+Sensex falls 377 points, Nifty declines 166 points amid crude oil prices, PSU bank sell-off The Hindu
 
-### 3. AI Selloff Pauses: Nvidia Soars 11.75% in a Single Day, Dow Jumps 1,057 Points, Philadelphia Semiconductor Index Breaks 10,000 - BigGo Finance
+### 2. Sensex falls, Nifty below 25,500 as crude oil nears $90 - DD India
 
-- Source: BigGo Finance
-- Published: 2026-12-17T22:25:00+00:00
-- Themes: AI / tech risk, market selling
-- Score: 9
-- Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE81ZjR0X1lITmQ3UVYxYVo2TDQ3N0ctcWtKQXRNQ0l1UlBVdWFQS25yS2FtMjRzLUJGZ0dQWTczSE9rdzBwUzBzcndSYmZJalVSdEZHTGJtNFJoSVRDNEp2WVNKdlV3SHdPbnlxQ0lOLVVuTHlaWWc?oc=5
+- Source: DD India
+- Published: 2026-12-22T10:49:36+00:00
+- Themes: market selling, India market, macro / flows
+- Score: 10
+- Link: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaDhLZXNvV2hwdXRsdmhJclNkaFhXcnJOT25mUnZLamtJZXY1c0EtMHVhaHU0d1k3RVpsa04wdkl1bm85d05fSEtaV2VBbU05X0xkSjBZOXI2bnQxdVJMUGdueTVDZjd3ZDducFlNYTRjZGpxSTE5SmR1eTY5U2NrcUtfdFNkVkxHMnZv?oc=5
 
-AI Selloff Pauses: Nvidia Soars 11.75% in a Single Day, Dow Jumps 1,057 Points, Philadelphia Semiconductor Index Breaks 10,000 BigGo Finance
+Sensex falls, Nifty below 25,500 as crude oil nears $90 DD India
 
-### 4. Chip Rally Lifts S&P 500 Out Of A Correction; Nvidia's New Revenue-Sharing Terms For Cloud Providers - Benzinga
+### 3. Sensex Falls 377 Points, Nifty Drops 166 as Crude Oil Tops $90 - alivenews.co.in
 
-- Source: Benzinga
-- Published: 2026-12-18T14:10:23+00:00
-- Themes: AI / tech risk, market selling
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMGFaeG1oNHBkMEo3WE8xV1dQLUFCak1CcGMzR3hXaGJrblNjajdVbmd6NTVnUW00WWpCYlA0ZjdzVXh5WVBpVG9vQ0U5UExGYzlRZHN2ODdjM282RUxXZ0ZrSXd3bG5kSnJHdkhLLXY2c1IxZE40ckhidmFwS1puUF9RYmItcjE5LXpjWUZ5dHJwbVhWV0lOT3k2bEhzUmg4TlBWNHFnWGFrZXFUMi1WUjdlZS1RMVBVa052c215YW96d0NNQXNjVm9mUUgtdEw1MlB1Ujc5SUo5aFh0TlE?oc=5
+- Source: alivenews.co.in
+- Published: 2026-12-21T15:09:46+00:00
+- Themes: market selling, India market, macro / flows
+- Score: 10
+- Link: https://news.google.com/rss/articles/CBMifEFVX3lxTE5JQTh2U3Z4b1gtRXltQnZ1YnZ0UU92R1dqUFQwNzZmbm1LMlZFb3FSZ0c5QVVFX21hT3oxU3I3R3drRTBKc2RwLXlxaWx3d09fUjdNYW05S2g0MTFSQ0RBd0dJV01jdlJ0UU81QUpyNkV4cUpiZkk0Z3hxdjk?oc=5
 
-Chip Rally Lifts S&P 500 Out Of A Correction; Nvidia's New Revenue-Sharing Terms For Cloud Providers Benzinga
+Sensex Falls 377 Points, Nifty Drops 166 as Crude Oil Tops $90 alivenews.co.in
 
-### 5. U.S. chip stocks fall after Micron’s post-earnings slump - Investing.com
+### 4. Japanese Stocks Fall as US Chip Curbs on China Weigh on AI Trade; Oil Gains - marketscreener.com
 
-- Source: Investing.com
-- Published: 2026-12-18T11:21:43+00:00
+- Source: marketscreener.com
+- Published: 2026-12-22T07:56:16+00:00
 - Themes: AI / tech risk, market selling, macro / flows
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxPYTBQbDNPNmxqNVRYZzBMellyUl9ndXVmVmg0b3Z4RGdBY1V4SDdHcnFwTFFuOXlIQlk4X1RuTFRRM3RucVRfc0ZJQ3ZGQlFkT3BMQkdnWUtmMFNmOGM2S2pUUEY2YXBiYkczclk1MkRIM0gwemt5bG1oZVdvWjdnUDZDV3Fzc1ZMR0ZGcXBNcEdRTkxuNGRIZUxMclFiUmlZV3ZUamNrM2ZyUGRVVDk1OGF6clVRZjU3bUVGWHY1cw?oc=5
+- Score: 9
+- Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxPblE4bmM1RjZjeml3UHdHRmkzLU9MTVRUWmFjMG15emduVTk3WFZXMWlyYzRBYlJldmZTMi1ZWHNnMmUxWXQxRmRGSFRnWHZrX3RIYkx0dzZ3U2ZGbGF5eE1NYTFXbnIxVnJTVXI3ZjhseUJJVzZCMGVSWF81ZFo2ZlNEUHFZQ3FhTHpxbjRnWVRVMHJSVVpSc3lSZ21lY0FCZ1NEWU90N3BnMGdoX21tZVZmZ1hJeG15RkREVU5iVWdNNXhtT1E?oc=5
 
-U.S. chip stocks fall after Micron’s post-earnings slump Investing.com
+Japanese Stocks Fall as US Chip Curbs on China Weigh on AI Trade; Oil Gains marketscreener.com
 
-### 6. Sensex Today | Nifty 50 | Indian Stock Market Live: Sensex Drops 154 Points, Nifty Trades At 25,641 As FMCG Index Falls 0.83%; Check Top Gainers, Losers And Stocks In Focus - The Sunday Guardian
+### 5. Sensex falls nearly 400 points, Nifty slips as crude oil tops $90 - National Herald
 
-- Source: The Sunday Guardian
-- Published: 2026-12-18T05:56:08+00:00
-- Themes: market selling, India market
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMiswJBVV95cUxPcVlMM3JmaElNb2R1RVJwSk5QZmtBRldjQmcxSDZORFUwZmJ6Y0ZadVVpMEZGbEZ3NTY2bmdoU003LWR6Ml9qSVJxTEZ0V2VvUUVRMzh6OWpMTVVBdXdJcXBqOHRYSEp6VjJ0NFJBSG9PMWdHZDdkeVl2ekQxR2daT2otYlBMU1A3WnpZR0o0Wnh6bjZNV3oxQmp5UC1kZjQ5OXFkWm5LWHZSLVROd01aZldlSzdydEg0VGpSZEZHRmdmX1dncEs2MzZOYjlvZTQ1blRpWFdCMVFZNWxIaE9GeWFLNGFwLXcyZUVETTZjaDF6T011UU01ZS1Tc2RRRENUMEl5eWZfMUl5eUJPMlJwRlQxSWh6Q3RfbWZVZHVoOXpsTHJEOGNlSGpZV2FKRUtHbWFZ0gG4AkFVX3lxTE5RZm1nSm5nNEl5NnZBcXJYTGpTaXJyc1FfOVE5RkFVM3VDbUVZMFdpc0NHdHFQZXF4TmN6Nl9jTEgyYVdyaEdVd3JiOU50WXd0SWJpeDMwOXV3MTE1d0FRSnFUcF9xeFpEaGRUZ2gyNFFsa2JNb25nREU5c3dzZ1V3djAwOU02Ry11c0NyNmtqTVpiTTRiOVlUcHRTMURjRkd1VDlLWlkzX0YwTjRBUmRXMXQzZkV5Rlg0U3l1QjN5WmxiZE1rV2VWTWpuOFoxOHhFc1AzOGpHOEdSSUg5Q2IwNC1sQnJwSG5JUHh1cm5McGhjTnBheTcwVGlkNUVpNmx4OFVuaFFuOXd2ZHBQUHZGOEduRmtBMTI5YkRZa2VEV2VQTUhPOGdtX0xCbkJDT05vQ2g2MEczUA?oc=5
-
-Sensex Today | Nifty 50 | Indian Stock Market Live: Sensex Drops 154 Points, Nifty Trades At 25,641 As FMCG Index Falls 0.83%; Check Top Gainers, Losers And Stocks In Focus The Sunday Guardian
-
-### 7. Sensex Falls 384 Points, Nifty Slips as Brent Crude Nears USD 90 - Deccan Chronicle
-
-- Source: Deccan Chronicle
-- Published: 2026-12-18T04:57:44+00:00
+- Source: National Herald
+- Published: 2026-12-22T04:54:30+00:00
 - Themes: market selling, India market, macro / flows
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxQNGZYdEt0eUdOM2JYX3d3cDZTNWNyaXpETWV2UEVYMVE5MEpxU3dvM25ldWJJUGM3clpwY0F0a1dpcUdGbzVtckJoNGJEUlJGQ0c0MGZPcWo3WjlrcVBTWkJYa2k3VTRUYkhycFRpeVYyREJsZHlnX3pkeWo1UzZHVXpBQXFsMi1zZE04NHF3aDRvTXVkR25fYmJzUVBOUnpKX0xYVklVcHktWXNDRkhhOHIydkxkVFNFeXRoXzFKONIBxAFBVV95cUxOWUx0ZUVkV19KVjZHcmpMX0d4SDlSTEVUQS1NeUswN0F4Rm1MbU10YWdub2IwcGlPQWs2eGlfYVNhYzJqN2R5RUVkLU9CVzdObHhaSFJwaHdHakxfV1dxdTRKeW9seThJRHIxTWtTbFZFNXpic2stZS1CLTEybmM1SXZYZkotMzdkbW83WFlyZkJBVXY1djEyelVwb25ITzBIZEgwTmdhZU84bVlzV1ROMi0wNzVRRmR5X2RKM3hTNjQzOThR?oc=5
+- Score: 9
+- Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXFneGJzRUpacGh2bTllWFJIcXVnUmxuZjBjOHRBa3ZvR1Y5YWItV2Q1SmxVSG56cm9rdXE3X2xNa3VQZDh4RlZTUWNDWnNPZTZjVXRFTkw2M2FRVUZCWFZnRWpUcTRSdXhoQkpsMkV2ZFppdHlucVpBa1dMWFpwaWd5QkZPMVlUai03MG1IUkNma2syZENuZUZoajlvRlQ0UGNEa2FKSWVCWW530gG6AUFVX3lxTFB4X2NQVzRPc3ZuazVYcTBjOVRDelV6Q0paNXNPb2YwOVZTeWVNOHVsNVVxcnFjM182VlFEVU5LYm9sbkJWNW5HUGtfSFQ0Skh3dTI3UzFwNzlLWWYwOVpfbjV2V0s5MUpJZlYzMXktTDFpTzFEOEZuTHRRQ0E0NXhyX1lTNmRManZwcVB2b1FxUUdxZVBvT00yT2p4cE9mQXZrOUVJQTRmWkNpaGJvTlRaSFRjcFVyYUhHZw?oc=5
 
-Sensex Falls 384 Points, Nifty Slips as Brent Crude Nears USD 90 Deccan Chronicle
+Sensex falls nearly 400 points, Nifty slips as crude oil tops $90 National Herald
 
-### 8. Sensex falls 285 points, Nifty dlips below 25,600 as oil prices weigh on market sentiment - PSU Watch
+### 6. Stock market today: Sensex falls over 280 points, Nifty slips below 25500 as crude oil stays above $90 - News24Online
 
-- Source: PSU Watch
-- Published: 2026-12-18T04:36:35+00:00
+- Source: News24Online
+- Published: 2026-12-22T04:31:11+00:00
 - Themes: market selling, India market, macro / flows
-- Score: 8
-- Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQR2ZreGNsUmFFbzVNQW9neVRxNEFDaHQzaTZTQ3dUTzkxWnpjXzFlWmY2eE5adTQ5MnRtaGhEQlJyZ2pZNzUzbmYydXFGYnBjSFZRNlRMNkt3dXg0cTRtWFpING5qMEVLU0VoSkpCM1JwNGM2QllzYlViSHd3cWNJYm5GSV95Wm5USHAtWkNBTVhXUk1tcUx4VDczQkcxZVhPZTVTdjgzRGItR0tfSjBwOVA5cUtqb3VXaHJDdXhFY2wxNWdVbm9remhPMjZCTEUz0gHeAUFVX3lxTFBVMXI1R0NRazI2OF8tdDNybFRrZ1lseldfX0p6Qnp5ekRnM0RJcjZuWGNlR1dZR3R4c3Rwb3dzSThNT2VtX0NBMS1sSzVxbFY1b2NkUjNOWXNLNEtLMzlKakdGQ21zaTc2Tzh5T3V6Q25MSll1MjEwZFktT2xjanVENDBXeVNLZ1h0OUZONUY1ek1TU2VsSDQ1aVAwWU9pcGJMSVZrYkRXRkFINjVlSmFVOGU5Rmc1dmcza0stRHFJM1VUanJqUmV3RW4yMUFkT1NiN0c1WTFUWEQyZ3gzZw?oc=5
+- Score: 9
+- Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb3hENG5GU2FuRGdfR2VEOVJPa0gyMmJ2eHU0WWFyaTUtZmtWMndtUTJfMzQzOHlHYWtvZDMxSTFNTlpMRHBIaGFyN0tEQ3JDRmFRSXowZ1RtcU9namZ1SjVJZXVHUWlwa0I3cmtaemh2UnI4Wi1WWjdza29YRlRHNEhKQUx6VmJEeTRNbjhFSEZLR3cyakZSQ0VEc084MHBHTnhkZ09xbXRlQV9IUG5zMUFpdGYxM0huMElHOF9OeU9kTTBVVElFWXd2aEFjclhZR3BiQ09wQ3rSAdwBQVVfeXFMTTNmV3BLUzZ1Mjlsaks3RFlzSGZSTjR6cW1OeHRRRkh5QS1GN2VVMlF3SDhFM2ZYYlJfN1pkanYya1kwOVByd2NXejJWU01HZEpLQTNOMmxWUEUxSmRsbXJEUG5jLXdVcllRLS13cEF1d012YmRKNkRKWU92Q0g2X3FzV0NWX3lXclVOSWYybndqME5zQk05dHRHZng4ZXJyVmpwQkdUeXpDNFRaWk5EWHNsUVRlZUNMbUxBd3lzdjAyUUxSRkc2blhhQUN2bF9NMXdodEljTzRvM3BqWA?oc=5
 
-Sensex falls 285 points, Nifty dlips below 25,600 as oil prices weigh on market sentiment PSU Watch
+Stock market today: Sensex falls over 280 points, Nifty slips below 25500 as crude oil stays above $90 News24Online
 
-### 9. Sensex falls 350 pts, Nifty near 25,550: Elevated crude prices among key factors behind market decline - Moneycontrol.com
+### 7. Stock market extends losses: Sensex falls 388 points, Nifty slips below 25,500 amid high crude prices - Telegraph India
 
-- Source: Moneycontrol.com
-- Published: 2026-12-18T04:14:48+00:00
+- Source: Telegraph India
+- Published: 2026-12-22T04:31:07+00:00
 - Themes: market selling, India market, macro / flows
+- Score: 9
+- Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxQQUZvUm9IanU4eWN6a2xXb1NnRXlCVlhpV3k2S2FYa0tLRVBSWWsyTTVJMzdwZXNEWGNkMEhZUnN6bHg3NEw0LXRIYnZfdDB3bE85UnlmRlVkSDZkYnVKcmtUbFdQcWlqVTVkWlpqMnFJVWRpVlRtVmtOTVlpaTZMWnd5SEhQajBJbTI4cXRMRktoLXpNZF9lNjdXMUJza0xCTXdWbTJ5eXl2bU1xaW5HZExOQWNzOTk3bUJobkJ4Y9IBxAFBVV95cUxQUlVZWHpYT0NaTnR6enNLRURyUG41SHl2QUo4VHJPSS1VUHMxaWlWTGdjMnlJMi1tZUdjeGl1ellENExBejIyX1g5SXFXQTFIbENHMlk0X1pUMmZSQW1uZWlFMDNyYml6NGVjSmpCTUFwY2RwcmdzYU9WZTNxZEYtaWN0Ny1odkVZV2dEZnVCbzg2ZC14QVBRU3docUdtbHp0bUdadVF6UFVfNnFkUS1EOTBYWXhmZ2ZWOGpKMElvMzVGTVFw?oc=5
+
+Stock market extends losses: Sensex falls 388 points, Nifty slips below 25,500 amid high crude prices Telegraph India
+
+### 8. Dec 21: Sensex Falls 377 Pts, Nifty Slips Below 25,600 as Crude Oil Near $90 Weighs on Sentiment - The Indian Awaaz
+
+- Source: The Indian Awaaz
+- Published: 2026-12-21T17:31:17+00:00
+- Themes: market selling, India market, macro / flows
+- Score: 9
+- Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxNay1uek9kdS1hYV96OC1kX3phWThrMjBmS3BsaUw0ZFo1ejIwOUNRMkNhZS0zSW55SWJMTnZtcFM2R1E3TjhLbnBHZE1hTDNPb2hvalljRzJaZmJVMjFnemdfdGZKa19IcmgwQThvOGplLUhlcTN6NVBSSWRmb29pZDAydFpBOUlkYmtOR25JZUhObGJ3Wmp2THRFT01VUmZaZVlzMDN2QzFGbjdndElGQTNQLVM1NDZ5MEtmcQ?oc=5
+
+Dec 21: Sensex Falls 377 Pts, Nifty Slips Below 25,600 as Crude Oil Near $90 Weighs on Sentiment The Indian Awaaz
+
+### 9. Sensex Falls 377 Points, Nifty Slips Below 25,600 as PSU Bank Rout, Pharma Selloff and $90 Oil Hit Markets - International Business Times Australia
+
+- Source: International Business Times Australia
+- Published: 2026-12-21T15:02:56+00:00
+- Themes: market selling, India market, macro / flows
+- Score: 9
+- Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxNMm5PSG5ncUt6cGtQZUVsM1RLQ0pIT182Z3JGWGJ6blViaWVYNFM3eWpZMDlzaTFjQU5yLVVNLVNQeC1xWldVaXctRnB6NXg1SE5MXzhvUG9JMGtTNDUyMExvTkh1T0ttelBVQmJSckpPMC1yVEh6enhrX19lRDYxWVExZk5penNVVUxyRmtPdw?oc=5
+
+Sensex Falls 377 Points, Nifty Slips Below 25,600 as PSU Bank Rout, Pharma Selloff and $90 Oil Hit Markets International Business Times Australia
+
+### 10. Sensex falls 376 points, Nifty slips below 25,570 as crude oil surge and PSU bank stocks drag markets - News24Online
+
+- Source: News24Online
+- Published: 2026-12-21T10:52:28+00:00
+- Themes: market selling, India market, macro / flows
+- Score: 9
+- Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxNckd3Z1hCb3IyMDBoeTdEY20xZUswVWd1RG9aNDNXTlRPaTYzVE4ycWZtTnBEMzZzcllkVndNQ2RsLXJzT3N5ZzVxSWdJWVo5M3A4bklDUHNFMVJTT0FPRWNpSmgxYTBmUE5NS21xWGlWQ3dfMl82Ul9YLVJZbTdrZ1F2QXRnQkhzYXVuWmJ5YVAwQkdBaVlwWEpheHZkNkdpS0pDazBXYlh1dFFVR3BzT3E2ZVozc0xBSVRwVXZLN3dIY1d3QmNOQ0dPOFUxTjJnYlJ3N3BHX0fSAdwBQVVfeXFMUGNsV2lXa1B5R2FrZGpHV1dWbTg2V3NKeTlONzNGUHNvTDBaOGZqamtvcHhfQzVoQ1RjMnVNOEFEXzFhZU9tczl4a2l6bUJzNEg3dGlwQVNpWjNWTlRsMFpTZVFYWmhTT2xaUVpBQ1ZBTkZfZmhYRnk4d0hLR1I2aVBCX2ItZ3FnZzNBanpsZ3pJUi03ZmZuTUtiMUtSOFhvM2V6bVBlaVVEejBUdnZmLXVFUkhTWHhJRzktLWNCTDBkbzVFNUdTM0ktanRCUEVVc3Nlb3p5bG9CRzViRw?oc=5
+
+Sensex falls 376 points, Nifty slips below 25,570 as crude oil surge and PSU bank stocks drag markets News24Online
+
+### 11. US House Passes AI Chip Export Controls as Stocks Fall - Limapagi
+
+- Source: Limapagi
+- Published: 2026-12-22T10:31:25+00:00
+- Themes: AI / tech risk, market selling
 - Score: 8
-- Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaDd2TTdMaDBzRlZEYjR5TnNrNHFKUXhwZEpzbWJVd25jTGNoVU83a2ZEaXRpaS13V2IxY0tRbnFiTi16elI1RWNVZTlBcFdnaEIyVVdEdUl3Yi04aFVEMTFTbGl6UkxweW8yWDBsaW9YYXBjMFRPYVpNeGJrdHN4RHVrWG1yMklDZUduVEVyb3lDaU11bU9ERk5FaDg3UzB3WDhDamZYbE1naEZBSDZWU3UtdjNyUzlNbFQ1OXBhQXhtY0FkTDFySy1QUDgwS2hNMTNBdUlLdlB6T1BuSnRpY0plbUYzRDgtT3ZwWmtQQ2xMV3RRN2NfQtIB_gFBVV95cUxQRlA0TTNkYVUwWGNyS1FubGJOLWdrM1pTNWpxcTdZYmthTVpGUF9wSWdfQ2tIdFlMcTJsaDFtZ3c5c2hzOUllWlI3T0F1VkNIblYyOU9QNjQwdnk1bEdRRjN2cVlkSm5jLUJ4d1NuQkdpbFZvWkgtd282ODFfYnZHcmlWMXFMc3I1bDlBNGw2d1UtNnhVcVJ6c1dCekNJYnNqUU1sQlU5NGFMa28zTTZTU25ZTjBDNXM4d0JxcHZIRUZZcnhyNVZrUFJ0ZlRYUm4zQzQyRDZ0MVBnTUY0Y3ZORmxOMjh1OFdMX1RIbWVNMGpqNnR2UEtwVjQxNTJpUQ?oc=5
+- Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OZ3FtQWlWNDVWSnVveHN6OU9EX3VwajZhZGhKT3IzM25wNTRULUZCckdqUGtkeUsxMVJhRldDOEtRNEZ6N2F1VHV5dXlNRjQ1bU9iU2hzNmZGckNVaHZTYUNSQQ?oc=5
 
-Sensex falls 350 pts, Nifty near 25,550: Elevated crude prices among key factors behind market decline Moneycontrol.com
+US House Passes AI Chip Export Controls as Stocks Fall Limapagi
 
-### 10. Opening Bell: Sensex Falls 287 Points, Nifty 50 Declines 83 Points as Auto and FMCG Stocks Weigh - Dalal Street Investment Journal
+### 12. Asian stocks fall as US chip export restrictions reignite AI concerns - Economies.com
+
+- Source: Economies.com
+- Published: 2026-12-22T09:22:00+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxQcExYekg1czREV2JWSFp2bHE4a2tEUDUweGRQTllRZXNIR2laNzhDMFk0ZWo5SjV1al9tUWtQVkMtQzJaZ1hJTHlydS1iejVBQmFRd0otLUctdU1hc0hQbGxmT2hwUXdUQTFfc1VLME14ek5scWxGbGFtaGN5aWFaREM4MHVJcGpWbG1CaWM4RGFPcnk3eTBBZHpIRERmOGZheEl6Qk9ITFJuY2NvNDh2cW1nVW51VjNSXzBMdTdyUEV5aU5tWFE?oc=5
+
+Asian stocks fall as US chip export restrictions reignite AI concerns Economies.com
+
+### 13. Asian stocks fall as US chip curbs revive AI concerns - Profit by Pakistan Today
+
+- Source: Profit by Pakistan Today
+- Published: 2026-12-22T09:03:46+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT1ctbllEeDhkb2Z5eXUxTEduRmZXUjJjcUIxUEpvalVEblh5Yzh5bDVwOEJtc091QjdldFlhcUVOU2pULURyWFlJeTFjMUx6Q2RINFVpXzJSUWNLXzBJYWhnWVE5TGVFblk4bF9kempFeVZHd2RSSW84ZWxyY29sRzFnd0tKczhKd3ZiX3BiLWZDd1o5bUpXSGFVLWhFRUVqS2RIRENiZ2RkNEllSmZQd2YtZ0N5TTFDVkR0R2tncllJQ2hiVGpNMjdJUmNXX3FxVWp1ZXJoNFNKbHU3b0tJ?oc=5
+
+Asian stocks fall as US chip curbs revive AI concerns Profit by Pakistan Today
+
+### 14. Nifty 50 Falls 197 Points, Sensex Below 83,000; Small-Cap Index Declines 1.17 Per Cent - Dalal Street Investment Journal
 
 - Source: Dalal Street Investment Journal
-- Published: 2026-12-18T04:05:39+00:00
+- Published: 2026-12-22T09:02:15+00:00
 - Themes: market selling, India market
 - Score: 8
-- Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSFQxaGhjdTJFWENKSjFzd1pqZzZ4cmVYNmJxd2JQRlZWb0p1MzhEaVljc0JrTG53eDI5eGFfeEViVUZPNUU4bG5DdTBUblNKcWpaYnBGb0lKcTRSZzVQWUxpdWlSWTJUOURIVVEyS2Y4b2ZzQTZsaDM2a2VDVzRRajFEdFdmamVCQ2xjWkdpb0xMWXVMQ3hrR09wbVVJbFZXYkJKSkhmbk0wM2FKUG45R0M1WjVKaUJmQWxPTUNZQjd6clZ3eGpRSm9jU1l4aVlHVE4yNzlnM3BuMG8?oc=5
+- Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxOOWZFdmxiMldobW9YRXVCTWxzMDlLY1Y5WnZNcUsybGs4Sk5SVjB6dWtNWk9CRlBmcS1ORTFNMlhIczY0cUtKdUltTWNrdVp1TjB2Ul9uU1FucjVfVy1ZU2ZzZmZPbmpscngzd1RHOWhZcDExaE04LVN6TkFJV0ctSVloZ1BMTDBHWHQ2RzJaVnNkQzl1NGlXNms5QkJFeDZ2SVFlai1ORnZiSlNTaFk0ZW1qNG14WUl0SGRGWVcyV0dEa2tXT29pYldiVQ?oc=5
 
-Opening Bell: Sensex Falls 287 Points, Nifty 50 Declines 83 Points as Auto and FMCG Stocks Weigh Dalal Street Investment Journal
+Nifty 50 Falls 197 Points, Sensex Below 83,000; Small-Cap Index Declines 1.17 Per Cent Dalal Street Investment Journal
 
-### 11. Sensex, Nifty fall despite overnight Wall Street rally; IndiGo down 3% - India Today
+### 15. Sensex Today: Sensex Falls Nearly 1,000 Points, Nifty 50 Drops Over 1% As Realty, PSU Banks And Financial Stocks Slide, 3 Major Factors Behind The Market Decline - The Sunday Guardian
 
-- Source: India Today
-- Published: 2026-12-18T03:48:47+00:00
+- Source: The Sunday Guardian
+- Published: 2026-12-22T08:38:56+00:00
 - Themes: market selling, India market
 - Score: 8
-- Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeGl2cnNhUlFFN1dPUVdtTjdvbUFkNENfZ25EWE5nSVJYNkRWcWFNMFJZel9pVFhzZTYzOUYtODRrVzAzSEx4c3NSdVQxNkxWT2o5M0h5ekRyVXcxQXJEekRoNWFQbDlVcmtMNDdrRklaRGUyVXpRQ1NfU0lkaVZNM3pWRHNBNVdwdWM3cEtNYUZyUkc1SnF5VnlXeHNFU0VBSkdURGR5Q05wMXRqczVKNDVjYzN6dUwyTGI0U1JyOWFhandjZUp2VmlYWHVYaUlzTzhGT3VQQWZEQlpvcUI3RHNn0gHnAUFVX3lxTE1tQldXU1ZwbERRRjMwUmllY0JTNzktT0R6OUFLYXJWdVlHdUZSNGVKSmhfWHhTdWx0OTFnMUVyb0UxdF94MUN1YTliWUs2elhrU2ZocS0zSTJPLWd6NFNobVJsV0p1amM3cTdaaGljMlVibVJQdGxhcVJ5M2N5eHVEUFZyWElhTTRDNF9UZzhlZjhJdjNjQldvT18taVBaS2g3WmxRU29sNlc3RmlkenBHUVE1MHdPMG4tUzVjU0dEbHZFbmNndDV6RzczeDdRbFllSGhXcGxPV2g4cHpMWDV1RTlQQTBaaw?oc=5
+- Link: https://news.google.com/rss/articles/CBMiqwJBVV95cUxNU0NBa0xjYVdfVkh6WGI5V0U5clRhWk5lNW9CSEtHeHZBdWVET0IxYkVsWkhUSENUSVhjRlZtLWdWd1BIcUZDQ0lUMlVabXJVdGhOZjJEM0QxVmJ1RVlLbTh5N2hhajFmbjBTalRVMk13MHJXbHpzWEkxUDBPdHprclBBX3dGeFFHX3k1d0ZlS1JiQ3o1TUFpM0RJekwzd0dNd0hzQi1VN1Z4RVJLd1lCVWZXWV9jQklsbFZXd3VxN2VFU2tWOEN5M2NXZ2k0bE9vNkFEUlRBbEZqcVU4Qng1TFFpSWpneHdSWHI5Z2h0NlVUaEluM1Y2RGlEc3hYUXJfVWlEdXZycVZKN3FvalNGNWpvdGlLc0FGcHJLRjJIUG04UFhUYkFTY3k1c9IBsAJBVV95cUxOWnlfLUtfLWpTVS04MGJqMFlBUkd4aWlSRld1UC1ybnNaaGsxUS1KNU0zYlNmdEY2V0VlR1d6UkdKRjZ4UmFFSHJsdVh0WHJrdzkzQ2hFWExvUzlpWHVuUHV6SzJxSDhqbUpFQ181MVdFcklsdXpkYTBsZU1FVE1jOXZ2SnRDYk16M1o0SUdDOFhHWlJHWnExUXVhOUNCeGxLemlSbTJwZGdIMndKYzdaOUYwcjdicURuQ2h0dDdzam83NmlDbEJVanM2MGtQUFVYTEQ0cHpzcXNiS1U0Zy1kOENRNW5vcGhielh4RDVocEZSNW1UZkxnRnJ4Si1xUTdscU1GMERMZEdPVmxBRlB4N2s5UXlnenhaR1lKVWxnZHBQVHh2X2VycW52OTlfRjZH?oc=5
 
-Sensex, Nifty fall despite overnight Wall Street rally; IndiGo down 3% India Today
+Sensex Today: Sensex Falls Nearly 1,000 Points, Nifty 50 Drops Over 1% As Realty, PSU Banks And Financial Stocks Slide, 3 Major Factors Behind The Market Decline The Sunday Guardian
 
-### 12. Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide - INDIA New England News
+### 16. China stocks fall after US House tightens AI chip exports - NewsBytes
+
+- Source: NewsBytes
+- Published: 2026-12-22T08:27:56+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxONXl0SWV6SWxsWXlXME9saDllTUxsLWRzQjdwOHpJampHSlFEOXFFSnFXMmRGZ2NYVHFPMmwyYWZNaExMbGtnM2hnUmtvYTUzRzA2LWZYQTRULVdLU1RKeWhrN0VmLVdEdmtJUDVyNkU5XzJ1U1ltTGE0MmJVU3B6UGxzd2RzVk1VVnBXa1BOa3RHamg0enlOYVpLUEtEVm85ZDZNY29LMlM?oc=5
+
+China stocks fall after US House tightens AI chip exports NewsBytes
+
+### 17. Quantum Computing Stocks Fall as Much as 4.6% Overnight amid U.S. AI Chip Restrictions - TipRanks
+
+- Source: TipRanks
+- Published: 2026-12-22T08:12:45+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQRTNGTFZ3b2htMUs0aVk0c0xTeVU1UW5DdWp4Z0V3NWZCdGhzc3kzc1pWYnlweW5xbUJGdzNidnZibzE3bHUxeEQweTcyWDVuSTVmTG1nMnpzbzFjOWtKOGw3c0NwR0tFdTZPM0JUcWRxU19GNVcwQ3dxTjgtUWRoQUFEWXZUOWdSZ1k0dkpyT2VBdHJwOVdMVnpyWWNhVUU3NE5LTGZ2a2J5VHBockFCRF9QR2Y?oc=5
+
+Quantum Computing Stocks Fall as Much as 4.6% Overnight amid U.S. AI Chip Restrictions TipRanks
+
+### 18. Stock Market Crash Today: Investors Lose Nearly Rs 8 Lakh Crore as Sensex Falls 1,100 Points, Nifty Slips Below 25,300 - DNP India
+
+- Source: DNP India
+- Published: 2026-12-22T08:11:53+00:00
+- Themes: market selling, India market
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX2JiaDFWMG44ZHNiVXVBRkJjTVNjaUdBZDFqN0IwYVZyUGMxYjlOVGVCNTgxdWhmNXNmZ1hKa3R6MzF3aUEySGRVNjJvODV3Y1ZjUThiNy1NSXlxWE1lc3BwNkZ0ZVpKQlhGak5SVDFtcTZTWl91ZjJteE1CRGpaU0hEM0tPcnpENWhLb3lYd1FQcWMzWHBQWkZkb1VwdlZaNjlERThNR0tlOGdOZE5kMy1XVnBjVWRBdmZjTENoN0FFNEltWHh6bFJFOGl2MkxfLS1zN25Nc1c2cGFKZ3hlc1RTUUFRWUNwV2ZB0gHrAUFVX3lxTE5fYmJoMVYwbjhkc2JVdUFGQmNNU2NpR0FkMWo3QjBhVnJQYzFiOU5UZUI1ODF1aGY1c2ZnWEprdHozMXdpQTJIZFU2Mm84NXdjVmNROGI3LU1JeXFYTWVzcHA2RnRlWkpCWEZqTlJUMW1xNlNaX3VmMm14TUJEalpTSEQzS09yekQ1aEtveVh3UVBxYzNYcFBaRmRvVXB2Vlo2OURFOE1HS2U4Z05kTmQzLVdWcGNVZEF2ZmNMQ2g3QUU0SW1YeHpsUkU4aXYyTF8tLXM3bk1zVzZwYUpneGVzVFNRQVFZQ3BXZkE?oc=5
+
+Stock Market Crash Today: Investors Lose Nearly Rs 8 Lakh Crore as Sensex Falls 1,100 Points, Nifty Slips Below 25,300 DNP India
+
+### 19. China stocks fall as US chip curbs revive AI trade concerns - The Economic Times
+
+- Source: The Economic Times
+- Published: 2026-12-22T07:57:27+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN1hqdllxVEFFMi16YmFwYk5GWndxUzRrVW9taDczYWlkOU54RE1FQ01zRW12ZThibU45b0w4bnJsX19xNmJaOTVjOE9nZFJxN0YwakRKOEN2QURDTjlLRGVLZTBqSVp4dmtNRkpDVDFZczdWVXYzMmR2QkVZaTFXV0FYT3g5NjNSeXJqaEhvZVhFenRxYTlPNUZjU1l3ekpuT1lWdTNqQ3FuZXk0eTN2ME1WQWx4UkZBWDlsazZpRHBqd1VVMmdPanNuTFItV1RMYkHSAdcBQVVfeXFMTURyeFA4UGtkZnR3ak1HdktaQTc2MkZTVVBVaUFOUTlHU2x1cXVTdzNIeG5JVVQ4ZUhQRTVOU1B5NUpqcXNmMkE5VTJmbnlBQURXS1hiX2NoZk9DNENiUWVfcTBZME1VY1pUOXFxSTc2bThmcXppMlpHRkFkalQ3cXgtWlViMWdPdG1GOG5VZUdfSTRkWjdvMXhhNDd1a253bmsxTnBwUGZaR2VuM1BzXzg4aWp3Rm9XcWpJN2piUTNkczF0QzgzeW9rc21YY2pHSkVoUmhtSm8?oc=5
+
+China stocks fall as US chip curbs revive AI trade concerns The Economic Times
+
+### 20. Chip stocks fall after House passes bill tightening AI export controls - CNBC
+
+- Source: CNBC
+- Published: 2026-12-22T07:49:33+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDPSAYoBQVVfeXFMTk9WQ2lCeU5fem9VOHRmZ25VNWk3M09oRDdQZ2pfaGNscUowUVR0SnB5Q2lsc0VjTm1oNElkMl85S0NVUVp3VDB0STMwV0picnpITnhScmNYM3N0a3hHMnJYNHdkTkZnNmhodnh5OWtHeUN4ZjVDV1I2NzdsS1JpeWIwZVdPZmVpQkJ3?oc=5
+
+Chip stocks fall after House passes bill tightening AI export controls CNBC
+
+### 21. Chinese Semiconductor Stocks Fall After U.S. House Passes New Chip-Export Restrictions - marketscreener.com
+
+- Source: marketscreener.com
+- Published: 2026-12-22T07:38:31+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV3JVTmRTODNOTC0yYlU0ai1HX0szeUVoQmE1YXpFbU5pTFkxanRZY09xOXNNMUFhUFNRSXl6Y1BLVV9DV0xFQXdtS0ZLejBKdXRTZm1sM2dXU2tCOXJ5VzVnS2Y3WHVHaWJ4WG1LMDJJNEJQbE5HMGRpTXV6SWtaQ1pZWk5Val9MSHBqckVtN2hra1FkbGRHU0IxbGxidjZwZnVocV9qcVF0NW9jQXNOZGNPa2NrX0xneXF0TEplY1pnU3EyWUZ0M3R3VF9VaWZjanUwbw?oc=5
+
+Chinese Semiconductor Stocks Fall After U.S. House Passes New Chip-Export Restrictions marketscreener.com
+
+### 22. Sensex falls over 520 points, Nifty slips below 25,450; SBI Life Insurance, Max Healthcare shares drag - Fortune India
+
+- Source: Fortune India
+- Published: 2026-12-22T04:59:25+00:00
+- Themes: market selling, India market
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSzI5T1VVMF9rc2hJN2V2M1pzd3Z5a2tOb2NjOE5TWFpiQVIyWGNwSFRmSXM3cDZIajJKLTlpcjFyRG1TOTI1UGw3aXU3V1libk1KdnMxUjFvQ2xjT0U5Tll4Wkk0Z3YyZEI2cE5TMGlOdWxQOGJMdlZXeDdOaU82dTMwdktYSGRnbkJZRzM1SHFIMVR2bUd0emZKRjdQUWNGVWM5RU5mWEFERldmSFpmdU1VNHFUYUo0c2NOeUNwUjU5QzhFRFY5MWt4TERJdUtoU29LNnE1UWQ3VUdweUh6WVNR0gHvAUFVX3lxTE9OM0lhVktNVkI3anRYWHNPUHRYRE1HREZQUWhuS21RYWZCVUI0amptQl82ZTV0U0loT29tQWY3cFpBbEU3NDBQSU8zaXBJQkNya0pzT2JNLXZZem9rVWF3SGJGRjhSRWRKbHQwTFNBbjJMbVFvcVhldVlMODFjRDduSlJwWkRVTE4tRUJQZHdfMnQwNTVaNDBTMFJvcXBTNHNqVll5NEI5dXNXdUFJSFE0c3M3eGU3S1ZrSjZ5U1NGMVFVbHRRZlRHV2NjdS1VTG5BN2NnRWFzYkF1UUtDbHRlTWVLSjNkZDdNY1lZZVBz?oc=5
+
+Sensex falls over 520 points, Nifty slips below 25,450; SBI Life Insurance, Max Healthcare shares drag Fortune India
+
+### 23. Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide - INDIA New England News
 
 - Source: INDIA New England News
-- Published: 2026-12-17T19:21:47+00:00
+- Published: 2026-12-22T04:34:15+00:00
 - Themes: market selling, India market
 - Score: 8
 - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbno5SVZsWVJMaW5ON0NXN3R4SzdGOUsyajRqRkFKOEZxTjJTTkk1eFdKd3gxelJmS0R1eVYzbzFyWmJNVFhpR2FvSkEwNkxMT0w3ckhianRobVJWZTVPNWN0Tk9zLUV3ajQyRzhkN0RWc3RqeWZwdGhFMFJ3NFh2dkVFYnVmOWFZcTNINGxFRm9td2NvRFlOM01pcGk2UmtmVW1YTlRBcEg?oc=5
 
 Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide INDIA New England News
 
-### 13. Micron Slides 10% As Chip Stocks Tumble: How Did Nasdaq Stay Up 3% For The Week Amid Correction? - NDTV Profit
-
-- Source: NDTV Profit
-- Published: 2026-12-18T15:19:17+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS3VlMVU2blpvNXpWZnRUTHJlRktTclFVM215MVhjcHc4cTJ2SUNtOEZDVGJBSVUtWnd4c1I4aF9LbDVvS0szeGFxbENiUmVsbEplc1dMaTl5RlU2SWRSazBLVk5BOXdpb193WWtqdUpfMHkta19vU3ctZzJoV2dKbk1IRHgwQXltbXFQckdnWWhzZFJmZGNFTmZlM0dITGFiMGV3R3VDUk5Ubm1oMEpZNlVLUEEwYmlIWjAxbjBndmFJSGVEdVRCenVvTHM4M04wZFHSAdoBQVVfeXFMT1I0NVd0WXpNdTNSUTl4djgyRnJzWTd2Z2R2M05oZ0tnbkF0dmwzQnNLMFp2QnVHcFlJTGRDbnRiVGtrZFM4LTN6XzJ5QkU0czcwaHpKMVdDQXdSbUJyeVZ4Wmh0UWlEczNjMklPVHpCOFNXcV9iNHotY09xWDFMRWpSenV0cmpPLVdyNE50djZEV3FUM1BfMzlfTDZpM1Nwd2VQWV9oRXFhb2g0eF8xNXYyUXdMR3IzRWxiQWo0Wkd2TGN0Vk1BaHZDMS1EQzB6bVh4T3JjdTVwT2c?oc=5
-
-Micron Slides 10% As Chip Stocks Tumble: How Did Nasdaq Stay Up 3% For The Week Amid Correction? NDTV Profit
-
-### 14. The AI stock selloff is here and the market is just fine: Nir Kaissar - CNBC TV18
-
-- Source: CNBC TV18
-- Published: 2026-12-18T12:48:49+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxPTE5iQlQxMWxQRmZleGdnWkdMbnkxNW1LdmNLZWNyZTB3ZnRDZUZvLUZWMjdYSDloTXpEVzhtZ1NmWE9lQTlnNFJHdHF3cVcwVEs1ZFZGVi1ONC16MFJiVXllTkpMMmh6emR3UFJsWWg3dXFOM2lpZ241Y2VOaTBoNGwzU0hiWDIxRk8zN3BFcnRweG5OQllxelN6YVRYUWVfWEVQR2N6QzZzUnduRTlEeHF1ONIBuAFBVV95cUxOUGpxWEFCSEJNd3VvWmNpdUlYTDhfcHZjYlVkcFlwcl9DWW1pSWIyMDk1ZUNPaU5YeGdmOFpVMjRCellTUm1sVGc0UGJTazJyVnp0OHRIUVBrQmhPS3MweTlpTF9HSldLQ3JuYlpBcGItSnRYb0t2OFAzRllfMDduQmtVQUhFU1YxTW9qelBnSHFxTVV1YUNGN01ZQWFpX0Jid2pkZTNsc1Z2MWtHY3ZrRFM5cUYxWUF2?oc=5
-
-The AI stock selloff is here and the market is just fine: Nir Kaissar CNBC TV18
-
-### 15. Sensex, Nifty Witness Sharp Closing Auction Volatility as Sensex Swings 780 Points on 18 December - Kotak Neo
-
-- Source: Kotak Neo
-- Published: 2026-12-18T12:33:09+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd29JSGJxeWpLdWJtYVlYZWQ1a2VVdHBXWkN2UmVWZ0J5eDdoQUc4VGttOUwwejY5aGRJWnlHVF9UVUNmdFc5MThDQVBMb0tySndGNHZlc0JINmloT3JQNWYyMDdaWFUtODZDQVRTc2ktSV9RUzZVdWNTYzEwcWlCamxwZTZwcGtYOEJsMjZ0Wmh5TzFOQnNhbk1FbjJqRHpJck1ULUVkU3lfTE9HSEl4S2tEN0ZKZHF3OUlLZ0VXU0JneVNNc2xVX1kwSFFPRmd3NTZMNw?oc=5
-
-Sensex, Nifty Witness Sharp Closing Auction Volatility as Sensex Swings 780 Points on 18 December Kotak Neo
-
-### 16. Sensex, Nifty Witness Sharp Closing Auction Volatility as Sensex Swings 780 Points on 18 December - Kotak Neo
-
-- Source: Kotak Neo
-- Published: 2026-12-18T12:33:09+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcmNrejM1ZER6S19nMV9TMlJnZ2drYXVxV2NBeHRsQl82SncwV3c1N1FMektUUGFfZTRGSkhDVG1hN0RLUjJmUHNCUVlBZktMeTFYSlJtc09tWUxYZ1ZkdExZb2h1UVNTQ1Jub1dpVHdoTEpOZFBQNXJJWERlaFRFeVhybHotczFZZnY2LU1uM3ctSzRhM2Rla3c3eDVVZGJYb040Wklnd0MtWjRXWUxMOGllS2hUNDVNcjVyNmt0T0lIeWlLdFVzXzJ1QTg0LVpUSFZEQlpB?oc=5
-
-Sensex, Nifty Witness Sharp Closing Auction Volatility as Sensex Swings 780 Points on 18 December Kotak Neo
-
-### 17. Velo3D Adds AI-Driven Powder Bed Correction and Printability Prediction Across Its Metal AM Software Stack - 3D Printing Industry
-
-- Source: 3D Printing Industry
-- Published: 2026-12-18T11:27:06+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUjRSS3E2Q1VRM0lOUXdJalM2c1RiaWRhUlo0UVFkTUNYZUF2S2pyVGdPeHpBYlVkUUpfcW5faXEyYURZdTJyenF5YXJwN3BKcklxMWpDaTZuQlVmSXRWWmgwby04eG52M2N2ZzJFU1ItZEFDYzNKbWZtS2wwLUVRZzdUX1NMeEhxYlVzcUZzRlAzWGsyYUU3VlNrLUZvbk9OV1lTQlZMY1V5NUFCYXVBTng1dFJjMlA1VjZiSDQ1cFlHZUFKRGJaV043em9RTWhnZUZIdEkyb3haak9mWXVuYjNZYlM?oc=5
-
-Velo3D Adds AI-Driven Powder Bed Correction and Printability Prediction Across Its Metal AM Software Stack 3D Printing Industry
-
-### 18. Top Losers Today 18-Dec-2026: Poddar Pigments Falls 15.88% - Multibagg AI
-
-- Source: Multibagg AI
-- Published: 2026-12-18T11:02:01+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxOdURhLUM0Nlo1WmdyR3VZYVdQVXE0Ui1wVm15RVNDbzIyNWYwOW03Mzdqdy1GLVIwTkZJWWRUd3FISEptVmZGcU8tX3hBT1dMNWRaNHJPLUtIaER4LTNTTmxJaTU4NFBhVTZSOWxFT0p2QVgzN2pDOHZwV2tBb2JBb1RLWDlvaDQ?oc=5
-
-Top Losers Today 18-Dec-2026: Poddar Pigments Falls 15.88% Multibagg AI
-
-### 19. The AI selloff is here—but the S&P 500 is still rising. What gives? - Livemint
-
-- Source: Livemint
-- Published: 2026-12-18T10:22:04+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxPVVl0SlczX0lDaFN3aFNpLUxyVWMxbHR3QV9oZk51VmYtRTliSDcxVDd2OVJSUUZnbzFLRUZEMTQ5Q2VxUHVvSFctaG1EWjcxOTJnYy1yNjBCTUxJOF8xTC0ydXdWUDJHVnR0SGJZTUZreGg4cXVuc1N6WU9zWGNNVm5xLWFMN2dVOVY3ejFIRUFTZ2ljQldCQ2tqT3cwelNZZENkSmQ1T29YT24xNWtrOVdESU9meHpHZkNIeTRBblVHTy0tTFp0Q2M2d9IB0AFBVV95cUxOREZ1bUk4T0xVUERDM0o3SUl5YjhIVGJFa1VIR3F6TzJ5T2ZWRDM5TU4zOU9ZLUpuYWNwZkpmaGZCWkpqNjZWQmI3ZDVLb1lOZG81TWVrZ2RCVGdIQVpEdkZDaTBmeVo2V0wwSHlTS2FwUGxnS2dDZ1Y2elduSGhCSURsYUhGQWZ0T2p2MzJTdWZ2YUt3N0M4M2VUZEFPVGxDX3otbG1naDFYZkdXUVNSeFZJcll2SThtdmNGbXZvY285ZGMtQTRHQV9id0hpaGJf?oc=5
-
-The AI selloff is here—but the S&P 500 is still rising. What gives? Livemint
-
-### 20. NIFTY50 falls 100 pts, SENSEX trades around 83,180 amid selling in auto, FMCG stocks; NIFTY IT in the green - Dailyhunt
-
-- Source: Dailyhunt
-- Published: 2026-12-18T10:10:05+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMikgJBVV95cUxNSVZaNjlmWmpNS2JITWIzeHpySkZGTXBBY01UaUlwZ2tnNjJ4ejRiQ3R4TkU0b0oyT25YWFBhWERYekE2UWd0d05nUFJ5MFk5aU5yZDlUczdjNkFaYXFRTjExc1FuSVREby1QemFyWnJIeUQ5SHAzWGRDNmJBcXRGSVNzeFlKR05sOE5vckJzdk1uOTNXLTkyaGtEanhRUnU1aE1YRWVDRUVmejdGRVJaM2d0RWdZeTdzYkFObjFERkRfS1pwcXpSRURjZV9SSDlNMTBiUno4bDE1Tkhpem53aXRsQ0ZmYkRrcHRrQVQxbS1lcUhCQnVZc2FFZ2Nxc3NLdl9URHJiRTA2MWZ3dEY0QkZ3?oc=5
-
-NIFTY50 falls 100 pts, SENSEX trades around 83,180 amid selling in auto, FMCG stocks; NIFTY IT in the green Dailyhunt
-
-### 21. Opportunities in uranium after the AI selloff - MoneyWeek
-
-- Source: MoneyWeek
-- Published: 2026-12-18T09:58:22+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxQclJEcjV4RGFSNW81TVhpaXdGWjJCeEZYLThwSzBheE1ZSVE0d0l1Z0ZqWnJMNllITnlBaWU1ZjlreER6aWxSNFZiWGk4bWc1V3RhQ0dudzNfdnpKNXBHQVI0SHVuZlNxQzZrWHFqU3ctZEx1VzdHWGk4Zk9Bb25LSEktR2U5bk1GYjRmME1naw?oc=5
-
-Opportunities in uranium after the AI selloff MoneyWeek
-
-### 22. "An AI correction will separate companies with real moats from those riding the narrative" - CTech
-
-- Source: CTech
-- Published: 2026-12-18T07:39:00+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zVmlxbnl5c0RfcGQ0U2lObm5GR0xRZjVFeW5iVnR4N0E5NExNZU9Ka2xHX05nSnlLanl6T1dhdGx4MTltZ2EzZDRuYi1Oc2o1Z0pIeG9tb3ZRbWFWOW8zS0tmdGN2Z0k?oc=5
-
-"An AI correction will separate companies with real moats from those riding the narrative" CTech
-
-### 23. Sensex, Nifty recovery falls short of pushing market into green in 2026. Can a Santa rally rescue investor - The Economic Times
-
-- Source: The Economic Times
-- Published: 2026-12-18T06:09:05+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMimAJBVV95cUxOT0d2MzFicW9XaTlhdmt4ODlfZkdhcl8xaFNQYnlMZkYzRkJpazFuQTRZNlBfNkVWNG4ybVNueDdBVk54RzVlT1pEUjVIQlhjeUI1c1d4X2d6aG02ZnIxT2NySml0U3ZTdW1HMU9wVVhzc1YzeGNISjdCeVREM2xMTjJHeVFteW1GTGgyR2l0WnM4Q3FESjh1V0YxTTFVWTNiWTdDalFhWktvZGRRR1pzSWVxWFdQQkJhVlE3VEdPOFVTTnNUUHVIX25XNi1BcHZNMTFwUVl3cEdiZ3ZsNVpkckJvaGdPd3FXNXZLRWpPMjRfcGxRNmh6UWFLM1QtbGJ4Qm9wZVVsM1BSN3I0UkJvTHBzbGgwaGdy0gGeAkFVX3lxTFB2Y3NaUDkxUTRZR1drOGNyZXdHaGlmb2ZDaGZZZ1NYVDlaNWFETjhacVNmUUQwVnpPVWY0MkN5Zkt5ci0tNnk4VHktaFNtUHhjWjJRU05jVHFMQ3RrcDl3cnExYUlOSVlxbjJHRlA4ZzlsZ2dBdE9yRjZPVEF0Z3ZNTUdhVHQ3eXdaeXZBM3FkRFBnSVlGd2VVRnZPX0xwaDEyR3FjLWdUdjBSalNsVHYzelhWUG9CX1B0OTF4aFlzZWEwa09aYzI1clZfUmo0NjhQZWZnT2lvOFpFQUtFUm9SUDRPUWgycmJId0h1NS13czA3aFBKVlloN0pGdkFCdVQ5TmJ0Q2xmTXNYUG5VUUtldTdwRjFiaEpya0hfSUE?oc=5
-
-Sensex, Nifty recovery falls short of pushing market into green in 2026. Can a Santa rally rescue investor The Economic Times
-
-### 24. Sensex, Nifty slip after higher open; IndiGo falls 3.26% - TradingView
-
-- Source: TradingView
-- Published: 2026-12-18T05:44:00+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxOSURyeEh2Yl9DSGR3bHIwMUJqcjlDODZZZFpkcEpCc2VLVkxQemgxbVcwWTFCeE9TYXNhaU5mWGt0Z1Rhd2l2bDVSdlJEaWtQZG8wUllsZkZDMDZ0Y0pFdHdpV2xQMi1sMzFFX0JXYTRubzhOOGhuS3lZYnJFUHBZMnlGQ21RRTFvVXhLa2o2QkJQbzdYU09lMFhXOVhQbElwbjNYQ0N2Uk1xcFdDQjY4?oc=5
-
-Sensex, Nifty slip after higher open; IndiGo falls 3.26% TradingView
-
-### 25. Nifty 50 Slips to 25,641, Sensex Falls 154 Points; IT Stocks Outperform, FMCG Under Pressure - Dalal Street Investment Journal
-
-- Source: Dalal Street Investment Journal
-- Published: 2026-12-18T05:10:41+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLXcxWlZGTGxodllyRjJrYlJ2N0E4WXE4dkFiTU04TnpTVDh2ZmV2YW5qQUN0R3pzQ0VVRGR3S1Y1bm8tTzNISXk4cXl0TGlSVDBRdkJrSVVNYnA0ZEh1UWhIaUNrNjkzVUh0bEpOc3AxTU1mOUNIQXdBQU5fZ1VpMFJqZVRUaDZkblRYMHdRVnlES1NBYWZzVnFMRUFnZXBJcWE0U2xiSWVTUnNSaU03SXV6V0VMMTVJU0tmdmhGWGZwbklUTzlLSWljbWpHSzIxclZ3?oc=5
-
-Nifty 50 Slips to 25,641, Sensex Falls 154 Points; IT Stocks Outperform, FMCG Under Pressure Dalal Street Investment Journal
-
-### 26. Sensex Falls 350 Points, Nifty Slips Below 25,600 - HDFC Sky
-
-- Source: HDFC Sky
-- Published: 2026-12-18T04:59:26+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMi8AFBVV95cUxQenRNQmdqWU5IS0V3R3UwNTVuRE56bU1VYllvMk1IUTFFY1k1NVZKMnBPNWZvbnBZMk9BR0hrenp5Rm5EUFUxVnhCUFZmNWZlTlNXSG1LWGpJYzQ3NVNjcXZrZU1fQ3A1N0ZrLTZ5Q3hUMkc5YXV6V0hiVFpsbmV0VGl0Tkw2QV9zblBkSFRVVG5xVGZyZVlZMk52REJnVGdhQWJIUy1tNzFQU3RYVlhtbkFvYWUtS18tVUw0ZEFtT2U3dHVOdTluZ3JwYVhlaWdOYU1xZjl0Z0k5cVVfdHI1MGE3emYzTGJtZlk1enBrYkk?oc=5
-
-Sensex Falls 350 Points, Nifty Slips Below 25,600 HDFC Sky
-
-### 27. India's Nifty 50 Falls at Friday Open - Business Upturn
-
-- Source: Business Upturn
-- Published: 2026-12-18T04:23:32+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxNQnFuUWd1eGZ1LThYTG5jOGRUcXhKbmJUUHQ1bmdrdG44bXVzV3hZaFE3TDFtd04zWktWZlJaamZkNGlCR2c0dmpSa0oySVEtazZscHFyZE9yUlV6d3RHN2cwdkM5SWlZbjgxcGV1WGQwVTg0M0dSS3lNQmI5bVh5WWFvQ3hCaG1WSVVnT2ozSQ?oc=5
-
-India's Nifty 50 Falls at Friday Open Business Upturn
-
-### 28. NIFTY50 falls 100 pts, SENSEX trades around 83,180 amid selling in auto, FMCG stocks; NIFTY IT in the green - Upstox
-
-- Source: Upstox
-- Published: 2026-12-18T04:18:40+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQU1YZjVEUWt3bDRxQlJnQXhtRDJJdGpyaWgzMFc1MDlSUkZ1bktva09BX2YtMVlNaWdka29LczNVcm9OUzcwQXlLeVJ3Tjk3LVdVOGNrcG1WWS1xd1JrQ0lBV1FtcU1KNkp0dWRxaUJkOURBelpNaUZVQjAyaktCRXVsSE4xakQ3d2xOdFZuSUFvSl9idXY2UEh0TlRYN0Zma3oxRWphUzNkM0ZhNktlRTdtWENJTXg0UzRJSVhNN3BTVVFxRXZHQ3cwaVNGYkY1alM2Z1J2V2ZqRDFsV0JxQ3h2R3cwLXp1Q3I5c29iekxhOFdpUlgw?oc=5
-
-NIFTY50 falls 100 pts, SENSEX trades around 83,180 amid selling in auto, FMCG stocks; NIFTY IT in the green Upstox
-
-### 29. Sensex falls 300 points, slips below 83,300: Nifty falls 60 points; FMCG and auto shares see the heaviest s... - Bhaskar English
-
-- Source: Bhaskar English
-- Published: 2026-12-18T04:14:01+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxNZzZCUV9EczR1RzBXUkVTQ2tpejVUSmtaYVhJSmJRVmppMnJDMmZPUWYwMmVsUEluMjY1bDk2dUdHQTd0VzUzcFdqNGVmU2hBdW5UVDZ3dDRSZ282RkE0eGZoMDZScFFMWXpjTVBEaXZuYU1YcnpjRjBxZzR6akdMZC1nWnh3QWZXWEV5Zjd3LTBVUDQ4OVpKNmNmTnU0NFlCUWdfUXRyZFJteDg4a3JDYXJOTGbSAboBQVVfeXFMUDlHRkRNNlZscGpIUTRKM0JVc0lXR1lQekx3WUxiZEtSN2tBbDBNbFVfXzRpZml4dzRmb0dGblBCQ2hiZWRmTnFLSEIxV29mckRERUJIQkx1TlozdnBUcVkzUTBoaFJ0dVBjQmpCSGoyeVFEQ2dVUm5zaDJjaWZXcnpWVU80a0ZuRThXd0JMZWdTbUczbDkydlUtbUE5ek9oWGJSdUZBVnpfeXlZRThwVWJiYmhwd0F3eXhB?oc=5
-
-Sensex falls 300 points, slips below 83,300: Nifty falls 60 points; FMCG and auto shares see the heaviest s... Bhaskar English
-
-### 30. Sensex, Nifty slip after higher open; IndiGo falls 3.26% - BusinessLine
-
-- Source: BusinessLine
-- Published: 2026-12-18T04:13:08+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYWk5MXhiNDlpVFZ5eGNHNGhIcWJDNGtYVG1OSVN5SFJiRUN2X1lld1kzS3hzalY5b0JPUnpVcFR1UWM0YzV3b1V0LWhuUmM5VFk0Ym55ai1UZ1dTaXdWVzhuc3F0Q25aaHcwM0wxZGdTRFlHTGVmeVhqRjRjeThyakFpSGN6ZTFDdGY2TFZTUjlGODI0cDI1UkxKQmR3YjRYeWEyYks3elNPWkU1ejJsaTFYeGZQT3JV0gG_AUFVX3lxTE9BTDJvUUdOQjlQcW5sd19QdmJSTk5aUVNRcG5KY252QllnOFVsU3dBVFNHSUpla0JpazR2Q3N2MkVpaTBUdFBkTHR6SnJ5aHdCeVpKQWlRZGdLajdPLTNpVzlwU25XanlCT2NFSTRrRzhjNHpRb3J3eGFIVnBKd0xNdjZHeE9kRDEySTNlem9fRjM1TVR4WHdzUk5hTDlkb1p5XzBhZDdJOHdkNVhvdkJDVlVsTS1QbzUybDNCbXpN?oc=5
-
-Sensex, Nifty slip after higher open; IndiGo falls 3.26% BusinessLine
-
-### 31. Markets Today: Sensex Falls 330 Points, Nifty Opens Below 25,600; FMCG Stocks Drag - News18
-
-- Source: News18
-- Published: 2026-12-18T04:12:57+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxNTXpQWW4wWm1jc3lwVW9XbkJSVUVCNkh5ZDhFeUgxOVowZzRHTFhVRXFkNEV6bnVweDVtb29GdDNQTzBHbVd0Y0dadTV0S3huSy1uSWJyLW9pMTVpU21GejhlWkZFT3o5S1dHQmJYVFVpSVBPSkxneGFsclpoVVdJdWc3TWRINmVnWXRjMnhELUIya2M0dFhkY1ozckI2RDBBRXhQMnR6emV4VjZpTzlPVzBIQllhZ2lfQUt6d2FDMmFyMVlNTVJndDU2cUrSAdIBQVVfeXFMTzhpdjFYa0twVlY4d0NsaU5nNEFjekpZY19zVlk0WnR4czU4VGJRRzgyRmljcjh2aVc5czlaNkJ6cTY1M2lCWDVrTV9jVDZOTGxUUEx3UVk5dmtKbk5EcnFCajBOTmE0ZWo4SnpURklGOWk1aW5QOWJ2RUphTmdQeFVMQmg2X194cEtyaVh5M3ZuRFNfaDlPLXJNVWxnS2l0N2c0UE9idlBTc09nUjRhMmtaM1VWWFFFaG9fcTNxU3dwNUhLX2dPRnhXUThYMmZEZlpn?oc=5
-
-Markets Today: Sensex Falls 330 Points, Nifty Opens Below 25,600; FMCG Stocks Drag News18
-
-### 32. BT opening bell: Sensex falls 300 pts, Nifty below 25,600 even as Asian markets trade in green - Business Today
-
-- Source: Business Today
-- Published: 2026-12-18T04:03:51+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUG1zMXluVVpVYjNSdTdKZkFTQXAyTzM0Z05pZTNXbUpqTGxPSXRDTV9DZERjQmtaLV9ZSnlUdWo0UXZlMC1EUkdndk5fVDlzT0hRelpJUGlKS1N0Zk1oRjZCOUtQaVRhbll3cTdNaDZJcXFaZVZZeUFOY2tNSkx0NVpYM25pZ3pHYWJ6eV81TlNOQ2VEQXg3azRKRDJIXzJHdkNYYnJzc2F5M1BhMTdhbU9EUzluTFFUNkRfbG92TmstWWpUalljelB2SThHU3lFUGppQnBRY3hyTXBhV3BZa0tXdExjd3F3eGQzNUdxY2vSAfYBQVVfeXFMTUxQcm9mU2MyVk9wZ0J6N2V3SFdtcW5pbVhkY1lkN2tSdzljTjJNV3IzcVJGOXhKQzNGYVZmaFFrdllBWUI3dV8zLVFCWlZDY3hRbUFIc1laVE1ldWpDWC11RE1JMURHQUsxa2NQZF9aQWoyUnNZb3prRFpTeEJsVDFhckpYZm4zVk1CUzlRNTc2TFM2RXY2c3FpT19rcEg0dzVoREpBQkQ1M2F6d1dlODdwRDltT1dkQmZtT0NXVmRSbG92WkRqOF94SFB0Y2ZBS0FXeU42NGJvRGUzQWU3b3ctbERYYzlKX3JValNrMEhUT2pselB3?oc=5
-
-BT opening bell: Sensex falls 300 pts, Nifty below 25,600 even as Asian markets trade in green Business Today
-
-### 33. NVDA Bucks Selloff As MU, INTC, AMD Slide Premarket Amid Chip Rout - Stocktwits
-
-- Source: Stocktwits
-- Published: 2026-12-17T23:38:06+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxQYXZrNVRuUWJyLVM1UG5kOGRtZ0JlRTVQbjB4SDR3Z0VFUlJscUxBWmc0elJ3STl2bnZyOVF6R2pNTF8xRmluWElpcXIzYkdkVzA0WFVvb0tLME9TOHdYWHZiUVViV0JnQnA2NGNEWExwdjNGRUR3ajNtZGx5MmVUdHpKZzdJalZxTGZUNjNwRVhNMG5GUWgzNWE2WXlYVWVONHBnRkY2bEtUT0JsSTctNGF4VkNZQWlzaDZLNWkwRW1mTzY2cHVN?oc=5
-
-NVDA Bucks Selloff As MU, INTC, AMD Slide Premarket Amid Chip Rout Stocktwits
-
-### 34. Sensex Falls, Nifty Holds 25,900 As IT, Banking Heavyweights Weigh On Markets - BW Businessworld
-
-- Source: BW Businessworld
-- Published: 2026-12-17T18:12:21+00:00
-- Themes: market selling, India market
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbFVDeHZjVDNWdkNtdXhYcmpmdDBXQW9fdXNfZ0d0b0pMQjFTNEZrMDBkeWR4anhzN1dZT2xnUDV2SnFBclRPMDZuemNnU0RJenN1U0lWU2I3YUpFY3pKR3J4aFp3Z0t6ZFVSMlFaSDNWUWxhcDJDcFM1UkZ4Y0s5RDlzZ01Sd0dyMDhlYWxUcko1c1BFb3diem51V0QyVlktbVNJc1dLc1l6RXZncEVid2d3ZkFVZXF0S0pr?oc=5
-
-Sensex Falls, Nifty Holds 25,900 As IT, Banking Heavyweights Weigh On Markets BW Businessworld
-
-### 35. Santa Claus rally possible as Nvidia and bank stocks fall sharply - www.tokenpost.com
-
-- Source: www.tokenpost.com
-- Published: 2026-12-17T18:00:24+00:00
-- Themes: AI / tech risk, market selling
-- Score: 7
-- Link: https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uY1JsRk1INEdScl9zWHo4QmZBYy16d1dZWmF1amgxbjJIQlZBRDB6c0VTMHczcFFyblduZWJkOXg4eXJkTWkyV1F2WGRfdFdScXpmbDgzTGtEdw?oc=5
-
-Santa Claus rally possible as Nvidia and bank stocks fall sharply www.tokenpost.com
-
-### 36. India VIX Falls 5.65% to 13.42 as Domestic Equities Recover and Asian Markets Advance - HDFC Sky
-
-- Source: HDFC Sky
-- Published: 2026-12-18T10:32:31+00:00
-- Themes: market selling, India market
-- Score: 6
-- Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNTmNnM296Z210WlpPRE5hLW9VOFc2ZjlJSmUyMldLQ2tqSHpoRkF3TWFLS0hJd3lOcEpYQ0RzQWxqeXR2RjdVejJqUlpUWUN2ellYcnFUTzlLWGUyaDBIdDNNTjdPUFp1N2phZWZuYy1QV3dTcVN4dTc1SlRTaEU1c0hub3R0Zk1FRUdBNE1keGM0YWF5MTljWnJjZkJoV0Q4UUFIcTd4d0dEZF9SMnh6aVNaa05zcHM0bmo4aGZvdFlzb2lET2hV?oc=5
-
-India VIX Falls 5.65% to 13.42 as Domestic Equities Recover and Asian Markets Advance HDFC Sky
-
-### 37. sensex falls over 350 points - bfsi.economictimes.indiatimes.com
-
-- Source: bfsi.economictimes.indiatimes.com
-- Published: 2026-12-18T06:32:22+00:00
-- Themes: market selling, India market
-- Score: 6
-- Link: https://news.google.com/rss/articles/CBMif0FVX3lxTFBKdkxhU0hSRVJRU0lZUlhoRkF0SkxWajd2SnVmSEN5cWdUb3k5TUNIcjNOX2JBei0yZngzN1VjZ3lacXcyN1NCOVhmRGYyaEJqWUVWQTk2cW9uM05rekNYcEkxVWxmMXExNHB4VGIwRXlNdEZzNWxJZEtXOElfQms?oc=5
-
-sensex falls over 350 points bfsi.economictimes.indiatimes.com
-
-### 38. Nifty Auto Today: Falls 0.36% on Weak Breadth - Univest
-
-- Source: Univest
-- Published: 2026-12-18T05:28:26+00:00
-- Themes: market selling, India market
-- Score: 6
-- Link: https://news.google.com/rss/articles/CBMiakFVX3lxTE5BNS1hUWV5emlnSDRscnA1QlFaNXg0bktZUk5zSzB6el9mMXo0U0RUdlI5WVkyZ3B5VWs0UFJsZG5DdWI3U2xxYThTc3RkaGlwN2sydU5nYVFnY2tkWVZWYWpRcXo0c0RIS1E?oc=5
-
-Nifty Auto Today: Falls 0.36% on Weak Breadth Univest
-
-### 39. Rs 7,000 crore bet on 10 smallcap stocks: Where India's mutual fund managers are finding their next opport - The Economic Times
-
-- Source: The Economic Times
-- Published: 2026-12-18T03:31:33+00:00
-- Themes: India market
-- Score: 6
-- Link: https://news.google.com/rss/articles/CBMikgJBVV95cUxONkhyT2VHZFFIM1Vra0ozOEZET3FYV3hjNm0xV0hSV2IweURYOXJCc285YXlCTnpiTEVNbENhZW5MMURqb3Rha1NWV2tJZEdfR3BENlhzQkVHcVJRMW5LYkxsYk5qeEh0VkVHSkFQbGdKeWZqZ3Q0Q080ZDlHRWFMNmdJUTVDWnZVMXdtQTdLcGxCU3d4d2c4YXJNVFpRdXVJdVZPeFNEamJjUWh3alFXSWM4VXVDNjNGX2FUeE1BclNyOHlfNXRMOXhLVk5ZakVZX185VlRwVFdLbGVKWjQ1UElFUE1FY1o4eGhZUXJib0J6TEF3TTB3YVZSaGp4SFByS2hMd0hFdUIyejlzcWZVamZB0gGXAkFVX3lxTE43RUJvclBtNGZERWE2QXF2RHlyYzF5SHgya0Y2MUZSVVIxS3c4UlVLNGJzdkVTSlFTVFdCeldvWkJTcWZnSTJENGdvWWdSc3RGQjgzV3B4NUZlUTZ6RUR3X3Z4bG9MdTVpNE5IbDFPX2lqaFBkRzlHNXZKY3BSVTR2ZkhtQlVNT0V0VzdUMFZPelNxaFRRMVJGVmxHRkhRcHltS19xQzA0VGNseXVFWWN6N0xZRnVSOEJmQmhSMFpTMEZyZHVneXpNbm5MWkdYaF9yWEF0QnI3SExhU0xSSnVpNjZxZ2xKc2dfSmR4cERkMWhHTkpmS0xWdVg3ZlU3T2N6OTZ2NmZwNGY2cnJwWV9PbGdPTFRkNA?oc=5
-
-Rs 7,000 crore bet on 10 smallcap stocks: Where India's mutual fund managers are finding their next opport The Economic Times
-
-### 40. Sensex drops 374 points in early trade. Trade-deal cheer has competition - Digg
-
-- Source: Digg
-- Published: 2026-12-17T18:13:36+00:00
-- Themes: market selling, India market
-- Score: 6
-- Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CdVBOSENubHVaZ0liNGJLRTRpNVFDZzVsUkVucHJia1JTU2tCT2U5M1ctVk1pWTVUdEdDdVh6ak5tNkdET1ZEaVFDNmxGTmdta2c?oc=5
-
-Sensex drops 374 points in early trade. Trade-deal cheer has competition Digg
-
-### 41. APL Apollo Tubes and Cochin Shipyard among top 5 midcap stocks that saw highest mutual fund selling in November - The Economic Times
-
-- Source: The Economic Times
-- Published: 2026-12-18T12:45:07+00:00
-- Themes: India market
-- Score: 5
-- Link: https://news.google.com/rss/articles/CBMimwJBVV95cUxQZjlfYVFsUU9fVzZoWUdQbU5oSVVoSHRMRGs5UGFqbGFKaHBHS1lzQ291VEFpbTU1VUVGdGg5N1RLYzc0TFZ4RXo3bFh6RmVLaldwMzBnd3dMYzYzYk9MQ3hIU1ZFVUNRc2JtZlVlN2pzZW9pQWRvekZYXzVEY3pEbTl1ZDY0NlRORGpiM0pmbXg4SFpGdmhRRGZLZGJEcXdZOUliQk1XdjdSRko5cWVfZktUMG1icmJ1ZE9tSGt6VHdhUTVNSmZ3LVI4RkZhbG5ZSEpzRWVnbjRmNW1IaG5VaktzSHdUcmpQRTVjbHZXWDRzeXlOOHdGNmI4T1JjWTZqeTlxeGEtNTZUbEptVHF6WDdyMHZENVB5eWZz?oc=5
-
-APL Apollo Tubes and Cochin Shipyard among top 5 midcap stocks that saw highest mutual fund selling in November The Economic Times
-
-### 42. Man Industries, Rossell India among 9 stocks mutual funds exited in November - The Economic Times
-
-- Source: The Economic Times
-- Published: 2026-12-18T12:33:45+00:00
-- Themes: India market
-- Score: 4
-- Link: https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMEMtdDNwZTBSc3NjLW85MG5MQXhYdWUxRXIxU19USlNqOTFxZmRNdXhsNEdjWWJDcFljZXlqeFhCTzRIeFFoYUZud3B3cURSQUYyTEluOFVXdUVVWkN5Ymp0NFItU2dZalRmdkFncTZsYzFRa0xKTkhIbFdOcmdxZ29sODBfbTVpMXpiN3pnZm5CaEd0a1lwUHlwTUd6bTN1ZTltVFBjSHprY3J3NkJucWFScFNqM2tGNlpLSGJSbXhtUDNZMkViVVItSTlweGRfSXhhZWxzVHk5aEZ3ejRNVTM2MDI4ZnlTUnZqdVNB?oc=5
-
-Man Industries, Rossell India among 9 stocks mutual funds exited in November The Economic Times
-
-### 43. Sensex, Nifty trade higher as financial stocks gain; crude oil near $90 limits upside - Dailyhunt
-
-- Source: Dailyhunt
-- Published: 2026-12-18T08:19:47+00:00
-- Themes: India market, macro / flows
-- Score: 4
-- Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxORWpxMzEzQ2RqUE1NVXc1TXRHMXNSSjctbUNIUFpuQjVGQXFtbnZxZEhZbHNNR1dIWThtV2JQcXZGajlXcHVaQTNoaUN0RDl6YTFpeVEwSktwcEFfRmstbE9oVTJDVzYzaEdHYjJKVkhMWWdaenVsd21rSjEyUm1sVWYtanVGWFVwRXlJR3Bad0o5MlY3bTF4YmtnQkN3Nm1lOFhGTlQwclI1X1Vhdi14WFJtdjlnaUlNTDgxWm1tZXJhdXRva09RYkgwWmlDa3RheWNHdFRiaVJva3RpZmdXdWRaeWM5dklMSDhSSG5oSFFfeW05OHo0MF9neGM2NFNI?oc=5
-
-Sensex, Nifty trade higher as financial stocks gain; crude oil near $90 limits upside Dailyhunt
-
-### 44. Debt Mutual Funds and Listed Bonds: Tax Gap Reaches ₹23,634 - Multibagg AI
-
-- Source: Multibagg AI
-- Published: 2026-12-18T08:00:40+00:00
-- Themes: AI / tech risk
-- Score: 4
-- Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE1Uci1KT09LRHY5QTJiUzNkS190X0JyRHNMYng4b1VVQU5LbGhVN2hCVVFaR0M5aTV4RUNDS1U0enJZNFQwcTBGMnFqQ3MtQVlZQzdaajJtNmdBckpJYjJSc28tWFNYb0tjTEhINWVXSUNHNGd0VkNCdXFZWjJmOGM?oc=5
-
-Debt Mutual Funds and Listed Bonds: Tax Gap Reaches ₹23,634 Multibagg AI
-
-### 45. International mutual funds open now: worst falls and recovery - Value Research
-
-- Source: Value Research
-- Published: 2026-12-18T06:36:38+00:00
-- Themes: market selling
-- Score: 4
-- Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxOeC1FdWFCM0VtV0I4ZFFKSktjam1NUkF6b2RpblJGaEoxWThncGhiTE9vb0FVeUkwVy1SX203QkpkVDRRUXZJa2g5TFpER1p5LWV0ZkNNNEZ5Wmc1SWlKR2xOUFRTLXU2YUEzcE9wZ3M1OUxpVVlKeHBub2xKRGNlVHlXcDV5MEpwUnJIVmNiQ1c3MFVBRl9Db1N0NzNVNTZSZXByang0bw?oc=5
-
-International mutual funds open now: worst falls and recovery Value Research
-
-### 46. Sensex slides over 350 points & Nifty breaks 25,600, rising US bond yields spoil market mood - IBTimes India
-
-- Source: IBTimes India
-- Published: 2026-12-18T06:06:42+00:00
-- Themes: India market, macro / flows
-- Score: 4
-- Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxOdnlTT1UtU3o2YzFvcWE1RGR2ZGVuMDJvaXRMdHZEZXFYTGJieVppTFpQdnNTdDA2bWNnaW9TeDNuN2JCamttWHhQMFlEUW95RFUxQzBDMzNDUWJkSG1vMFNzQlJ1RmxfTV85ckdub2tlcW05QUQtcDZGaXA5OXFEaXN4emR0UnktcEdNUmpCalRYZXBpcGFncS1xT0hPV05sVXlxdmtLYWE3X2w3SVhXZms0WUpMWUdYUkpMVFBR?oc=5
-
-Sensex slides over 350 points & Nifty breaks 25,600, rising US bond yields spoil market mood IBTimes India
-
-### 47. Sensex, Nifty Extend Losses as Rising Oil Prices Weigh on Investor Sentiment - INDIA New England News
-
-- Source: INDIA New England News
-- Published: 2026-12-17T19:37:24+00:00
-- Themes: India market, macro / flows
-- Score: 4
-- Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxPempVNG9Ob2ZmTExyZG1oMW5rRUtzX1JUUmV3Mmk4WndIaW9WOWFxVHNxcHhIMGZNR3VrSjdWdmNzVF9hNjl4UFJjYXExTjJqQllxYU12M0hLU2JDSUxsSHVXcDVmdUFqdEFRRXZPc3N3VUtyM0tFWDJNWndQdGVkYzJhTnU2RWktdW9NUFVJYmdHa3VYRDlla1Ntd1hUZzkyV0txUks0cw?oc=5
-
-Sensex, Nifty Extend Losses as Rising Oil Prices Weigh on Investor Sentiment INDIA New England News
-
-### 48. FII Holiday Break Or Bigger Rally Ahead? Sneha Poddar On Nifty, Budget & Crude - Business Today
-
-- Source: Business Today
-- Published: 2026-12-18T12:49:15+00:00
-- Themes: India market, macro / flows
-- Score: 3
-- Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNakZZX3MxVktvUnpsYnVlZGxHX2NOUWtLODF3amVJNXVOb1NZWVNKWU1mMGljNmRDQVBzZlctNkFPQ2RSZ1R3bDVtNHFPRllrY2o1bVZ0WndGd2pDazhrOEpCR0RYS1NJWEg3WWFfZHJKSll0ckpnQUdmczdnOTNyaW1ENmtwVlNMa3VaLVJnR1ZLUVY4WnNSU09lU01Qam1KWnZqVnpBdFY0MTdRVU1NQl9wMHZoeVpWQTFIWGpnZUdSR25fS3hLNENBZ1EyLS1NN3RuMGR1RVZGdDJIOVR30gHkAUFVX3lxTE00S29mVm4zNF84RTVvd0FCakV3bl9TTVdfNnVBTmNYdnhjVE0yMkNMeTlwaExFMl8yTllQTGdWUm5BYmdyTnNRbHk3MzhiVFg2aGpxSHItWmpRdEZGZ0xEN0ZBLWJWOVY1N1RJdHh5SS1ycHIxQXU1bkhHUmc2Z2FsdDhxNFVjdm9fVjRFMkRmWFYyc3M3WTlBM0dxMC1WX1RZX0V0amF4QWdZYnpsTTF3VllMVUpxYlVzZ1AzOW4xUEU1R21YX1VNcDJUOTNIV0RUWG9GMC1vczZQRWhxLUpMa2xwcA?oc=5
-
-FII Holiday Break Or Bigger Rally Ahead? Sneha Poddar On Nifty, Budget & Crude Business Today
-
-### 49. Buy 2 Loomis Sayles Mutual Funds to Watch in 2027 - TradingView
-
-- Source: TradingView
-- Published: 2026-12-18T12:40:00+00:00
-- Themes: 
-- Score: 3
-- Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOWZ6OWVsYU1KR3dERzk1S1RkSFhWQ0lWYW5ITUhxMDVwWTc0dUxyMWdZeTFIU0NFdmlxbk5LSjlyWGtvbWp6TEx2MjI3WXB3cVk2T05wT19oMDhRU0JDa1hEeUhQRndkREl3eHhyYWx4Wi1jcDRWNjAwbHhILWFyNjFYYU9rckdmRDFWN3ZEUWFPX0xxWmFLSlRBS0oydUx0LXN3UnQ5ZDQ?oc=5
-
-Buy 2 Loomis Sayles Mutual Funds to Watch in 2027 TradingView
-
-### 50. Short vs long-duration debt mutual funds: Which attracted more money in 2026 amid interest rate hikes? Check top schemes - Livemint
-
-- Source: Livemint
-- Published: 2026-12-18T10:24:26+00:00
-- Themes: 
-- Score: 3
-- Link: https://news.google.com/rss/articles/CBMilAJBVV95cUxPM0pnYlBfbGVSWmxnZzEzMWJob3o1NXBKYURaNjBSbDU3QlpZLXplNDZqVGVDeEIzUEhvd1o5bEVxTHRJV0lfUGdkaGVEV01YaFgzeE5od1BocXJvT1FrekhNanFjVGVqNm4yZm0zUGtrZmVmeGM2dWxqbXRNYzFwZ3dycXVjeW5DYXBjU2FUWnJDX3ZsY0U4Rm1pbGJFdHZPMk5fd09PN1RDSDNZYTdCZkZyNWQxNmdRUHNfLWRKOE03LWxKZGU2X3A5MDBZenVWd1dsREMxOE0wMkc2WlBEMFVSc0xTckdLeVQ2WS16bkFmXzhoSXVfZXp5dnd6QkQ0bV8yRGs1cE51cnhJUzZWUW50dmLSAZoCQVVfeXFMTndaZElXQ3VUWVpYUjVtVzRGcjd3Wl9HOWFGS0hibzExS1Vxc3Y3UnVSa2xXQktyRkJmc3BrMHFtZVZCOEd1Y3RqRUdtUlYzMklubDZSQlk3STB3Sy16OTRNUmxYVVBnRHNjVUprdnRJbmV2NGV1NlhSUFpaa21wMFMxbHlFVWthdjhna3VGNzk2Qk1KbTZOb2k1ZVZiSXpxSmRLQThjVl9oYmwwT0V1QnZDZ3o2M01OdjJ2aEtpNjAyRDRmdDgtMmFXY040ZWJ1OTU3YkpCZ0cwMlF5RFFVbHFqVExvV3Vlb0NMOHZFaHpQMmlQZHQ3UHFrNklUYnNLLU1hbDEySUlJNll0Qlk1eUdJNGZkZUZHZ1h3?oc=5
-
-Short vs long-duration debt mutual funds: Which attracted more money in 2026 amid interest rate hikes? Check top schemes Livemint
-
-### 51. 10 equity mutual funds that consistently underperformed their category benchmarks over the past decade - Moneycontrol.com
+### 24. Sensex falls 850 pts, Nifty below 25,350: Rising crude prices among key reasons behind market decline - Moneycontrol.com
 
 - Source: Moneycontrol.com
-- Published: 2026-12-18T09:31:58+00:00
-- Themes: 
-- Score: 3
-- Link: https://news.google.com/rss/articles/CBMihwJBVV95cUxNTndaNWtwT08tZXQxTEtQdG5CbUlEMUVkM0R4UHRhMHJGMlB1V2lzU1dSdkg0RjdaRXk0WmRjOF9vUGl1aUdhR0NrMklJeFdLdUpvUDVyd0NqV3ZmM3Y2M3JjYWpOMXBNMldtMjdzV3FQakRONzdYT01ldkRaMTlEa3VQWXJKNnUyMFRta3JJek9fOTI3NXJxdjcyY0laaUNQOWY2ZW8xUjEzRlUyV0Nsc2dVMjlzZ1BOS2ZVVUFKUHJrc0hCMGs0ekRMNDZCYzA5NTBaWV9RanFqbGFwTHVlRUtKUGh4Z2Z3b3ZicHZwVExHdWN0cl9OZHNCZG1ra1M3QXhFYlRWQdIBjAJBVV95cUxPamhGc1lzU2hUalpXQXN4cGVTay1xTHNHWFdVUjBwdmNNdFpLWE1LanpVRE9tdWFtWmMzeDB6V2R4clNYcWlsTl8xb2lxZDRTdW5OVWZGYlQ2dXhfQWd3SWNuQmNrOEFGOHNQVTYxVG51RXQ5Q3I5QjVyUkd1RmpJY2syYVd4T3I4d2pIcExpaU9ob0VnV3FEaVAteWI3SUxCTk1hbjFSM05oSUZFMDhHOXpPWWg3VzI4NTBqTEdfV3BXaFBrQldWbU9Ya0pEbDY5NE1OazE0bm4teEhTZFUzWld3Mml6SWNiYlpIUldqZzVvMzRIaGw0WVNzN1ZPWi1La3o5OTZHVmU1UGJV?oc=5
+- Published: 2026-12-22T04:19:16+00:00
+- Themes: market selling, India market, macro / flows
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcDl6RDlXWkVWLS1VV3JqOXlGSnFuRnlMenhYQXhyeDZJajNQZU5HVktvb2I2TnlFX3RoVHA4ejRWU0pwT2FyanJZU1ZvZWwxQWMtV0pkWUJJa3MwdzM2Z0FhQWtOVlZWaHJ1VV9HUWJPS2xISWxUUGJST3BMeHVneTZRaWxyWngzamFrTHEwTmhwUUoyYW1GaWlEZUF4bGwzZDVlWkFDaC1Uc2g0em9mVFNPdXVkMUowdTk1WXhUQ2FqcmtDYnZLUnlPRW4tRV8yZnl4OENQV1paejFxS3MyOFlWTmd6TkNiNHlNdUx1OVFNSUdNV0HSAfsBQVVfeXFMTXVxWi1KUlhZbXdYWDZ2OEs0MFB2ZjVGYlVfaE1leGRfNXRucXRwRXR6VHBDSS1WbEFrVFVRRVByQ3N2Yng0S25zT1BfbkZXRm5GT2VQRnozVXNtM3ltOFlIbmtSWDc1WWgtNnd2U2NXRXJTV3drUmw3Qjkyc0hwN0lmM0tDRGl1T01Qb2ZkZjNDbzd6Um1fNEdndHVtLTZDR3FOZXZLV1VQMUpSZFpmbkd1NGVwQ0l2WFRJN1JHaFFya1JnNTEtRGNrQnh6VkcwMjgxUDNlX2MzWmRKREhUU25Dd0xOaExUbXFheDN3T3kzMnRzS19xcVU1enM?oc=5
 
-10 equity mutual funds that consistently underperformed their category benchmarks over the past decade Moneycontrol.com
+Sensex falls 850 pts, Nifty below 25,350: Rising crude prices among key reasons behind market decline Moneycontrol.com
 
-### 52. These 5 international mutual funds deliver up to 23% returns in 5 years. Have you invested in any? - The Economic Times
+### 25. Sensex Falls 377 Points to 83,278 as PSU Banks, Pharma Stocks Drag and Crude Oil Near $90 Rattles Investors - International Business Times Australia
 
-- Source: The Economic Times
-- Published: 2026-12-18T08:23:41+00:00
-- Themes: 
-- Score: 3
-- Link: https://news.google.com/rss/articles/CBMimgJBVV95cUxPSkJseS1UT2ZINXZvLUpEMm1WNW5jN19sR3NfZjhscExoQ3pFWUVkY19YdEFBenhPZnB6S3A1bnJ1UzNsLWFsMklJcjJDa1R6cmNEZUs3R1JsX3E1MmdwMVlVQ2I0eUpRWTljbGdJZGJadFV5bWNYMXRCUVZ1REVUaEN0Ml9ibndId2N4Mm85cVlUWGd1Y0ZNbkZIWTJ3ZDA1X0ZRbFhyMjJnNjA0UGZmM0NpSUJNOW52VUVSLUs2NEhoWWhxMFNIaDBzeGQxelJqaWN2UHpmeFh6TDJyVWxaZ2wxLURDQmtCOXZDcU56cFRVaVVqZURRLTZLS1lmN3hxSHlnNUd5azZPYnJndVlHYWMtRzY0MG82S2c?oc=5
+- Source: International Business Times Australia
+- Published: 2026-12-22T02:32:51+00:00
+- Themes: market selling, India market, macro / flows
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxPSFJqeHBnSkQzN0lvQU5pSUpualN2cGtVRWdENlctYVRLcjlJbFlvRVhqSlYzbS1XbnFBQ1ZqR0ZKSEsxeFN6YmhTSkk5Ykc3aTg1VWZEOUR1a3hKZWF2LUNvWjVWdFVIT1B2UXMwQVNaT0NNREpaSGQ2UWo2akJvOW5xY2Z3ZzJJTlpJR0JwUzlRVVE?oc=5
 
-These 5 international mutual funds deliver up to 23% returns in 5 years. Have you invested in any? The Economic Times
+Sensex Falls 377 Points to 83,278 as PSU Banks, Pharma Stocks Drag and Crude Oil Near $90 Rattles Investors International Business Times Australia
 
-### 53. Mutual funds were in the red in November, while ETF sales topped $18B - Investment Executive
+### 26. Sensex, Nifty open marginally higher over crude price correction - DD News
 
-- Source: Investment Executive
-- Published: 2026-12-18T08:00:00+00:00
-- Themes: 
-- Score: 3
-- Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU0JqOE9sb2twRy1MOUlOU09pTU5ualZpM0E2emw3YzhvclNXVnA0eWZmYWR0SVNYQThJYTZDa2NIdnc4MGt4OFF1c25iOUhBekhlVkUtM05mOXJRQzZpVnlQeWZ6YmhfQ0JhblNpUHhta3QwZUFmMHRVWEpOMDhOYUtoZ1VselJwT1piLTFyZ1FZR0N1Y1dxQVJMWmZ4YlBFM3hYQzhPZVRYZWFYcVZKVFE5SjdNTFpi?oc=5
+- Source: DD News
+- Published: 2026-12-21T19:02:24+00:00
+- Themes: market selling, India market, macro / flows
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxNMkpRbV82bXFMSmU0MkItSVlBQmFiUFI0UHVGOUs0NHVOXzVFNmlnTEhVcWNPS1JtQVBjekZaOXdtZGlfTzFWejQ0RHc5YTc2RzFtQ215dzJ3aS1uNGFJVGNmY0p5TldsTTlBUVJqQTFYZ2NjdEZYV0loVkVXcG8tQnVQaGttQ3ZGWDhZei0xUzBqREE?oc=5
 
-Mutual funds were in the red in November, while ETF sales topped $18B Investment Executive
+Sensex, Nifty open marginally higher over crude price correction DD News
 
-### 54. Tip of the day: Your debt mutual funds are not risk-free! - CNBC TV18
+### 27. Markets rally as AI stocks rebound after December selloff; investors shrug off US chip export curbs on China - Moneycontrol.com
 
-- Source: CNBC TV18
-- Published: 2026-12-18T05:08:09+00:00
-- Themes: 
-- Score: 3
-- Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxOWlZwNWZFejZVUUV6UFhvMndidE9GeW5lMzNmMHJLdEhKOTNfYlh2S294S0xSdG1KOGJXeDYzdlRtbWxIVjNqb1dOTHFJalNzRHRyamJ2bVBkVHpkTmtWdzFpOXdwTEJBUUV6Qkl5TVlnaWRvM0lybFdreW1NMjhobUttelU4MG1iY3BjbGhsblJQRzlxT2YxRnd0Q3V0Q25rV3AtdmVUVl8tT2JkbG1V0gG0AUFVX3lxTFBkQWx6VEZ6dzh6dzEyODM1NTZYbXhJS1kzQlltYjY1SnNJNGFqbUNjVzNqajUtNjJkRExhTEl0Nms4UWx6VTNZRncyZlduU1dnb2RVVmUtOWtjRG1XaTZhSThkdUtWZTllTXphb2h2NFk5LXdMeGVyb3VBNUhfc2dsVV9MaTBKNmpFS3k0b0FETkNyelU4M2JubVFmeDV4V25aTGI2cFNvTmZTZ3VPbDZGVTJLcQ?oc=5
+- Source: Moneycontrol.com
+- Published: 2026-12-21T17:51:00+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMiggJBVV95cUxOazZoblpsLVBnTzMyZEsyMGhHa1BpMHRRbTZFMklUWlh4VVdjVXJqSExSbHZNckhQeVAwUkozbVRWelpORzhZaXJtQVdiNmt2VzdIa21JaDFBZ1plUWxYMkxyV3N6MVljNExhNnRMcUNXQlZaSHZuWl9EdTVTMGRqYmFXUU0wTExXTXpUWWx2NVBqSzJGaFpXWGtDUnF5cEZWanFiaEw1RmJnb3FsRVg0aFVrZUFjV2pxVWx2VkFySHR6RHN0OXZHbHpjQUJxU3hJYjdtZlI2VldmUHdvM1Q2TllRT015Z2ZyMzJfaHhPajNEUWxpbnhKa0tMYk5jYkQ5d2c?oc=5
 
-Tip of the day: Your debt mutual funds are not risk-free! CNBC TV18
+Markets rally as AI stocks rebound after December selloff; investors shrug off US chip export curbs on China Moneycontrol.com
 
-### 55. Nifty Defends 25,800 as India-EU Trade Deal and FII Inflows Support Market Sentiment - ICICI Direct - Investment Guru India
+### 28. Indian Stocks Slide as Sensex Drops 377 Points, Nifty Closes Below 25,600 - INDIA New England News
 
-- Source: Investment Guru India
-- Published: 2026-12-18T04:25:54+00:00
-- Themes: India market
-- Score: 3
-- Link: https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSUZ2bHdSdTkyWTlhTEhadlQ1TklCekZjRG9PM3VBSzNJV0FLbzRXTHd5Wk1EblZfaVFCcTRVeHBUVnN5aFg4VXd2Q2lqYWFZTmNVdUk3bmQtcjdTWWloUTlqR1ZObGdZbmpWeG9wZml0N1NBQjc0dW5yVk1STHJYTzlDTzNuTFZiMUIzUG1mOVRKSWlzTElZSW50VUZZNWJmSk85OVhNcWZpdjgzNm9Hb0JTRjlIYnNSb29UWFdwcVZwYUV6NlBTM2RwQjNHRHZ2dVJhWEhjZzFvNWZlUDl3d2t2bUxHaEk?oc=5
+- Source: INDIA New England News
+- Published: 2026-12-21T16:17:21+00:00
+- Themes: market selling, India market
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxQMUNGSVFieVpGVGNVZGhsNU9yX0FsYllvZWFPc2NHR3Z2d1J4VS1vUW1sN1I3M1hneUJrMnBwSmZQSy0xMXJTX2o4Wk56cG5HWDREeWZFMTVrN3VYRXg1T3ZiX2hSbnZYS2Z0TFJmaVZyNFQ1OHRxb1N5WFVsQmQ0ZlpTVC13LU9kdWc4cUhod2FHVDltQmdrOEpQcjVrYVdGRXc?oc=5
 
-Nifty Defends 25,800 as India-EU Trade Deal and FII Inflows Support Market Sentiment - ICICI Direct Investment Guru India
+Indian Stocks Slide as Sensex Drops 377 Points, Nifty Closes Below 25,600 INDIA New England News
 
-### 56. Sensex Slides Over 350 Points & Nifty Breaks 25,600, Rising US Bond Yields Spoil Market Mood - Free Press Journal
+### 29. Sensex falls 377 points, Nifty slips 166 amid PSU bank selloff - The Pioneer
 
-- Source: Free Press Journal
-- Published: 2026-12-18T04:20:41+00:00
-- Themes: India market, macro / flows
-- Score: 3
-- Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVTA3QWw4Vm9lbnZEb21tZmw4NTVaQUhhQ1ZCcGFJVW14Q2o5OWl4UDVfRzgtSVpSQjl6Q1lvV0YwTVZBVV9paTNhLUhRdUtPSXdNcmxQVV9oSy0xTDJNbWFjNnRBTHZPTXNkNWk5bjRSS1h3T1Q4dFM0R0hIWFdzMlY0d19DMzI5ZE4tZy1xelBuUFVDa3lEakNTdGZDa193ZnpZMnp5NV95YVluMFJ2aDdvUW43OTl4bGdWeUE0bkZfV0paNHNOWdIBzgFBVV95cUxOZTRGYnZYRW5Bd3FFZllaMkh4WUdfVHBCeFNxOUE4WFIwczd4OGJEa3FnZ25lc2tFZEJ5dXFRMnE0b01ia0ZZbDU5NlZoWjBlLUF5OWQ3c2c1XzZWN3hzNWlkc2U4ZnRpeDc1MjVsaXJnMGQ3Z3M2QzJ3djVCaTVmbE1kc2I1TFNITXJ1MldQZW84REk1cWc0RzEybTJwNk9EMEE1Q0JXNHMwdG9PenliS0p6cEI4QlYwaWo5dHpVOXc3Tk9UYzlXS3l3LWRhdw?oc=5
+- Source: The Pioneer
+- Published: 2026-12-21T14:33:33+00:00
+- Themes: market selling, India market
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ09xV3dvRDNHaFp1a2Y2ZnJ2ZU9KdF9kbjYyNEl5V3JMbkNjU0tCVXpVcTRlR1hjcko5b3phY2JuNkFGLVE0R2R2SFhnRzc3UFo0MldMNHRxNm50T2dNakViUU9mcHo1R0stbVNmVmp5SXpYRzlCdk14eUIyNE1zNTVlQXItRmVwQUx6d0FnTmxFUFZwaFE2RkpBY9IBqAFBVV95cUxNZFVlUEpTb05yYmM3cFJFbmpnaThmMDFidXp1OTlpc1hJbjJWYnR3V1RGUnNsS1QzdFpzMWR3YWJGa1ZLQ19QLVN4dXpwNlJzUko0YU9Ma0lMbFM3NF9SRU41Uk02OU1WZzk0R2VVc2JrZEZNREIwczdQLVc1bXJsd3ZsX2dMVzl6T1RBUWpJSmNmMjVDMWgxUkxDT1ZuQXhWaTU1OWVXTXQ?oc=5
 
-Sensex Slides Over 350 Points & Nifty Breaks 25,600, Rising US Bond Yields Spoil Market Mood Free Press Journal
+Sensex falls 377 points, Nifty slips 166 amid PSU bank selloff The Pioneer
 
-### 57. Large-, mid- and small-cap mutual funds, debt, gold, silver ETFs, global funds: How to position your portfolio for 2027? - Livemint
+### 30. Chip Stocks Fall Broadly Ahead of House Vote as Nvidia Rises 2% - TradingKey
 
-- Source: Livemint
-- Published: 2026-12-18T03:46:59+00:00
-- Themes: 
-- Score: 3
-- Link: https://news.google.com/rss/articles/CBMiiwJBVV95cUxNNzFrLTJDcGxHNXN0Sjl4UXlUTHNFaUFNZ2Fzc2lqUDE2dDc5VGg5RW4xckVKajFZUXo0YXRoZk5JN3hwN196Z0o1aTdmaWN0ZWhKUGpVaGxQV0dqRU9ESlJJQU5vMEtHMnhXNVh4b093QzVTX0tFLVY4Y0Z0WVdpVUpFV19nV0F2aUZmZlFVWlgzNWZZQWlWYm9tNXA0RXpLZEhwZEE3b1Y0bGFnNnM5aVhwaXJxMnZSdDJvVGFSaEMxUFJPc2N4LXNodHVfaHAzWV80dlU3bm9vVGRyYzl2NEMtenlhX0JtcmhfWk5xN0Vzc0IyWERNRFZoV3VOWmR2WjVKbDdiaEZfOWfSAZACQVVfeXFMTmctN2dvYVprY1dIYTVGVHY1VmdSQ05vM0F3S1d3MEZ4dmE3X3NxbkZ1VEMzcDFsai0yaVhNQTl0aXBHWWpYTmZmMkVsV1lXdWNfMWJlbi1FWTNFR3dtclBUSy05MVNXNThsMDBualNTdkVwWVRqTXpFMnNSWkoxeHo2MzdGSHZESUJtRjdoQkxublRUOVZUQUpDLVlwcU1NU1VhQWU5QjBKeDFxLUZoYlFtR29yWmpQLXotS09yUnBuTmNVZ2M1OWhXcmNuQnNTY1NRRmpFcWlIR0l1RjYzczBIZmJheU5VSE1XMWdhdks1YnZCVzFYV3c1VFJhUVJ0X0NBMWY4U2xMX0F3QWoxOE4?oc=5
+- Source: TradingKey
+- Published: 2026-12-21T13:35:11+00:00
+- Themes: AI / tech risk, market selling
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxOUDUtWDRzQ3ZWVGxva1pQZWNZOXdSM1VRZWtQaldWOGZoLUdmbVkxMVhBbHJObFlSdkdSLUczWldZMHZuNTA0MTRYd0pHNVlBMnpXam1hUldZd0dmWkROS2l3dmJGU05BbEFXdjBJS2ZOLXZIOS1Md0wxVnVsVmM0cFJwTGlJS1JxZ3JSb2JRbWdJVl9WSFJoZzdYRW5vZjhSa2NnYklaZm9zbzFtaUR5VXFNVUQ?oc=5
 
-Large-, mid- and small-cap mutual funds, debt, gold, silver ETFs, global funds: How to position your portfolio for 2027? Livemint
+Chip Stocks Fall Broadly Ahead of House Vote as Nvidia Rises 2% TradingKey
 
-### 58. Top 10 Best Small Cap Mutual Funds by Rolling Returns (2026) - Myinvestmentideas
-
-- Source: Myinvestmentideas
-- Published: 2026-12-17T22:26:53+00:00
-- Themes: 
-- Score: 3
-- Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE9GaGNuSllhc0RBX1RJT05IMU5iVzQwNkdtbS1Jckd6a2drSXlyT2prZzFBeU04ZU9zVjJ4NW5GakJoV2lST3B2dlUwTTU3Y191b2FGcEdFMXRPblNlTlJqcm10RlhuZ2k5bWI5RGxFSVNNdU1Cejhj?oc=5
-
-Top 10 Best Small Cap Mutual Funds by Rolling Returns (2026) Myinvestmentideas
-
-### 59. Best Flexi Cap Mutual Funds for 2026 – Live Returns (1Y, 3Y, 5Y & 10Y) - Myinvestmentideas
-
-- Source: Myinvestmentideas
-- Published: 2026-12-17T22:26:53+00:00
-- Themes: 
-- Score: 3
-- Link: https://news.google.com/rss/articles/CBMickFVX3lxTE9sdzZqTjhhSlZBYlBoTjZkcmVWd21SaHpwQ0IwRGl2czRXaHJwUEFMRTROb2Zha1F4bWlYSllnakhvOGJtOFQ1OEhyNW1KV0x6U3BFR0M1RkNBSmIzQVZEOHZ4cGRqRnZZckd4VzNjYTNHZw?oc=5
-
-Best Flexi Cap Mutual Funds for 2026 – Live Returns (1Y, 3Y, 5Y & 10Y) Myinvestmentideas
-
-### 60. Best Mid Cap Mutual Funds for 2026 – Live Returns (1Y, 3Y, 5Y & 10Y) - Myinvestmentideas
-
-- Source: Myinvestmentideas
-- Published: 2026-12-17T22:26:53+00:00
-- Themes: 
-- Score: 3
-- Link: https://news.google.com/rss/articles/CBMib0FVX3lxTE4xbkRSb2JpWUllaGQtektscUhxQ0o1U08tR1N3YlFNQUNaVzlPNHRRNlRvZ3hnTkkzMUpYdVJIRTRyeHZrQW5ka0loWWJac1FxR3pSTDZCSXFTalpaanJ4TTRXdjBIU3pZWmJIQ0tYOA?oc=5
-
-Best Mid Cap Mutual Funds for 2026 – Live Returns (1Y, 3Y, 5Y & 10Y) Myinvestmentideas
-
-### 61. SIP Investments Decline in October 2026: SIP Stoppage Ratio Rises to 116%, AMFI Report Reveals - LiveChennai
-
-- Source: LiveChennai
-- Published: 2026-12-17T19:42:33+00:00
-- Themes: 
-- Score: 3
-- Link: https://news.google.com/rss/articles/CBMic0FVX3lxTFBjS0dOZVkxaHBsWnY1dEhvQm10cjBXMzJnd3N1NWdWUTMxLWQ5OGxMb0h3NktVT2dRaEZxU2Z3MGc4c0RFeVVrek5qdk5GWnRNUEQyeEJTSDU2WG9PTk5LVDNVN3lDcU1Gcjk5dThzRUR1UHc?oc=5
-
-SIP Investments Decline in October 2026: SIP Stoppage Ratio Rises to 116%, AMFI Report Reveals LiveChennai
-
-### 62. Prediction: Microsoft’s AI Business Could Become a Major Earnings Driver by 2027 - AOL.com
-
-- Source: AOL.com
-- Published: 2026-12-18T14:47:48+00:00
-- Themes: AI / tech risk, macro / flows
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxQS2p4NjFPcm9qdVNDb0pPMDFsWjZNU2dZZUh2cTNCbWZUQmdsTTR4Vk5yUmxsSnc4UkZoc3ZqNHZzNGNRNGEzMjJfc2xlOFA3NGNGdFM1bDB1emZVdHF5SVpxZ2MtMHI1QWZnR0FhSG0xbnlPM2c0UXZtVzFXXzc5THBzX0hMT1BOUGc?oc=5
-
-Prediction: Microsoft’s AI Business Could Become a Major Earnings Driver by 2027 AOL.com
-
-### 63. Prediction: Microsoft’s AI Business Could Become a Major Earnings Driver by 2027 - 24/7 Wall St.
-
-- Source: 24/7 Wall St.
-- Published: 2026-12-18T14:47:00+00:00
-- Themes: AI / tech risk, macro / flows
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxNZkFheWVsanp1NDdHUFBWRlpwWGtJUDY5MGk0SUlkZGI5Y29XMnB2dDFVemJQY0RBWXY3X2FKdjNoQllzeDljVVQ0ZXhyNjJEcUgtZTZyR0tNbDROdFk3VWZyNHl0OWgyZTFXUldTdktPb2ljYVRZeVdiLThiSkhYRUoxcnh0QXRUNTdtSGc5b1h2S1JRd2Z4NUtoeEIwRFhDdXQ4Q3FoVVk0eUpUTEJnUWhneDMwS1VGU1NfaGthYw?oc=5
-
-Prediction: Microsoft’s AI Business Could Become a Major Earnings Driver by 2027 24/7 Wall St.
-
-### 64. Sensex, Nifty end marginally higher; PSU bank, pharma stocks lead sectoral gains - bfsi.economictimes.indiatimes.com
-
-- Source: bfsi.economictimes.indiatimes.com
-- Published: 2026-12-18T13:30:00+00:00
-- Themes: India market
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYWp5bjF4M09kLUt4UkNlSDFhVjBLWkt3WjFlejcza2F5V1JnZmVyTnh1d0l0dWVxUVhuaWpicmVrRlFXYWt4a0hqR1FPWWtjb0xUdFg1SEk4ekU3c1F3YVQ2bF8tNWNfSjJMWTR0bHlUdm5mVWxtUGZ6SUo5Wm5DX01RVWN4enFHN1RHMHhjazlaRnp1aTUxV1IwZDE5QUxUZkhyaGhiUEJOTGNuRzcxeVdmLTM4YUl2NEd4NFNEcHNCR2I4THRWYlZuZVBSNGdiM0ZlU9IB2gFBVV95cUxNZzlhcjRkNDd5SjF6b1A4MmxfR01PQUNESy16Vm1CUThsajdONWk4MUJyc1BjX0h5bmZoZXFLNGxkRy1zY2UwaVRRYjZuaXBpSVZHMTRDdlRjeldLTmVVQU1GZTZoZk9YcW9YeUhGZkJuQmYzOEVCOHV2dDBMTy13QmRUN2V3OU9uT0dQbi01YWg1cThURHZtNFpUZDZHR2lMMlp2NTFTd1N6VDhBcDZwTGZ2dURSYnRueDlDemU2aTU0QkxWaWVPc2pZZDh3N2c0cGlFemN6U0oxUQ?oc=5
-
-Sensex, Nifty end marginally higher; PSU bank, pharma stocks lead sectoral gains bfsi.economictimes.indiatimes.com
-
-### 65. Sensex, Nifty end volatile session with marginal gains - bfsi.economictimes.indiatimes.com
-
-- Source: bfsi.economictimes.indiatimes.com
-- Published: 2026-12-18T13:30:00+00:00
-- Themes: India market
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQRVJuem1icUo0RUpSV3dabGFzUVRMbTZiUHdvQ0NqWlE5dXdtX1BLak1NWV9vdmJQZFZQVWk0NV9UXzJDRzJmLWFlVkd2U0RtYkhxUWM0OHF2RGFkdWlCOWZST21tN3cwbGNmOFdYaVV5S1MwdmtNd19uc0xVUE95dHBBeTRkS0UyU0xvcmMzVERaZ3dzcnI5SGZGUUNzbDAyS2VzM2F6cmIxLTE0V3ptVXctZVPSAboBQVVfeXFMTkhkTS1Ja053aWFDOWJtNFd4VFFjNmotUTNNNno4VjFrdk83N283dnVZREhaTVRTcTY2ckVQNDVUYldaRHpDN1pSMlUyLUdhWEpkWDNnc1FhV1BZME8yano3V093ajZ2endqRkRiejMwbnNtdmFVZUFyMlJlTmhycmpXQjFOSFdDYkIzYkNuQTNrenBXaFlrMVdJTmJiVEo3bkN3SmVveHdNUHloVmVGeUZVMWpXdkFVN0p3?oc=5
-
-Sensex, Nifty end volatile session with marginal gains bfsi.economictimes.indiatimes.com
-
-### 66. Stock Market Outlook 2027: Sensex at 1 Lakh, Nifty at 30,000; ICICI Direct Bets On Midcaps, Smallcaps - ETV Bharat
-
-- Source: ETV Bharat
-- Published: 2026-12-18T11:52:02+00:00
-- Themes: India market
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMi4wFBVV95cUxPblVoTnFtemZDLU5MczhaQV9kd3dsUGRhYnFGZlhoV0VST05DZmdTSFdCemxYNUppa0YzZnJKcFMxbkNweW05d3Jlc25NYlpBMmlrTURpNkc1U2RvU3RqSzFvNlpjdEg4SDVRNUNuQm5pa19Db1ZIX2FHWDcxbDBsS1JsUDROMlJzLW1Lamc2cEtYVXlJVEEzWENRRFg0WnowcEtqMXlnT1Zfd1h3dy1XUUp2bUMwSEpJOGhJWDdCd1UzQWg4YWlaQmQxNDFMQW90UjBlNTdSSUpQenByR0VsN2VRWdIB6AFBVV95cUxPbU9HZ1NpUzZmbFFBd1NLbGNQb21wNjY0Q2lLcHNaQ1I4TDllNk14S1E1QjlyTTZTV0RaWVNQcm4zV0NVdGtSNkNoZ09yYXVjNnJCMXN3ZnU0OEt1X19LTmRzMUZSNDgtU0RiNXlYWld1aU5jWkloSW1nbTd4dDNXU25PNl9NcnAxNUs0cVpMb3piSDBiM29ZWXcyaDZvY2FWeVBsQXZZVFhxOTBGUlBYNTBMbmtud0JIdkdncWdKSnZrRXRRV2RiU3ZEc1pTQTN3b09Sdk4tanpmRnh0WDJCYUJpX21nZVZi?oc=5
-
-Stock Market Outlook 2027: Sensex at 1 Lakh, Nifty at 30,000; ICICI Direct Bets On Midcaps, Smallcaps ETV Bharat
-
-### 67. Markets end higher on buying in PSU banks, healthcare stocks, FII inflows - The Hans India
-
-- Source: The Hans India
-- Published: 2026-12-18T10:50:01+00:00
-- Themes: India market
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdzBiS1M1TjAzTHNZaUc5akVKeXdwQUZlTHNmMUllaE5VZ25iQnB1UXlrU0xFVGdVQXJ3VW02SThoZndWT3hoUG9ZdHktdGtUQmczdkljUDFscDRXN0ZYanhDTjBMSGtsZS1mTnR6b0xHcHRfelJmdE85WGtZN2Znb1JMcWlOT0l0anM3eDNqQ21SMHRaLWNVN1hqWF9oakQwN1ljYnVkRERSeFp5ci1LVXVqdWxTVFRx0gG-AUFVX3lxTE44WnNHeVRieExTal96QUVYbW9iTnVBYTlxVjhESkljeHpxZGNheG4zQkhXYjB0ZzdnZTdyUUQyZXJKOEZjZ2dDSF9Kckxvb1cwWTE0Q2J4WlVaVTM0V29FdGtwR0ZNdkplTnZFTDBJQ2pSMEpkbkRqSElaOThrRkg2ZUpXNmlUU3VCOExUbmxGRkp4cG93ZWQxdnBjSU1yR1JHUzFZcjdHdlA0R1NpazY0MW5RWXVzUHBEeUw3Rmc?oc=5
-
-Markets end higher on buying in PSU banks, healthcare stocks, FII inflows The Hans India
-
-### 68. Stock Market Highlights: Sensex Ends Marginally Higher, Nifty 50 At 25,729; Broader Indices Outperform - NDTV Profit
-
-- Source: NDTV Profit
-- Published: 2026-12-18T10:41:15+00:00
-- Themes: India market
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMinwJBVV95cUxQZUVnMFhpUDlHeGliS3BTMF9hc19mdU5Jb2dWV3pXb19QaUpRZ3VMNFJxYXNacGpsNHVSa05veGdiUnNqWE5UTGdNMFNBVmVCSkl6VUlhdHN4bW9qRHlHVUMwVndjRzY4NmM2ZG9mc1lIMW10TXQtd3pCRHAwRU93TFhaLXQtR2VaUW9rQ2poczNkaXhEc1NXNUZaWWtSai1LUUxMZjkxU2ZfS3RUM3hBS0Q0UmhGSjhBNzVKcmZlTVM1a0wyYmw3SFljWFJPajRqOS1UM0JGQV9IclZkQktoMkdURlZYVGhMMTVDcG9saVNpTEhKckNYTjBxanpsWjZGX2xYRm9FTzNUcTU4NGNmTmZFV3A3VllrSk1sRFhud9IBpwJBVV95cUxNWFJ3SXdZY3N5bzJCRXJIYWRDUnlVSklxd1I1b3czeUp6bXhEZURzdGtXQTR4YWNDODJqVTBJMlFBNnpETVRnUEhFZlR6bDduODBsM1A1NzlMdXh6aVRPaXZaT2hHMlEyenJoYngzQ2VocXJySkhqTndUUGpmdGUtX21sakc3MGFVaHVEYWxveXNveGNweHpyYVhxak9oUFZOcHNGdjJyMEpCQUkxWlRlNDNsa3BVSW5Zc05saURiRmxzVzR1dExDTDZQQm9MaU10QWp1dHRJYVRYUUEtbk9STFVNN25rRlZtNE9CZFNCaGlyY1NoOC1NZ0Z6VVFuVWtYNmdCblU0clFYck16ZUQ2czlnVmUxb3JEV3BVT01JSDZvaEZVX1E0?oc=5
-
-Stock Market Highlights: Sensex Ends Marginally Higher, Nifty 50 At 25,729; Broader Indices Outperform NDTV Profit
-
-### 69. US Stock Market Today: Nike Share Price Falls 2% After Earnings Miss as China Sales Plunge 29% - The United Indian
-
-- Source: The United Indian
-- Published: 2026-12-18T09:42:45+00:00
-- Themes: market selling, macro / flows
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxQM3M1MTV4RGNmWWhJTjRyWXhJTTNxbjNieDlmamJPTnMyblJuckRLNHFJMlFzNGdma1R6cU5DRWg2OUtZckNidlN3X05WeWdxdm83QlU5dlBNRGd6Zm1qMzRYRkczVHhwWGhURGdiMkdrTk5iMElMNkh3ZEh0WmxNYTd6bHZTRU14aEZTTjZGdEpneTlHWGQ0?oc=5
-
-US Stock Market Today: Nike Share Price Falls 2% After Earnings Miss as China Sales Plunge 29% The United Indian
-
-### 70. PSU Banks Set For FII Inflows? Keki Mistry Explains Why 49% FPI Limit Matters | Business News - ET Now
-
-- Source: ET Now
-- Published: 2026-12-18T08:48:20+00:00
-- Themes: India market
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxQQzB2R216TTkwX0JsSTlDOHRSd0FMNkM3QWFnbEU5U2haSE9CLU9tTVlkYjlENUhGMkNNNkJvSFdRXzlsS042ZWpzeDl0enJ2VVlrV3NPQ01uakg3eGliQmpBVi1pTENqc19SSWZMSG11Y05ncmJoYzQxbVlKX0xHQS10S3F3QnVONmZWUUF1ZmZzVUtQVjl6enVRbGIxdGV1N3p6bWxGbw?oc=5
-
-PSU Banks Set For FII Inflows? Keki Mistry Explains Why 49% FPI Limit Matters | Business News ET Now
-
-### 71. Sensex to cross 1 lakh by 2027, Nifty at 30,000? ICICI Direct explains why it is ‘super bullish’, lists 10 - The Economic Times
-
-- Source: The Economic Times
-- Published: 2026-12-18T08:18:53+00:00
-- Themes: India market
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMikgJBVV95cUxQQ1lLMGVDZERHRmJ0X3ZtWmRDa29NZnFUeTZPVGFKdFVpVHVncnhIWG14OW9zV1M1N2N2aWo5MW1MNHhPcXFZbWFvRkVkUWNGdGw4NzQ2LWY3MXBXcUI4aWtoQjJ0TDh2cS1tZE4xc1pFY3JSOENsVXZ0WlNrOXZZNFg1eXZsNXAwamk0OVZsYkx0bEpyRW1DLWE3MGRzeDd4b3VjamVBcUR5VWRUS0R5Vno2MFR5dlh3VlFKQ0hoRDFibFF0OWJvX2ZDX2VqR0hwdXNaeVNoNFlRTmM2RkVPbXRaTDhtUThHNENGVS1vZVRuM255UWZmOW5ncE9RSFdIdDBZYW5Na280WEFjUzJDaVpn0gGXAkFVX3lxTFAxQ3NOMnN3Ym5lbkhleElvN3RFbDBkV3FmWHI4bUxKd2MxVmFqTkc5THNOTndwZ3hna2hLN0x4cnFiWnU4MWNBQXlCNDNCUEtGSXFJSy12aEFFbllIVGpueVpteTdwWmFwSVNRNkNkQkJIaU5ZRDZoT0E2SlpEa25fZ3YyYndZWHNLVGxuU2JrU3daNVRlZUZnT1B2c252MWlJX1JSMmhmbi13NEIwNXZfdm4wRHNpR3JYOHR5UjZuY2ppdEE3VzAtV3dfN2RlTmVQMERhNndPWmI3bWczdzd0OWFfUG9jdTVHd2pObHNQeHZVX013bkZhSFVpNEMzS0gyeXZlMlNGRDc2QVpDLU1nRjY4VDB5bw?oc=5
-
-Sensex to cross 1 lakh by 2027, Nifty at 30,000? ICICI Direct explains why it is ‘super bullish’, lists 10 The Economic Times
-
-### 72. India to propose raising FII limit in PSBs to 49% through Bill in Winter Session - CNBC TV18 - LinkedIn
-
-- Source: LinkedIn
-- Published: 2026-12-18T07:54:47+00:00
-- Themes: India market
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV0hicGQtMTI2Vl8wYzRRWGJnU0ZVME1QT05MN1RFRVlOdk5Ub0dxdkFWanZsUUlzVTBwVkd6WXRRcTlvZVFqcW4yVXJtMkh6MjM0aHdmU1JuS2FaZlJ5eDVaRFNRQzc2S0wxVzBfTDRKZjlrUVRrMjlSYWNLVmx4WGJxSmlkTkVNdUxYZXVMcnRQMHlqTDU4cDZoY3lQeHNNczliLU9DTm1Yd2w3WXRkUVlKTnlXUlZQ?oc=5
-
-India to propose raising FII limit in PSBs to 49% through Bill in Winter Session - CNBC TV18 LinkedIn
-
-### 73. BSE hikes Sensex, Bankex options transaction charges by 9.2 pc from Jan 1 - IBTimes India
+### 31. Sensex falls 377 points, Nifty ends below 25,600 - IBTimes India
 
 - Source: IBTimes India
-- Published: 2026-12-18T06:08:04+00:00
-- Themes: India market
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVVPRUdiTXJ4TGE0TDhGU3ZmcWRCY2FWN0Q0ZGdsSDM1cFpKZU9OUzdkMzk0Y1J4ZFdHRHdLbWkyVnRhdHB5b2doZzFuV1I5dUNRaEZsdDZlUDl3UWpxTjhITEhyTDZuRTRCRUt3VzIwQTFkd1RqVTNJaWU0djNXZjdSZ0kyUjFwTjlfWUpKS2o0anMtOURtTVhtWlk4NHlhSmc?oc=5
+- Published: 2026-12-21T11:49:08+00:00
+- Themes: market selling, India market
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxPa2ZDM3Y0UXdhcE01Nllhck5xdG1aTjB2aEYyYll3dFRmQjRnaVpoamNiN1N1ZnJwNGktZlZXRHE4aVNIR3hIcU5QSWJnZTY0a216M3hVRDRPdng2YkJuSXlMR1VnSWdkdXM0aUhBdTZWSjM4R01DelM3UzJ3ODZOMlJGeE1rUQ?oc=5
 
-BSE hikes Sensex, Bankex options transaction charges by 9.2 pc from Jan 1 IBTimes India
+Sensex falls 377 points, Nifty ends below 25,600 IBTimes India
 
-### 74. India to propose raising FII limit in PSBs to 49% through Bill in Winter Session - CNBC TV18
+### 32. Stock Market Today: Sensex Sheds 377 Pts, Nifty Falls Below 25,600; PSU Bank Stocks Lead Sell-Off - APAC Media
 
-- Source: CNBC TV18
-- Published: 2026-12-18T05:42:54+00:00
-- Themes: India market
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTHZ1dHlhWkEwWEJrWTlwdjkxVFZqRmFjd1RCNW42M093NjNKaXZnSUY2ZF9FTmNqVUd3ZjBaRnl4WW1NRFV2YjlNRE4xek9zOURYMk15MkZJSGM4ZkU5OElpc0xfU3VQNk9yalFOV1l6Ri1yYy1tb1F4cDkxSGZUT19JWndneWdPazVPOWF0SVdfa1lHdXVBV01fWWFFMHBETkt4RWZDZVphSlBSeEk4WjZyQkF0ZWZjelJwaFJoUmJuUERfcFlaNNIBzgFBVV95cUxNVkIxa3EyOG1HTkJ6clNiS3RxUzFZc1BYSllfaXJsYTgzSm41Zm5jUEpJUFVabXZKYWRMNUJub1ZxMGltS3RXWmFzN2F0VjNmUjdQMFJzczgzMjM2aHVBX2I3VjJZOVpENGo1Z3ktdElTYmJlanJxZDdWX24xckRtUGc4Wi1KbWNnSFBxQ2dIYjJwbGR5akQtY1RkN2h2dmwycS1NUU9yX19paDZZb3lRUUx3UmFhYlctUVluZVRFaG9JYXh1dEExYWFUYlFOZw?oc=5
+- Source: APAC Media
+- Published: 2026-12-21T11:44:06+00:00
+- Themes: market selling, India market
+- Score: 8
+- Link: https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0VzYks1Zmlfam1vSW1WbFBPTzdZQ3VZRkxrR0NLQXpodm9acmFxa1FFQmFaTmtoeU1HblRTbW1zdFBCdEdPMVdfZjRxWGpRM1hJaklreHoteUJwcW1jTHQyVWlmNGlCbVJaaWs3WV9NS19PUmVLTGVxN3d1d0FIeF82WXlrZmU5QVo1UGh4OUd0QnBuQ0Q0Z2xjX0Y3QQ?oc=5
 
-India to propose raising FII limit in PSBs to 49% through Bill in Winter Session CNBC TV18
+Stock Market Today: Sensex Sheds 377 Pts, Nifty Falls Below 25,600; PSU Bank Stocks Lead Sell-Off APAC Media
 
-### 75. Sensex slips over 350 pts in early trade; Nifty below 25,600 - bfsi.economictimes.indiatimes.com
+### 33. Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap - Bloomberg.com
 
-- Source: bfsi.economictimes.indiatimes.com
-- Published: 2026-12-18T05:32:19+00:00
-- Themes: India market
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNzVsRjJYZXJ2cnRKc19PcFF4NlNaVUxWS3paUTBsSzJBRGRZXy1ES0ZVSEpoRlQxMi1hM0J3ZHd4eVl2V3lEeXQyYlc1MjY1dkpwbHhZc3pFMDZNbUl3T2lOM2NjcG0xRUtYR3BObzNXM3JrM3BILU15cDZiS29vazVJTXNMRERkTUthOEppRWctcVhnb1AzMlZDcEJKcWdsRVpMYThHeWhZWFdTSzZ2WkRTT0ZadG5zMlFv0gHAAUFVX3lxTE1ZZmpWX2p4N1o2SHNmV1dDeEZYeGJUSWpGSzd0QkVNNlg5OGxJU2tYZHhjcGYzUGdSTGg3c2EzM2trYmM5QTRDaks2VEstWGRtQ3dwQ3BnQi12VHZYRllUdWdrTzc2bUd6RG9BT0JfeFVIbDdVS2R1dDQ1bWFRN0hVcHJRVmYwWlBZR3FQU2VILXNtSmFFa2dGSldHWEY0Vko2bXhhdEZiZGdqeHFoLUxSOEpKMUpoS0JwNnhMa0lUMA?oc=5
+- Source: Bloomberg.com
+- Published: 2026-12-22T10:29:56+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5
 
-Sensex slips over 350 pts in early trade; Nifty below 25,600 bfsi.economictimes.indiatimes.com
+Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap Bloomberg.com
 
-### 76. US stock market today: Nike stock price falls over 3% post Q2 earnings miss; shares down 45% in 2026 - Livemint
+### 34. Midcap, smallcap stocks tumble up to 12% as market selloff deepens; Capri Global, SRF, Waaree Energies,... - Moneycontrol.com
 
-- Source: Livemint
-- Published: 2026-12-18T03:52:37+00:00
-- Themes: market selling, macro / flows
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLXFhazg5QXBEeDdtRTVHOS1hREZmUFhpdnFzLV9Vbm11M3JlYlpYeXB0TGctUVVSXzlZZ0hTX0gteG0wcTBlRlZWMUVzdHNvOGlEdUxjU0V4c1Jqd3FrOE9DdUFuTmc1LUVlRnVhUHJRZDl0UHZDZ2tSU1NLdkdfbDYwMldNVmloSXRWZEF2QlJvbngyUEg4YzdyRF83UVU4d28wMkV1bGFBUXhocWdJME9NUEthR1V3ZUtia0E5NjJmOC1KcEJfZHNTQ1FBSkNXay1QaGdsQTBJSmpFR2ptbTdKN3pTZ09KOGFPN2oyaGg1ODFDeE5oeTFB0gH_AUFVX3lxTE83akgyYld3Y20tdGdlNU1WbGE0bmE2RDdSMkRkcmYwNldhOGswaEY0bFZ0MkFDaVBoNTNfQzFUZE9lM3FGR05GMHgyNEFhLUtvbTZ1QVhDQnh1SjhZT09lNUotOFBmTDZjQzVOTUNWTV9tZ0huT29QdGZuWTh4M01SZWZieWtUVWpGaHMzRnp6ZnV6clhNa1lNXzBUOF9YclNSTHhGdFRXMGFFWWFDM3RQSHFUT1ZKTVB0ZF9aX0dCY3dRSzRWTFdRdG40eTJpeURNQm5zal9jU2MwY1hVNFJQRWZQWU5GZ05hNlpwMDl5eGhtLTZqRTdhWFJKeGdIVQ?oc=5
+- Source: Moneycontrol.com
+- Published: 2026-12-22T10:22:09+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMikwJBVV95cUxNc0lSczY4RUFwcnI2aDJjTkZWYzJpRW9XN3owQ1ZZMkNnRGFVbFlubmVUYWJPa1AxUmMwMlBXRXpJQlhZa25BZ1RPS3ZWSzhveUJjcGNlNW9aWVdvY2JpMlZxYVF2cHVqNzNBZnNmWVBvdnBsS3cyOUotZG5lQ3NYRWtleS14UDltdWRjU1FuZFp1bHVBZFRDM2pXcjFXSERubzhyakY0dHEzRktRWUFiRjhYS2Y0TTVuWWlfRGNMUVAyeXRXS0ZPVmVsNXVDRmlxb0dwN0hkRTRIYVRXSXRzejZrbmw0UHB4N2MtNW5IdDdudlVmVGRNZ2dWN05uV0s3TlNiZnUtb2pmZDZocHR5YkZmTdIBmAJBVV95cUxPRHEyeUVyQk5CN1NEZ2F1MkU3VFRELTJxRmNRMlMyaXZ6WnlvMnhCa0JoeGtiT2xXVlFiZlJyaFVQd1lKVTNmTHd0aGtNb1ZWbHBhMGp1dUVQcEcxdy10aUFSdnhoRnpTTUtpOUdhZlJNQmNjU1NkT2NCNVUxbHNaV3FxSU10Z0xBNE9nVzRMQnczeV9jWGNGTDZNQ01wTEVnN0VDWEFtM2RfZG5Id1NScHNqRDlGS0luSE4tcVZ5N19ocjNRTlhyekNHWGVqR3ZhUXJqNGZETmViRmVuNG1VWWFlbXBNcmtKUkdROEJzNDA0WVhjeFg0Q3RueUlTOWxfNnduVWVCem9ac21ralBIb2lHR3ZOVjl3?oc=5
 
-US stock market today: Nike stock price falls over 3% post Q2 earnings miss; shares down 45% in 2026 Livemint
+Midcap, smallcap stocks tumble up to 12% as market selloff deepens; Capri Global, SRF, Waaree Energies,... Moneycontrol.com
 
-### 77. Nippon India Nifty SDL Plus G-Sec- Jun 2029 Maturity 70:30 Index Fund Growth - Alice Blue
+### 35. Sensex Falls 471 Points, Nifty Ends Near 25,446 as Realty and PSU Banks Drag Markets - TechnoSports Media Group
 
-- Source: Alice Blue
-- Published: 2026-12-17T22:43:12+00:00
-- Themes: India market
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxNQk15dlE5RWNhWmZJekpnREFOcllIT2JFMUFqQW1NN3lMRFZRaWNMZEpaOF9MUFd3bGpDdWhjUHZ2d3l5eUNOY0VYOUxjcTQtVTNPR2x1SHUtbmlqaXgyQ1YyVDRZQkFWZ25LbjlGeDk4N0N5SDBWYkR5NXRiTnlUQUVpRUQzRzhCeXh1bVZ1REQ1UjJ0RW5ZTkFQOTZWYk1meXZFd3NmZUtDOUN3aWswb0RlazBWbkRhaHhtcHdGaWowR0hBd2c?oc=5
+- Source: TechnoSports Media Group
+- Published: 2026-12-22T10:11:29+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MQ194T0pxblZnMVg3UmNXaEc0dmc1T3RoRzhucXlRWXU3WnFHRE1ua0tmRW9DODQxRzk0UXp1aXZ2UmJqSERsQlQyMGdQWGJiMUZtWnZEeXJkLWRuQWdfSw?oc=5
 
-Nippon India Nifty SDL Plus G-Sec- Jun 2029 Maturity 70:30 Index Fund Growth Alice Blue
+Sensex Falls 471 Points, Nifty Ends Near 25,446 as Realty and PSU Banks Drag Markets TechnoSports Media Group
 
-### 78. Micron Beats Earnings Estimates as Shares Fall After Forecast - Limapagi
+### 36. US chip stocks fall premarket on new export curbs - Breakingthenews.net
 
-- Source: Limapagi
-- Published: 2026-12-17T22:19:00+00:00
-- Themes: market selling, macro / flows
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMicEFVX3lxTE9yUGgxRkJTMlFaa19DM091WkJYTWVkMERiUDdTTFdKajRmdXJURWF0cjRaTzlDcEZOTUJIWjNHNG5sR2NLczZfYjJIZGt3WEpBOG9oOEl5ajlFOXdkUmVTY0QzTXAteENCU1ZNekNqcGo?oc=5
+- Source: Breakingthenews.net
+- Published: 2026-12-22T09:54:00+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxQclZlN2xKaTdCbXVwMXpZT3VWa0cxbkhPRHVWRXJMT3lueDdFcXprSE1QNjV1TV9lbDAtQzhGUFVZY1dNeGJHUTctMENXWUs5X0NWN2JGbktoNjRXVEpmTTcxT0x5OEYwMTEyVlEtbFpBTDh5amNrcDRza2x5cVZ2WU1hM1prUjN4VVJzTmRseVFYSlpQZzZRZmVn?oc=5
 
-Micron Beats Earnings Estimates as Shares Fall After Forecast Limapagi
+US chip stocks fall premarket on new export curbs Breakingthenews.net
 
-### 79. Nvidia Stock Now Trades at 8.3 Times Forward Earnings: Is NVDA Undervalued? - CryptoRank
+### 37. European markets open higher; ASML, chip stocks fall - The Economic Times
 
-- Source: CryptoRank
-- Published: 2026-12-17T20:55:35+00:00
-- Themes: AI / tech risk, macro / flows
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxNZWU1V01Rd3RLRDhYYVZTRW1lNDl2cnNESi05Z05XQkhCMGh0c2tON0UyTnRWeXAtZnJHZkYwZm02VFNocGtpVEVtcVZPVXN1SlN4UlJ6NC03XzNITWMzY3NsZ0pieWE2R0NTWTNGRmU2Mnl5YkZPcHVjWTAtRVVXdU5DZFI3V1RQYnV1d0s0QjcyY1E5bDRzQ2ZPVEhRc0xVY0ZrRTI5QkpBMTFzNWhQRg?oc=5
+- Source: The Economic Times
+- Published: 2026-12-22T09:29:46+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxQWWVoMWxhT3RYOUk4LUpueDg1OUNKRms3LWE1M1ZDNmhNaV9BYnpGM21Ldk55b2loWmFMUFhUbzFYWXQxTnBFSkdYcGJ5VDM2YVRMSWU2R3hfNm5KS1hLWV9RR295RUhXN0YyaF9Tdk1MMVNQTTV6RnRDV0FNUnk1NHFuU2ZFcmViMmtfVXlnOFdqZ2pKamtiN0ZvY29qNldaNlNxQmYyckYxMXpyNGs1S0RtZWRhQldUbzNaazdHYUwwR0IwMFHSAcsBQVVfeXFMTmdIRWhRY3d0Wm9SVEJPTlc2X3BCU0hlclY0ZDRIbnZkRFpkZTE3cWducFdacWJScHR4UmxMMFV1UnBiVk9aT0xObXlzVzdDaWpGWUtJaXdIS2N6TU1TNHpUcHhhUkQ4eVdjdFdxMmhvVktlR25YNzFFQ29RVm04ei1fX29TeDhGSFlKZXY2eno1MktoNjhodGFLVF9vSEhFY0N0akZpclZZNW5sSWtuX0ZKWDVmelRWVWpIbGRmTTVTNy1yVlJINDZLeU0?oc=5
 
-Nvidia Stock Now Trades at 8.3 Times Forward Earnings: Is NVDA Undervalued? CryptoRank
+European markets open higher; ASML, chip stocks fall The Economic Times
 
-### 80. Nvidia Stock Surges 10% as Investors Watch US Chip Policy - Demokratis.co.id
+### 38. Stock Market Crash Today: Sensex Falls Over 1,100 Points Intraday, Nifty Slips Below 25,300 - theopenpress.in
 
-- Source: Demokratis.co.id
-- Published: 2026-12-17T18:26:00+00:00
-- Themes: AI / tech risk
-- Score: 2
-- Link: https://news.google.com/rss/articles/CBMia0FVX3lxTE9MUkhhYk0wTXdIVVlZMWp3SWh4WlhKd21QSXp1cFZXSld6cGc1UnpLUTM3YUcxbTVPQUx3QUhkVnJwbkxsMlBUOGVITDlCdmlzNm5jb2VVUnNnVnFMZ0JNRjFKVGtTUVZkeEhB?oc=5
+- Source: theopenpress.in
+- Published: 2026-12-22T08:35:00+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ3pUaHVwelotLWlNSHcxck5NVHF6Z3FXS1lrVjZNQ290WnJDRlJtYm1zUTJrVUxzRW56dnFtaTNrZ3EyczAxcHREb0R2V2ppQzNGZnJpa2wycVRLeFQ0NXBvajhCYVFJeUsxX21oQTk0TTk5TmVsTF95VFh3dXpDNlpuSzNVYUhaNTR4ZFFn?oc=5
 
-Nvidia Stock Surges 10% as Investors Watch US Chip Policy Demokratis.co.id
+Stock Market Crash Today: Sensex Falls Over 1,100 Points Intraday, Nifty Slips Below 25,300 theopenpress.in
+
+### 39. Asia report: Stocks fall as US chip export curbs hit technology shares - London South East
+
+- Source: London South East
+- Published: 2026-12-22T08:32:00+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUHIzc3p5eXlxTFBqRnl4Q1FRNW5Yb1hadkFhLUxXU1A3SHdsX01id1BnOE9OcVBucmJyd1JSNGxUSjRuOUtqdXh4RnpKOXpGVXBTS1dyaXVEM1d2MEJ3bG1wTUJocEFvakZmaXppV01TTERwRXZqSERIVDE1bTAwN05TUzVrQjRvYnFFeTU4TTlhTG5DTVc0ZEI3TTA0eW9ZYnFwT3pfeTljTFh4NmIyX2toTU01cGx6?oc=5
+
+Asia report: Stocks fall as US chip export curbs hit technology shares London South East
+
+### 40. Stock Market Crash Today: Investors Lose Nearly Rs 8 Lakh Crore as Sensex Falls 1,100 Points, Nifty Slips Below 25,300 - Dailyhunt
+
+- Source: Dailyhunt
+- Published: 2026-12-22T08:15:38+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMipwJBVV95cUxQWGdKaVo0ZTZuOXliTkJIV3JzYjloZG0wNUx1WW9fS1k4RjAwUjVsSTVpbGRQbkVZMXJQQW13dU1wM3dzS2FheFFqdTczS0d6SU84dko1amFrZXM2dzlJS1pKUXZ0SlBBWFVubTZWZEl4Snp1QmRITF9HbW03SDBPbU9fcGY4aEhhVEUzUUhwVUN1eV9qUWdUVUNoLWR1N3hSSVRYMFViZl9zZXhpM1p5b0RnQWhfTExCRUdkTW9PRVZ2VHRXYXJpSWtXTFlfMlJPYzhINkNGOE5pUXZoUHpaV3QwYnJOYWtUVkFISXVjMnRQLURWM1ZpTURhemZyX0ppVkNMSmRHVDgyZFE4UmlZUWMwbUpiWnhMVDNvdHVudjRPTEx4ODY4?oc=5
+
+Stock Market Crash Today: Investors Lose Nearly Rs 8 Lakh Crore as Sensex Falls 1,100 Points, Nifty Slips Below 25,300 Dailyhunt
+
+### 41. Sensex crashes 1,100 points, Nifty falls below 25,500 | Sensex fell by 377 points on Monday | Inshorts - Inshorts
+
+- Source: Inshorts
+- Published: 2026-12-22T07:43:04+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxQcFpqSVlyVjVidmR5UWNSaWtMVVBaNUJDM1VUZG82UWVwdnI5MVoxYS1EMmh0bmJOU3R4TVl4SWlGcFBwZkRmVThsYjV5X29TOTZtNUhIbTBjeUtraDJrUTZVYnhTc1NBSjhHY05WeWhyNlkxUjIwam9NSE9LcHdNekZodnRJc0FUd24wTTlkczBJNXk3cGN6ZmhOTVHSAaIBQVVfeXFMTXM0Y015Q1phUkRpYmtBTF84b0RzV2x4NVN2YldTLWg3azd5MlNWNTdONGw2SHByZGhSUFJCbmtMTWlGdlplTGZ3MllvSUxwY25MSzJMYmtHV2I2S1ljWHRVaW1ueUkteExDVU1yUzhLbDgtbXNRZnhJRC1zTFdMV0lGeXcwSDN1ZHhoT3NuR2tUSThtM1Vsc3VHSGNsYlN0dTJB?oc=5
+
+Sensex crashes 1,100 points, Nifty falls below 25,500 | Sensex fell by 377 points on Monday | Inshorts Inshorts
+
+### 42. Stock market crash today: BSE Sensex tanks over 1,100 points; Nifty50 below 25,300 - top reasons for fall - The Times of India
+
+- Source: The Times of India
+- Published: 2026-12-22T07:34:00+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMikgJBVV95cUxNX2x3bi1rVTF5bC1MV2RHYXNuaHdVa0thNWtId2xneTR4ZWl6WkEtdDJCbk5CS1pYSXEtY3JxTm5va1BReW5CX0pROWRDaXhkWUdQUlNEcjNJOTJlYWxtMmR2V20xaXl2TVRFZEZHTlN1Rjc4a0YxeTRqVEZFQ3N4a3Y3LUd2Mlg1VHBfQXR4SlZfam9vVkU1Uzl1VGNQR3lFWHp5RG9mTFc2NlVHNkJpYURUdkNEMkpRbUtCazVENFhHZ0RzbUdfTUE1dmFrOWltRFRPSnUtc3ExR0lGUXFyTTRRSHF5aVItZ25TcS1zUkZLUXlsay0xWGNaRlhnQVZvNFY5UXYtWEk5U3VUVUhYbWpB0gGXAkFVX3lxTE95b2lrT2tYLTcyWkx6Qk5SaFdUYk83MjUtRVNXdFZORWpoNlhwNDY3T0hUMWFVdEFDUXRKVm03eDFKM25EY3FxaDA5ZlZmM0I0RlNNUkdvWDBrMWptV0xWQXlQYXR1cWJOVG82OF8tUXBESmxrekFXalNBYTEzcHhyNVdRcTBWZXA3VWMtVjFuZjNBOWxKcy1Sa2RjbjhNV2FMeWVfM1NCTkk4TlVmV0NSTDIxWnRhMXJjZk5qZExZT1VFQ2paV2JneTJEQzFNY0c1bXNnRGgyTW5yemFNbWNDZm42SXcxV1lBVWlvMG1yZEhXZXc5dS0wQ0o3Uzd6ekJwa01TQTgzTS1Mc0piX3JiSGZWTVVsZw?oc=5
+
+Stock market crash today: BSE Sensex tanks over 1,100 points; Nifty50 below 25,300 - top reasons for fall The Times of India
+
+### 43. Electrotherm (India) Ltd Falls to 52-Week Low of Rs 518.5 as Sell-Off Deepens - MarketsMojo
+
+- Source: MarketsMojo
+- Published: 2026-12-22T06:44:34+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxQWnQxY19XYTJKMzdqVU02LTFEblJyZXFsS3N4YjFoNFhvVXF0UmRIZWdDamhLWU10bzBZTHFfWE5heDExTEpabWRuYXcyZGs1cnFJcDZ3Y25HLUVkT1hqWi1UeEVEb3RKQWtZakN0dTF6Zk5LSVM4UnpkdDM4Ynk1OEVmalU3dklTLXA1VGttVGJFTDBIM2YyX1ZJcGh0dlViN2JqbnRfajdxeTVMYXUxSUcxVEVSVUtVUWl1U0c5dEs5b2tzTi1N?oc=5
+
+Electrotherm (India) Ltd Falls to 52-Week Low of Rs 518.5 as Sell-Off Deepens MarketsMojo
+
+### 44. Sensex falls 600 points on crude and interest rate worries - NewsBytes
+
+- Source: NewsBytes
+- Published: 2026-12-22T06:30:00+00:00
+- Themes: market selling, India market, macro / flows
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmNRUnhRWmZxMGRURENwSUEycTZxcHM4NUFHem1YQThLYXcyNUs4aXN2TmwwZ1JidDY4NjdnWkhLX0hvNVN4bmdJZHlVanF6NG1JSlFYQU5GX256b21vUHMxZDgwSFEtVXZIMFFyTUl6ckhqQ3RmZTlJRzg4UHlMYm12NU96VUJ6X2RjMG5iWE1RdkF6ZHFkcWh6Y2RsSGVDMkNLeGF3blJyUQ?oc=5
+
+Sensex falls 600 points on crude and interest rate worries NewsBytes
+
+### 45. Sensex Slumps 500 Points, Nifty Slides - jeevanutsahnews.in
+
+- Source: jeevanutsahnews.in
+- Published: 2026-12-22T06:17:46+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxQc2g4RnBURi1WVlJvNS0zcV9iTTluaDVaMEx2NzR4NXFEa051d0dUU0Z0OWduVXRQOWl5emNsTVBXMmlDS3AwUFN0WWFmZDYxUWxVYzdkcXVBc1NrYWpxdjFhdlNpWWx4LXpoVzN3WU91MnQ0MkJGaUNrb2M4NC1PTXV3?oc=5
+
+Sensex Slumps 500 Points, Nifty Slides jeevanutsahnews.in
+
+### 46. Stock Market Opens Higher but Turns Negative Within Minutes: Sensex Falls 372 Points, Nifty Slips Below 25,500 - Dailyhunt
+
+- Source: Dailyhunt
+- Published: 2026-12-22T05:41:05+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMinAJBVV95cUxPV0V1UEs2Q2FMSkhQTHZZRFlmYkR4NEJaZW9NZXBKWEtKUlVZb2wxM3I4X1l4dHo0UC1sTG92ZkxDWFp1OWktdmFSeS1wbUJBWjIzbm04ajRVNGkzS2lBY3FVRC01TjQxVGRvWlY4UXNsUDRsVmNlblRsQklQeXNDMl9FSUpHU1RuSkt5cHJNY3psOE9iLXo4ekd4eE1hTWVBdkl4cVcxT0hIMGtGQ19QVmV6bnlFNFl2eWJ5WUZNb0V2YVJCVWNXVmhBX1VXa1lNMnM2UE1yeVlIY2ROV3RUMTdJV19TNEF3NkIycDNQcGFxVW9qRkJqU3FwY3NTckRNVkdUYUdRdXpFdkRxenNKRmZDc0VfNHdLeUVPVw?oc=5
+
+Stock Market Opens Higher but Turns Negative Within Minutes: Sensex Falls 372 Points, Nifty Slips Below 25,500 Dailyhunt
+
+### 47. Stock Market Today: Sensex Falls 318 Points, Nifty Slips - HDFC Sky
+
+- Source: HDFC Sky
+- Published: 2026-12-22T04:54:38+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMTl3SEdvcHpHS0ZqN2hDdzFpdjZ1cjVOdFA3THBtVWNELXFCNU1Da3hFZVphM1hyN1MtWWppNzhLcjJ5UnNHNVlqQlV0bUl4UGVlQm8ybEJSNGdhdUdVMnBlYmFSMXR0TTF6YTVnbzRzdWd0emZZalltaUVzUEl6ZDB3eGlaMUdQTDdsd2pqNkFoMmk1MzBQbENCUEVTRUlSa001dzAwVnBwblptUlEwQ0VsbkdWOEpZUG5NSXY4aTJTUjZiM1loY2w5U0luMzljY2xRX0doTm5reVQ3ZVBKVnpla1hmT25GZVptaw?oc=5
+
+Stock Market Today: Sensex Falls 318 Points, Nifty Slips HDFC Sky
+
+### 48. Sensex falls 426 points, Nifty slips below 25,500 - TradingView
+
+- Source: TradingView
+- Published: 2026-12-22T04:41:00+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcE1WQ3RfNi1YQUdlTEhTSVFpXzlwT1BwX3prdjNTUHp6QUljNlZESkNUWEpldTd0b0lyQ1VCd1FuNk5TdDl3X3FvOTB3WGpfSlZScDM4RXRJYng5SmRQdkYtVkJfWTJqVnlST3BmYk9TTFctcHBSajBDWHJyTldWS2FuTzdtTXdiSU9JU3lmdi16cjBJUnhmaXFERjNKNTRMMjVoTmF2TWk?oc=5
+
+Sensex falls 426 points, Nifty slips below 25,500 TradingView
+
+### 49. Sensex falls 426 pts, Nifty slips below 25,500, - BusinessLine
+
+- Source: BusinessLine
+- Published: 2026-12-22T04:23:42+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWI1YWgzdWNjdzNJYmdvYUlkQUlIQnZoSmV2WVA3ejVGTnBJMWFOVlZocUR5ckN0Vk9mZFF3dzJ3dWgwT1RuWG91aUloQXpLVnJRRksxbEx1NUJ0aW9vMHR5Xzl1VWxZWHJhSndUSVR4QVZTdEUwMUVyTUp4dFlQSlh5NFlvTURXbkdCNGp5NGo5dWtfdW5ieWUxdGJKNkRwTlprNWxlWEV0b3p2aklKOWR30gG4AUFVX3lxTE5nc2lzelNzWUZ2anlXZ3l1NHRYMEFXMWxxRWZ1cXhoOTRtVEw3eUpxMXdQZm1STU1vdXlENVE0b2tIZ1V5R1V3b2Z4c2RERVhMaXlqNGtoczh3V2I4NVZmNUxXM3pIbXJVbzkxZTEzcl8tcW1XaUswWEpyZmE5aTJsX3NBUUpPeTV0RGdzRXYxRy1tb0U5d3FiSGVJQ3VhLXhYYU1iQmVScWZsTjFmNnpHMzI5NC1Tams?oc=5
+
+Sensex falls 426 pts, Nifty slips below 25,500, BusinessLine
+
+### 50. Market Update: Investors Lose Over Rs 6 Lakh Crore As Sensex Crashes 720 Points, Nifty Falls Below 25,400 - News18
+
+- Source: News18
+- Published: 2026-12-22T03:58:33+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM0RQVFNSQjRULUhuNDl5WWR0U1NTOVdNWnNwUzNIbXloNDk0STlwejF6eUFBLTBPMlVORWJaMDljOEVIVmJQNWdIWEZJaHRhRDVYXzFYX0xRTTNXbmI4UnpQNGt1ZDBXRVpTbFVMOHg2ZGNaVjg3YUFkTExkNDlBNmRXTlZmMmF3RDEwQThEbDBOWmVBYU04WmNUdlJBNVNtTU1FbjczWUJmaTBweENDNzc0TXVIMm8zZjFhT0g0SDV1cDZnMXRDYVZlTnBYMnA0NUtPLVJxOHE3OWvSAeABQVVfeXFMUEt4b1R5N1o2a2hSZjBJMGg0ODJsN0FBWFVLdlBWc2VZeWp0UTNQdC1WLWttdXBWaGRJUThSc0dpU1JqbzZ5MmlKUjNQQWN0aE1tU3oyemJvUUJCc1lMYlJBNFY0LUdQSDdCVTB2N0ZmdS0weDVrTnNpUXZjSlJoTHlRWXUzY0xvRWFpbnFBSG9XbUd0X0x3VHBlLWQ0OHpxalNSeXBQa3hxSWxZcXQ1dE14NmVlTUVINDlieVQwLXF4Tk1hZ0Zrb3cxNmp4YTF0TVM4bVBhbnhYamlWMkZ0OXc?oc=5
+
+Market Update: Investors Lose Over Rs 6 Lakh Crore As Sensex Crashes 720 Points, Nifty Falls Below 25,400 News18
+
+### 51. Nikkei Stock Average Edges Higher in Morning Session to 61,489 Yen as Bargain Hunting in Lagging Shares Offsets US Semiconductor Selloff - BigGo Finance
+
+- Source: BigGo Finance
+- Published: 2026-12-22T03:35:00+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE1ha3VYQnlHN1BDTDdVYWUyWlhiVk1FS1dQWEpoWkJkNjBtemZqZXkzVjU0RTJhZmNhZVBOekRIcEZrX3k4SEJzZ1RMa1kxQTdEZjhvZXBkdndlWE9UY2swQlF3eWhfOWpGN1BDcHZGMjNoMWo2Unc?oc=5
+
+Nikkei Stock Average Edges Higher in Morning Session to 61,489 Yen as Bargain Hunting in Lagging Shares Offsets US Semiconductor Selloff BigGo Finance
+
+### 52. 3 ASX Technology Stocks Fall Today – BrainChip, Pointerra and Aurora Labs in Focus - Kalkine
+
+- Source: Kalkine
+- Published: 2026-12-22T03:32:00+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxORm43bjM1cTVrOG1DdHJvOEVfc1lqbXBIbHUwZUc5d1NzalA3di1MYThVU3RrMUxUVV9tSUVoZUd1UFhjeUs1Y2JUVHV3S2pLYjh0eWFKdENmcVY4Slh2X1dUVjV1SW9BRFJQbm8tZDJTNktyaVVqRDJOQzlIOTNpUEVnTWxRLXN0aFVsTzllN084Ykx0clVTUk5qdXE5U2VaYXQ4Ti1MY19xWXRRbU1UWVJ0a3lINURaSXc?oc=5
+
+3 ASX Technology Stocks Fall Today – BrainChip, Pointerra and Aurora Labs in Focus Kalkine
+
+### 53. Sensex Falls 377 Points, Nifty Below 25,600, PSU Banks Sink - TechnoSports Media Group
+
+- Source: TechnoSports Media Group
+- Published: 2026-12-22T02:00:36+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ0JpbGxIbWpHR1k5ajM4dVBRM0xTMk1RMEZYU1h5NkpJTkY1SDdla21DQ0VKNXBQOGNRbUJKUW5vMUQzRGY2UTdjZXVHd2owSGRDYVZYU2tMOXBuWGk2bWEwWC1Ya29Ja3RsNVd0MGpKbE9ZNUpIaU0wMWg2OHRvMUFnVEFJZndYZ1ZKZk5nb1lsY05QTlAyZXc3NkU?oc=5
+
+Sensex Falls 377 Points, Nifty Below 25,600, PSU Banks Sink TechnoSports Media Group
+
+### 54. Americans in Their 60s Fear Retirement Funds Shrink as AI Stocks Fall - 조선일보
+
+- Source: 조선일보
+- Published: 2026-12-21T23:50:46+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNUld5UXlCUlVLbVZFLVF3TE9GYXpRSVN4cUR1allUTkdaNE1yamdFWktFNFhzamR1c3JrQ20zOVprZW12anBtcllVZ3pNZjhPS1lHNVQ3TmRKN0FDcmduX2NWM3AtUi1VSG5fWEo2U2UwdFFPOVdZb1VVbWlDOC1FU3ZYLTBTNU5ZVFd3YUxn?oc=5
+
+Americans in Their 60s Fear Retirement Funds Shrink as AI Stocks Fall 조선일보
+
+### 55. BSE SENSEX Falls 376 Points to 83,277.82 as State Banks Sink and Oil Tops $90 - BBN Times
+
+- Source: BBN Times
+- Published: 2026-12-21T23:45:59+00:00
+- Themes: market selling, India market, macro / flows
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxNRWt4d1VaU21jVFNDNjZ3LTBrTnQzRTRCd1ZjNGlNZUVzLXVuT3FUanNidWloVDlobUdheml0Z0pDeDBDOWNuWWwxeUN6Y3Iyam9HRlppMkNveTJDLWJjWVVBa3QyVTdCSHo3MGEwX0VwbGJ5U0JaWlFkUnFybnJVQm54VjQ3d1AyM2RSX1doQUNhSFZVb3BuZEJHOXpMZ29xN3ZkZ1ZVNll6RHF5cld3eg?oc=5
+
+BSE SENSEX Falls 376 Points to 83,277.82 as State Banks Sink and Oil Tops $90 BBN Times
+
+### 56. Nvidia: The Selloff Of A Lifetime, The Opportunity Of A Decade (NASDAQ:NVDA) - Seeking Alpha
+
+- Source: Seeking Alpha
+- Published: 2026-12-21T20:58:36+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWtBcVlVVmNsNEladGw0NXlmYXFFVWdJWmNMX3RrT2hmRFFvWTZlZGVCN191TzFVcTZGcjNUcS16aEZBVTQ1Y0hDV1NneEpPR2pBX2xKd0c0Z1FjT1pxQXFwZm4xYXBjMW5pdklOOGJ2MEJvYWJGN1dHbE1CdHo5dDRuYjVpN1pNZFQ4YW8tdkJPUjBhRmZHaEJzS19lTDNyZkg4?oc=5
+
+Nvidia: The Selloff Of A Lifetime, The Opportunity Of A Decade (NASDAQ:NVDA) Seeking Alpha
+
+### 57. Sensex sheds 1,484 points, Nifty drops below 25,400 amid heavy selling in banking, metal stocks - DD News
+
+- Source: DD News
+- Published: 2026-12-21T19:39:20+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWks5WDVwWE9ULWNmYVItRHFralBSMTNFeEFBWXlTaFNBWnUxVkxPQnVQUTgzTlVEOE5hSzF5OUhTR1ozblZIUndqZXRCcWxJN05nd1NocTZmMVFKZGZ3emRkSXoteTlrMVB3b2FWNUpkRkc0VTRPcUZnc05ZV1o0VnR0QUdXWGJPcl8zYlBJQ1cyT2VaX19GNmZkNVpiMmxSb09hdC1hcUcwLWNMLUhQZl9rblZBX01H?oc=5
+
+Sensex sheds 1,484 points, Nifty drops below 25,400 amid heavy selling in banking, metal stocks DD News
+
+### 58. Global Stocks slide as AI selloff deepens, Asia set for worst week since 2020 - DD News
+
+- Source: DD News
+- Published: 2026-12-21T19:21:57+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxONFJsakZ6NnhILWRIZ0k1aGNBLVNLdkVTb29nQmRfQ0diT2tVclVJVlhIby0wQlRKSmVVd3JESTdjU1o1NHRiNDQwcEc0V2Q3TEsxTWNnTm53b0xwV3VqQUJvZXo0Y2ZmbTJEc1UtUlN3QUt6aE56UXcyNnB1bVBaTU9vbVVLc3JMaU9MVnRkYjdzdmhiLVJBQXZjT1FJTzNMN1REYw?oc=5
+
+Global Stocks slide as AI selloff deepens, Asia set for worst week since 2020 DD News
+
+### 59. Sensex Falls, Nifty Holds 25,900 As IT, Banking Heavyweights Weigh On Markets - TradingView
+
+- Source: TradingView
+- Published: 2026-12-21T17:22:40+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxQeEpmNHdPcXdxV2IwQVJXNkQ2Nm52eDFnS3FBaWpQYlNRRFk1MmV4NVRQT056RHBsS1J2UmQtckZ4bm0wYng0WUdOblZ2VlAxbWVNODZzWlVRU0hMdC1zckVSWDRPeDlkMXBhWHlzYm5HdWE5ZHRBVkZuazBoTFNSb25pX2NQN0d0b0tzWjktbVR5YlV1NWVEMVVIX3BteVRhekNZUmxFYVhlSm5rWEx5MmxKZnhnc21hQUNMc2hsNnFWYzlHTmcxY1VGZHE?oc=5
+
+Sensex Falls, Nifty Holds 25,900 As IT, Banking Heavyweights Weigh On Markets TradingView
+
+### 60. Trump Accounts Offer a Lesson for Investors Riding Out the AI Selloff - USFunds
+
+- Source: USFunds
+- Published: 2026-12-21T16:05:35+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPRmpQWFZPVjFybklrSnZBUjQ3Wk1GZmd3Wkh5bzFVSkhLRklDZUE0aE1oanZKbUFCNG12UEd3bGcyN29oRTF1eS1VRmNCc29Zd3FVSUlwaVliemRPLUp4b0g0ZnVHemFxZ1p3Rk1uamlIbFNJa2VwX3ItYWdQR2llN0xXeG1zSGNMcXpvSVVreHR2eUZaQktrdHVvUWRLaWVWakVtRnJR?oc=5
+
+Trump Accounts Offer a Lesson for Investors Riding Out the AI Selloff USFunds
+
+### 61. Sensex falls over 800 points, Nifty ends lower amid West Asia tensions - DD News
+
+- Source: DD News
+- Published: 2026-12-21T14:42:14+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHR1TU5MTUFvQ3A3RWhxM3hRdE12X3BGaXVmdmVXbDAzUmhoSHJvaEM3MGhrOXdqd0NZazZVVXVCUkY3b2xsY1JsTWxMeDEtdW1XaDRud0tjODQ1Wkk3RG5JVmFQeWlhVmM4eGlFUFZ6Z2xDajZsU25XWjZ1d3Z6SnpEWGRKWUdJWHhFWWdvdjVKQ09OU3Rya3BWVQ?oc=5
+
+Sensex falls over 800 points, Nifty ends lower amid West Asia tensions DD News
+
+### 62. Stock Market Today: Sensex Falls 332 Points, Nifty Slips Below 24,000 on Global Crisis - APAC Media
+
+- Source: APAC Media
+- Published: 2026-12-21T13:56:14+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxNMFU2aUlKOHptT2hxQk5lTm9IRlh3QUp2Z3ZWbkF0dGJJLTA4Ry1NQ2VxaUJXVHMzVXNIS3o2aUdhVVk2VVViYWlTWERHdTZiMG1JTk9WdVNPLV85QXg2bWJvQVJDdXNJby1yeUpxcVd3U09qMkthdEh1U1hrRDZnMGd3Q2pPQzBJSzd3MGk0TUZRemZ4ZGhWdmlyLVRXSGxt?oc=5
+
+Stock Market Today: Sensex Falls 332 Points, Nifty Slips Below 24,000 on Global Crisis APAC Media
+
+### 63. Stifel sees AI infrastructure slowdown, not a correction, ahead - Investing.com
+
+- Source: Investing.com
+- Published: 2026-12-21T13:46:57+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZjBLbVdWcTlqNGQ0UTY4RGhYLXRuWS13bzZ4aW9pX2RCbnRZRXlGWGlkVGQ2NXRJMXpfZE42UUwyUmpYUjF3OVA2am5Zem85NFVPXzduT0tfeHhpd3QzYnVoRkFyRl9iUnFtOXMzUUxJRVgxSVVVU21kUFlBbEc4eXpCRndtR0xYU2R2SDdRUGJuNmc4V1lhb2VNZHZEbVFOY2htUk9LdEhzYkI0QmsyVW5NeVZNWE90ZWZZZXdYQXU?oc=5
+
+Stifel sees AI infrastructure slowdown, not a correction, ahead Investing.com
+
+### 64. Sensex falls over 300 points in early deals, Nifty below 25,600 - Eastern Mirror
+
+- Source: Eastern Mirror
+- Published: 2026-12-21T12:20:46+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxPWGlTOTNZMEk3Nm4zemNkS1Y0QklmcXJyQlJKN0hOeHdoQl9CUkJidkZYSlU4YXNLYWtMcUxGNjV0aWU5WUthM1ExcloyaXdTRlBVSFdMWl9TSEJNZlE0dXpXd1lBSnRqRGFfR3ZTTldTbmdmbWNvZ0RFbHd6alVES0xpdHRQZVlYckV0VEE3VElaYmhEa0tGQnlNRTQzZTd0?oc=5
+
+Sensex falls over 300 points in early deals, Nifty below 25,600 Eastern Mirror
+
+### 65. Japan chip-gear stocks fall on worries over U.S. export curbs - The Japan Times
+
+- Source: The Japan Times
+- Published: 2026-12-21T11:51:00+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYUxDM0JVbHktNU5CRTBEM1ZtdUN6TW00TDJFM2hNWno4b0FJWURWVnRLdFJDVFF4QzdBc2I1VEMyVkFTR2hpazhWa0RMTzVaNGxSZXpMd092Z3ZoYmJTNVlhQ0ZfM1NKM2NrdUlqVmtIaHR6WkFrTHlHY0hGTTMtY1I5eEJaUEl6?oc=5
+
+Japan chip-gear stocks fall on worries over U.S. export curbs The Japan Times
+
+### 66. Indian Stock Market ends lower: Sensex falls 377 points, Nifty slips below 25,600 - Punjab Newsline
+
+- Source: Punjab Newsline
+- Published: 2026-12-21T11:23:23+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxQanVvM1ZMYy1hSm1kUVFBajlpakthQVkzUXJXV0tyM0oyNkV3c1draXphZUswamV5bGt5RkNnOFZCQ1YxemU1Mk5Pd2xMM3VxSkoyb083SFQ3Qll1bE02dmU2S2FmUGZKcVlzRjJENW10TWVZbmRqZzQwdWlNUG5lbzE1enZDYlREbzlSY2Rza3l1TmFvSmU2OTg4Wl9EVEQwSTVWNWZPRnpjeUZFVGYw?oc=5
+
+Indian Stock Market ends lower: Sensex falls 377 points, Nifty slips below 25,600 Punjab Newsline
+
+### 67. Ackman says stocks are "stupid cheap" after AI selloff - Hedgeweek
+
+- Source: Hedgeweek
+- Published: 2026-12-21T11:04:59+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxOdFlZN1doUlhLU3JJMnI3SkNHTldlUW9EZzRmSjRBeHdENkFITW52blVtQlVNM3puRDlDdWI4SDYwbkFDU29pOXJrTW5UcE53MlAxS05ycDd2cFZaSWpXLW05alhjQWNRYm1tN0piVUtPWWZhMWppQTlud2FQdFZRUnQwSXp3SGs3d0VfZmJkOU9BWXZfdzhseUxsSmNqTTJVZDRyVzJ1Q0kwckVSYkE?oc=5
+
+Ackman says stocks are "stupid cheap" after AI selloff Hedgeweek
+
+### 68. Top Losers Today 21-Dec-2026: IIFL Finance Drops 12.30% - Multibagg AI
+
+- Source: Multibagg AI
+- Published: 2026-12-21T11:01:53+00:00
+- Themes: AI / tech risk, market selling
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxOX29faWNZSXhuR1lSSDdqUldKNWRiU0R5TnExRDBnWm1POG5Fd1B0cnFvOTFHUmVuVVM4WWg5cFQ5aURlV3JQbXhYeTgtYUFLTWxXMFBwaklxeVhDaWpFb1lCS29FMWJrbjhiVlMxZU9TclRxYUpnVUd3VE5sNFZJR3F5N1h0dWc?oc=5
+
+Top Losers Today 21-Dec-2026: IIFL Finance Drops 12.30% Multibagg AI
+
+### 69. Stock Market Closing: Sensex Falls 377 Points, Nifty Down - HDFC Sky
+
+- Source: HDFC Sky
+- Published: 2026-12-21T10:55:03+00:00
+- Themes: market selling, India market
+- Score: 7
+- Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPeHlvX3dCS1g3ZDl1TWhOY0ZKWG02MklPUTliZVFHVHQzVU9ZYUo0dkNFVkR2UXJVd3ZaVTR0QXJOQW51NERJbFJNVVFtaUF2QUtDUzVZTFEycmJsZlRtb2lDeWpmRjVxdm4wVGJaVktRVmpMa2lOZ1JQbHVVenh4UEZvVWJROWh4MmRBRUduZF9TeXJFa0poWnk5V0h4ZEtmenNpZERvUDNfYmczekQ0TTV1elJPSWxzOUpodQ?oc=5
+
+Stock Market Closing: Sensex Falls 377 Points, Nifty Down HDFC Sky
+
+### 70. Dalal Street's 217-point fightback falls short as Sensex sheds 446 points - NewsDrum
+
+- Source: NewsDrum
+- Published: 2026-12-22T10:30:56+00:00
+- Themes: market selling, India market
+- Score: 6
+- Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVlmSlBwMlRTVmlPV3paWDc0ZVJqSlZuZGlUMnlaQmJKNXYzWG44LUJuT3UtZFZIdTBqMWFlNlRTQ1JFUkxwTVZobFAyRFNoT3p0Rk0tRU05b3ZybzNScWUtcDF5QVJ6VmJhZjJSS01BVFJEZGZpTDg0UGQxT3hCNEplUUNHVlJ4SWY3OXZxM19FTXlOb1BhRlNVcC1rcWhTeUx0UHdMbDlMYmIt0gGsAUFVX3lxTFBFWWZKUHAyVFNWaU9XelpYNzRlUmpKVm5kaVQyeVpCYko1djNYbjgtQm5PdS1kVkh1MGoxYWU2VFNDUkVSTHBNVmhsUDJEU2hPenRGTS1FTTlvdnJvM1JxZS1wMXlBUnpWYmFmMlJLTUFUUkRkZmlMODRQZDFPeEI0SmVRQ0dWUnhJZjc5dnEzX0VNeU5vUGFGU1VwLWtxaFN5THRQd0xsOUxiYi0?oc=5
+
+Dalal Street's 217-point fightback falls short as Sensex sheds 446 points NewsDrum
+
+### 71. NIFTY50 loses 1.2%, SENSEX tumbles over 1,100 points on Dec 22 - 5 key reasons behind the market-wide selloff - Dailyhunt
+
+- Source: Dailyhunt
+- Published: 2026-12-22T10:10:26+00:00
+- Themes: market selling, India market
+- Score: 6
+- Link: https://news.google.com/rss/articles/CBMijwJBVV95cUxOY2Uwa0ROdGpDS2JvcnlPazNWekhOWTNOcno5ZHYtdksxYWRnZ3Rmc3FTMllucE5WemFpRHFqZmdWRW9NWEl1bk5kdUtySEY4c2RpWFpIRmFUZHVMWkU5bHFrQ0l1R29ib1V1S0N5ZGwwZmh1bWZHN3A5TjhoOU5SdnpianBOcVZJaHJSbF9aZTl5dHY5NzFBSWR5WFJrNGdoRnMtTjQ0eDdhcEFyT1JxQWkxdGp1WEF1M1IxWVB0UmpBc3A5bzVFSzNiem14WVpqQUdFeGdLVUEwaFl1Zy01SXV1U1BFMHprcFhTUkhKVGpab0ZJX0c0aTlqUzhRRDh1WVMwYnRUQm9EQUJNblpZ?oc=5
+
+NIFTY50 loses 1.2%, SENSEX tumbles over 1,100 points on Dec 22 - 5 key reasons behind the market-wide selloff Dailyhunt
+
+### 72. Nifty 50 Falls on Tuesday as Indian Equities Slip into the Red - Business Upturn
+
+- Source: Business Upturn
+- Published: 2026-12-22T09:57:50+00:00
+- Themes: market selling, India market
+- Score: 6
+- Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVlsZWh1SDRiRmV2RWs5X293TFdQSkhZcG5GMnVyVlM0WFpsRDBXYTJuMkxRU3RzZWFyZUhyOVVhVU5pRVh3RC03TENlLVpXV1Y2b28wczFEcmFSVHV4YUVSVjZTNGhNNk5WT1MxODJpTUd0TEI0bjU3bEVwbHdESHNXTjZQcEhvWEkyYThaZWh1ZG1zSExJUHJnUWw4YUdwN01WWkFkajlxdUVtTWx2ZzVlUlU5ajg?oc=5
+
+Nifty 50 Falls on Tuesday as Indian Equities Slip into the Red Business Upturn
+
+### 73. Silver Rate Today in India, December 22, 2026: Silver Falls ₹5,000 to ₹1,60,000 per Kg, Check Per Gram Price - theopenpress.in
+
+- Source: theopenpress.in
+- Published: 2026-12-22T08:58:54+00:00
+- Themes: market selling, India market
+- Score: 6
+- Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxORU50UU5mdXI4S21yUVEzOF85OHd2OEUyWUtGYU8yaWJ2ODcyLVh2NTZWNXQ3dk9KZzZmaTB1Z2h6UTE5cUlYQ2I3ejFhTDQ0LVZRb0U0Sm9taWRuTHY1RnYxaThxWnpZOTVCckxMc3c4aE1KVm01U1pQY001akJTTg?oc=5
+
+Silver Rate Today in India, December 22, 2026: Silver Falls ₹5,000 to ₹1,60,000 per Kg, Check Per Gram Price theopenpress.in
+
+### 74. Why IT Stocks Are Down Today: Nifty IT Falls 7.5% in 9 Sessions, Infosys, TCS and Mphasis Decline - The United Indian
+
+- Source: The United Indian
+- Published: 2026-12-22T08:36:41+00:00
+- Themes: market selling, India market
+- Score: 6
+- Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxNSlhkeGVHWER4YTBtbGxqS0hHVEp4WDhCVjdjMmJjaTZKUnpoVGpNcE1kN3BaV1dwdFVKUFVWcTN5V1BYX2k1RmlKcXd1Wmd3RkEzTHFXWDR1TDM5V3B3eTNpYlVHZDBjUnIxTU9fVlNxODJvQUlUaDZJUzZxVUp0cU9KdGVRZXZRT29aLVdwSQ?oc=5
+
+Why IT Stocks Are Down Today: Nifty IT Falls 7.5% in 9 Sessions, Infosys, TCS and Mphasis Decline The United Indian
+
+### 75. Sensex Falls 1,000 Points Below 82,300; ₹7 Lakh Crore Lost - Dainik Jagran MP CG
+
+- Source: Dainik Jagran MP CG
+- Published: 2026-12-22T08:26:15+00:00
+- Themes: market selling, India market
+- Score: 6
+- Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZHJuMVBkTk02bm1zT2xIZFdJZndtSm1fWDR0NWFqV01JZ1JkTVVUeW9hbUEwNFhrQ25oeDllZ0ZfZzVWRXBHUTBKTWEzeXI4SlhmSkZaQ3o1dTBpZHN6cTF1Ymo3ZGsyY1RSQW9UOVlHLW9veENsUFB3ektZdVFHRll2RjRUT2Etd19hZ3R6cXhQRTdPNWcxNy1lSmZHa0k4QU9uU0daeHcxOF83YUNEY1JJdzF6OGxucXl5SGZfcDU?oc=5
+
+Sensex Falls 1,000 Points Below 82,300; ₹7 Lakh Crore Lost Dainik Jagran MP CG
+
+### 76. Why Market Is Down Today ? Sensex Falls Over 870 Points - Dalal Street Investment Journal
+
+- Source: Dalal Street Investment Journal
+- Published: 2026-12-22T07:36:18+00:00
+- Themes: market selling, India market
+- Score: 6
+- Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ1FBbTFPSkFOZXNSbi1rdzRyOS1UeFBGTzZCTlp4Wkxia0pOdHNVTy15bHlNTmthRXZzNEtqLTl2dXVuQ0VrRVNUZ2d0elNKQ0gwcml5ZVNucmZIMVhoTkJOUnZvbDhyc3RZazJmM2w2cEpvM2pvRlZLMXA0TERTUmtrejhRdnRfWjMzYnBid094Ym1OWHByUHU3cmhxc3FGOHlPbg?oc=5
+
+Why Market Is Down Today ? Sensex Falls Over 870 Points Dalal Street Investment Journal
+
+### 77. "Correction in last 7-10 days': Why Gautam Shah sees 20% upside in Nifty IT, says tide has turned - Business Today
+
+- Source: Business Today
+- Published: 2026-12-22T06:48:23+00:00
+- Themes: market selling, India market
+- Score: 6
+- Link: https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVnVhalZFNGhaU3VIZTZSYXNOanQ3MmZ0cHRTbjhlTDdoRXkxeXNfRUZlWXFiUWljcENSMDdvU3Vqc2N1YkRLQXdZc1hMSnFCSXJ6N0MzV3p6VllUZFNVQVhQT251RVYxZkplb2tpdmNsYkxMTi1IakdzV3FVTk9neGRkZDhnQnFMRm1aVVlVSVJaR3hlQ3JUSDQ3ajdXb3BOTGVzVVlOR3hoblhXNDAtZkNSd1VmTXg3dkdzb3N6NjdLMjA5VmhKcVFGMEhnazZJMTJRZVJTZzV3WUFaQ2N4cVJEd29Jd08xczVOUldEbi1FUdIB9wFBVV95cUxNZzlhTmRqX1Y1UXZyYUYyY0haVGdpeUdjd1BtRzdmYXNIRlR1ckdHRTNrUTNEdG9HemFiVXJuWGk3SXkxWF9fd3NxVjgzQlVBVlY1bkZ2OVljNmRnOHVLamZuQTJIdmVrVmVhN2MyaHd4aFkyajRvVkRoMmh1aExlbGZjSjljb3BtTUlMQWJqT2R4MzUxUWROZzRVc0p1SmV4LXE3LTJ0aXZBeDBMNTl3QUx2TUdxNm40WEVCUE53el92d2wtSzZyRmVjcE1PNUdvX1JDbUFKNWRqMzhjZ1FWWHJRaU1KT2dMT3FoZUpmZ3BKcy1UY2NJ?oc=5
+
+"Correction in last 7-10 days': Why Gautam Shah sees 20% upside in Nifty IT, says tide has turned Business Today
+
+### 78. India bonds find footing after supply fears trigger selloff - The Economic Times
+
+- Source: The Economic Times
+- Published: 2026-12-22T06:35:06+00:00
+- Themes: market selling, India market
+- Score: 6
+- Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxQNGF4aTQxQUNmS0drUWxFYWl5U0E1R2RvUG9nTjBuYlpKVTh6MFlRY3BkSmk2UFZCaW9ORWItdlZwTDdocjRYQmNNUW9qN0FMLTcyaGxMREtsRk1sa1l5WmpPU0VUVXZldFlQdjNaWEdQSkV5X3BEZ2k3T0NLMzQwcGU3RmhlVzdTS1M2VjRjRHBndU1saTBRbzNGNloxaVA2SUxlMlBGQldXeG9Tc0ZzTzdSWFBPcVg0clRaSWo0VWYwNkd3dkHSAcsBQVVfeXFMUGVVVWlUT1B3VEFKajJ6eUdyVlUxQ3E2dXk5dmJ4azdETXBmUlpiVk1LZzhDZnVXZ1pUX0wtLTRZNFR5NlNSdmRjSml6OHItSW9admtNdndVWV9DVkNwckt5TlBScTdrOVhoTjMzZXpxN3NGamRfb29sVnVHY0V4X1BoS2Zfcmg2emxFQ01Ha0VzWjBYZUFnLWhISWtBX3RSVTZWY2tVZ0t1WXRoN3l1X18wbC1RM2haelhDbWs3SFFwaHZWRThHbFpFaU0?oc=5
+
+India bonds find footing after supply fears trigger selloff The Economic Times
+
+### 79. Sensex Falls 500 Points: Why the Market Is Down Today - Univest
+
+- Source: Univest
+- Published: 2026-12-22T04:54:00+00:00
+- Themes: market selling, India market
+- Score: 6
+- Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxOUVdYSFNBdDFvNlZLWjhYdXg2QVdJVmNxbnNPb1p2M2hKaHFxbFVSQnVGSTdBbkZzTEdpN0NwbWZpZllHVlpGTnBFS2lhbjZCSGh5STI2ODV1SmlhQk9JWjJHbVlvYUliMVloRnM2a3hZWVVvb0ZiRnN0bGZkZUFKOGREWENLR1FFWXBxOFJJLUtWQk1fdU1KbjVXaHR4UGxybENmTEwtbkhjdnhPZ3lyNnJ1TE1LcVRGSjcyTQ?oc=5
+
+Sensex Falls 500 Points: Why the Market Is Down Today Univest
+
+### 80. IT Stocks Crash: Nifty IT Falls 7.5% in 9 Sessions - Univest
+
+- Source: Univest
+- Published: 2026-12-22T04:47:00+00:00
+- Themes: market selling, India market
+- Score: 6
+- Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxPODkya0VCTVl2VmN3QWdiQjNIZDlqSS1zaDlmTm9GU2dGSXNCbUVoUW9raFpOSjNCVHl3dW9QcTdsR0lUMW12Q3dDdk5qUE1vSlpBMW1nTlZOSU5oT0EyV3hDUFlpMlltTnlOWWFKS0lLWldHVVptOFNmMDhvTnZEYjc0U3ZkRzA3UGoxY3ZJYkwyZnpZWTFSRGJLWUc1eFRJcXFHYzZQZ0dUZE85LXltcFVsOGpYVHBISVBoYjJvdzF6YkFl?oc=5
+
+IT Stocks Crash: Nifty IT Falls 7.5% in 9 Sessions Univest

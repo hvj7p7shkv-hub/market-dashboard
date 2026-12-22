@@ -1,0 +1,9 @@
+label,query,matched,scheme_code,scheme_name,nav,nav_date,return_1d_pct,return_5d_pct,return_20d_pct,return_60d_pct
+HDFC BSE 500 Index,HDFC BSE 500 Index Fund Growth Option Direct Plan,True,151728,HDFC BSE 500 Index Fund,16.2079,2026-12-21,-0.76,-1.17,-0.68,
+HDFC Nifty 500 Multicap 50:25:25,HDFC NIFTY500 Multicap 50:25:25 Index Fund Direct Plan,True,152778,HDFC NIFTY500 Multicap 50:25:25 Index Fund,10.3316,2026-12-21,-0.9,-1.13,-0.45,
+Motilal Oswal Nifty 500 Index,Motilal Oswal Nifty 500 Index Fund Direct Plan,True,147625,Motilal Oswal Nifty 500 Index Fund,27.9889,2026-12-21,-0.85,-1.27,-0.73,
+ICICI Prudential Nifty 500 Index,ICICI Prudential Nifty 500 Index Fund Direct Plan Growth,True,153161,ICICI Prudential Nifty 500 Index Fund,10.8043,2026-12-21,-0.85,-1.27,-0.75,
+Nippon India Nifty 500 Equal Weight,Nippon India Nifty 500 Equal Weight Index Fund Direct Plan Growth Option,True,152842,Nippon India Nifty 500 Equal Weight Index Fund,9.5911,2026-12-21,-1.0,-1.11,-0.58,
+HDFC Flexi Cap,HDFC Flexi Cap Fund Growth Option Direct Plan,True,118955,HDFC Flexi Cap Fund,2447.828,2026-12-21,-0.96,-1.16,0.84,
+HDFC Mid Cap,HDFC Mid Cap Fund Growth Option Direct Plan,True,118989,HDFC Mid Cap Fund,232.951,2026-12-21,-1.22,-0.53,0.19,
+HDFC Small Cap,HDFC Small Cap Fund Growth Option Direct Plan,True,130503,HDFC Small Cap Fund,155.428,2026-12-21,-1.05,-0.64,-0.51,
