@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-24T16:31:02+05:30",
+  "generated_at": "2026-12-25T16:41:34+05:30",
   "data_layer": "Live/delayed raw LTP versus official previous raw close",
   "source_note": "Yahoo Finance 5-minute quotes where available; daily close is a labelled fallback.",
   "tracked_screen": {
     "summary": {
       "source_count": 60,
-      "downloaded_count": 57,
-      "coverage_pct": 95.0,
-      "advancers": 24,
-      "decliners": 33,
+      "downloaded_count": 59,
+      "coverage_pct": 98.3,
+      "advancers": 25,
+      "decliners": 34,
       "unchanged": 0,
-      "ad_ratio": 0.73,
-      "up_turnover_share_pct": 44.0,
-      "down_turnover_share_pct": 56.0,
+      "ad_ratio": 0.74,
+      "up_turnover_share_pct": 43.9,
+      "down_turnover_share_pct": 56.1,
       "high_volume_decliners": 2,
-      "intraday_quotes": 57,
+      "intraday_quotes": 59,
       "daily_fallbacks": 0,
       "as_of_date": "2026-12-24",
       "as_of_timestamp": "2026-12-24 15:25 IST",
-      "stale_rows_excluded": 3
+      "stale_rows_excluded": 0
     },
     "sector_breadth": [
       {
@@ -30,14 +30,6 @@
         "average_volume_ratio_20d": 1.122
       },
       {
-        "sector": "Utilities",
-        "count": 1,
-        "advancers": 1,
-        "decliners": 0,
-        "average_1d_pct": 1.224,
-        "average_volume_ratio_20d": 0.169
-      },
-      {
         "sector": "Retail trade",
         "count": 1,
         "advancers": 1,
@@ -47,11 +39,11 @@
       },
       {
         "sector": "Finance",
-        "count": 11,
-        "advancers": 6,
+        "count": 12,
+        "advancers": 7,
         "decliners": 5,
-        "average_1d_pct": 0.754,
-        "average_volume_ratio_20d": 0.657
+        "average_1d_pct": 0.7,
+        "average_volume_ratio_20d": 0.642
       },
       {
         "sector": "Health services",
@@ -60,6 +52,14 @@
         "decliners": 0,
         "average_1d_pct": 0.337,
         "average_volume_ratio_20d": 0.41
+      },
+      {
+        "sector": "Utilities",
+        "count": 2,
+        "advancers": 1,
+        "decliners": 1,
+        "average_1d_pct": 0.24,
+        "average_volume_ratio_20d": 0.292
       },
       {
         "sector": "Health technology",
@@ -194,10 +194,10 @@
         "ltp": 2566.3999,
         "previous_close": 2456.5,
         "day_move_pct": 4.4738,
-        "session_volume": 11196.0,
+        "session_volume": 11195.0,
         "average_volume_20d": 5960.0,
         "volume_ratio_20d": 1.878,
-        "turnover_proxy": 28733413.0,
+        "turnover_proxy": 28730847.0,
         "quote_date": "2026-12-24",
         "quote_timestamp": "2026-12-24 15:25 IST",
         "quote_type": "Yahoo 5-minute quote",
@@ -761,10 +761,10 @@
         "ltp": 2566.3999,
         "previous_close": 2456.5,
         "day_move_pct": 4.4738,
-        "session_volume": 11196.0,
+        "session_volume": 11195.0,
         "average_volume_20d": 5960.0,
         "volume_ratio_20d": 1.878,
-        "turnover_proxy": 28733413.0,
+        "turnover_proxy": 28730847.0,
         "quote_date": "2026-12-24",
         "quote_timestamp": "2026-12-24 15:25 IST",
         "quote_type": "Yahoo 5-minute quote",
@@ -1434,6 +1434,23 @@
         "alert": ""
       },
       {
+        "symbol": "PGINVIT",
+        "ticker": "PGINVIT.NS",
+        "name": "Powergrid Infrastructure Invesment Trust",
+        "sector": "Utilities",
+        "ltp": 91.96,
+        "previous_close": 92.65,
+        "day_move_pct": -0.7447,
+        "session_volume": 1221176.0,
+        "average_volume_20d": 2944825.0,
+        "volume_ratio_20d": 0.415,
+        "turnover_proxy": 112299344.0,
+        "quote_date": "2026-12-24",
+        "quote_timestamp": "2026-12-24 09:15 IST",
+        "quote_type": "Yahoo 5-minute quote",
+        "alert": ""
+      },
+      {
         "symbol": "TORNTPHARM",
         "ticker": "TORNTPHARM.NS",
         "name": "Torrent Pharmaceuticals Ltd",
@@ -1553,6 +1570,23 @@
         "alert": ""
       },
       {
+        "symbol": "INDIGRID",
+        "ticker": "INDIGRID.NS",
+        "name": "IndiGrid Infrastructure Trust",
+        "sector": "Finance",
+        "ltp": 163.93,
+        "previous_close": 163.75,
+        "day_move_pct": 0.1099,
+        "session_volume": 391068.0,
+        "average_volume_20d": 817132.0,
+        "volume_ratio_20d": 0.479,
+        "turnover_proxy": 64107774.0,
+        "quote_date": "2026-12-24",
+        "quote_timestamp": "2026-12-24 09:15 IST",
+        "quote_type": "Yahoo 5-minute quote",
+        "alert": ""
+      },
+      {
         "symbol": "KISSHT",
         "ticker": "KISSHT.NS",
         "name": "Onemi Technology Solutions Limited",
@@ -1591,20 +1625,20 @@
   "nifty500": {
     "summary": {
       "source_count": 500,
-      "downloaded_count": 498,
-      "coverage_pct": 99.6,
-      "advancers": 131,
-      "decliners": 362,
+      "downloaded_count": 500,
+      "coverage_pct": 100.0,
+      "advancers": 132,
+      "decliners": 363,
       "unchanged": 5,
       "ad_ratio": 0.36,
       "up_turnover_share_pct": 33.3,
       "down_turnover_share_pct": 66.7,
       "high_volume_decliners": 17,
       "intraday_quotes": 498,
-      "daily_fallbacks": 0,
+      "daily_fallbacks": 2,
       "as_of_date": "2026-12-24",
       "as_of_timestamp": "2026-12-24 15:25 IST",
-      "stale_rows_excluded": 2
+      "stale_rows_excluded": 0
     },
     "sector_breadth": [
       {
@@ -1633,10 +1667,10 @@
       },
       {
         "sector": "Financial Services",
-        "count": 100,
-        "advancers": 37,
+        "count": 101,
+        "advancers": 38,
         "decliners": 61,
-        "average_1d_pct": -0.148,
+        "average_1d_pct": -0.145,
         "average_volume_ratio_20d": 0.766
       },
       {
@@ -1705,11 +1739,11 @@
       },
       {
         "sector": "Capital Goods",
-        "count": 62,
+        "count": 63,
         "advancers": 8,
-        "decliners": 52,
-        "average_1d_pct": -0.924,
-        "average_volume_ratio_20d": 0.643
+        "decliners": 53,
+        "average_1d_pct": -0.943,
+        "average_volume_ratio_20d": 0.636
       },
       {
         "sector": "Construction Materials",
@@ -2939,10 +2973,10 @@
         "ltp": 1264.1,
         "previous_close": 1282.9,
         "day_move_pct": -1.4654,
-        "session_volume": 350095.0,
+        "session_volume": 350030.0,
         "average_volume_20d": 157496.0,
-        "volume_ratio_20d": 2.223,
-        "turnover_proxy": 442555081.0,
+        "volume_ratio_20d": 2.222,
+        "turnover_proxy": 442472914.0,
         "quote_date": "2026-12-24",
         "quote_timestamp": "2026-12-24 15:25 IST",
         "quote_type": "Yahoo 5-minute quote",
@@ -5856,6 +5890,23 @@
         "alert": "Exceptional move (+7.46%) on 68.9x 20-day volume"
       },
       {
+        "symbol": "HEG",
+        "ticker": "HEG.NS",
+        "name": "H.E.G. Ltd.",
+        "sector": "Capital Goods",
+        "ltp": 323.25,
+        "previous_close": 330.1,
+        "day_move_pct": -2.0751,
+        "session_volume": 2782376.0,
+        "average_volume_20d": 11625486.0,
+        "volume_ratio_20d": 0.239,
+        "turnover_proxy": 899403042.0,
+        "quote_date": "2026-12-24",
+        "quote_timestamp": "2026-12-24 00:00 IST",
+        "quote_type": "Yahoo daily-close fallback",
+        "alert": ""
+      },
+      {
         "symbol": "HBLENGINE",
         "ticker": "HBLENGINE.NS",
         "name": "HBL Engineering Ltd.",
@@ -6295,6 +6346,23 @@
         "quote_date": "2026-12-24",
         "quote_timestamp": "2026-12-24 15:25 IST",
         "quote_type": "Yahoo 5-minute quote",
+        "alert": ""
+      },
+      {
+        "symbol": "ICICIPRULI",
+        "ticker": "ICICIPRULI.NS",
+        "name": "ICICI Prudential Life Insurance Company Ltd.",
+        "sector": "Financial Services",
+        "ltp": 447.25,
+        "previous_close": 446.3,
+        "day_move_pct": 0.2129,
+        "session_volume": 786290.0,
+        "average_volume_20d": 1141834.0,
+        "volume_ratio_20d": 0.689,
+        "turnover_proxy": 351668202.0,
+        "quote_date": "2026-12-24",
+        "quote_timestamp": "2026-12-24 00:00 IST",
+        "quote_type": "Yahoo daily-close fallback",
         "alert": ""
       },
       {
