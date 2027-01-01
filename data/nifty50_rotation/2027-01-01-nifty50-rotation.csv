@@ -1,0 +1,51 @@
+symbol,name,ticker,downloaded,last_date,last,return_1d_pct,return_5d_pct,return_20d_pct,volume_ratio_20d,rsi_14,rsi_5d_ago,above_sma_20,above_sma_50,above_sma_200,distance_sma_20_pct,distance_sma_50_pct,rs_ratio,rs_ratio_sma_50,rs_distance_sma_50_pct,rs_return_20d_pct,rs_above_50dma,rotation_signal,rotation_score
+SUNPHARMA,Sun Pharma,SUNPHARMA.NS,True,2027-01-01,2139.0,0.14,0.4,14.24,0.5,62.64,69.85,True,True,True,3.08,10.09,0.08462741,0.0774584,9.26,14.06,True,Strengthening,5.7
+APOLLOHOSP,Apollo Hospitals,APOLLOHOSP.NS,True,2027-01-01,9628.5,0.11,1.81,3.74,0.24,64.88,60.18,True,True,True,1.54,6.62,0.38094202,0.35848809,6.26,6.87,True,Strengthening,5.7
+INDUSINDBK,IndusInd Bank,INDUSINDBK.NS,True,2027-01-01,1004.5,-0.38,-1.05,9.26,0.31,56.69,63.13,True,True,True,1.64,6.59,0.03974204,0.03787481,4.93,6.19,True,Strengthening,5.7
+KOTAKBANK,Kotak Mahindra Bank,KOTAKBANK.NS,True,2027-01-01,519.1,-0.5,1.78,-2.05,0.56,56.13,51.24,True,True,True,0.48,3.99,0.02053767,0.01959637,4.8,5.18,True,Strengthening,5.54
+BAJAJ-AUTO,Bajaj Auto,BAJAJ-AUTO.NS,True,2027-01-01,10845.0,0.05,4.43,8.16,0.8,62.63,47.82,True,True,True,3.96,2.96,0.42907163,0.427195,0.44,4.79,True,Strengthening,5.46
+AXISBANK,Axis Bank,AXISBANK.NS,True,2027-01-01,1423.2,1.53,2.15,-1.37,0.67,57.9,48.58,True,True,True,0.31,4.17,0.05630749,0.05463886,3.05,4.48,True,Strengthening,5.4
+BAJFINANCE,Bajaj Finance,BAJFINANCE.NS,True,2027-01-01,1102.0,-0.19,2.51,3.91,0.46,55.25,49.31,True,True,True,1.3,3.25,0.04359953,0.04225889,3.17,3.38,True,Strengthening,5.18
+EICHERMOT,Eicher Motors,EICHERMOT.NS,True,2027-01-01,8846.0,4.25,6.13,9.21,3.33,75.2,59.8,True,True,True,5.65,10.67,0.34998319,0.31726607,10.31,11.98,True,Strengthening with volume,5.0
+ETERNAL,Eternal,ETERNAL.NS,True,2027-01-01,417.95,0.23,2.65,12.52,0.62,68.84,63.01,True,True,True,2.99,10.56,0.01653578,0.01475855,12.04,16.65,True,Strengthening,4.9
+TRENT,Trent,TRENT.NS,True,2027-01-01,3423.0,1.33,6.6,2.05,0.85,68.41,49.68,True,True,True,5.32,7.2,0.13542759,0.12542029,7.98,5.96,True,Strengthening,4.89
+M&M,Mahindra & Mahindra,M&M.NS,True,2027-01-01,3467.3,-0.37,0.74,2.43,0.8,54.55,52.86,True,True,True,0.32,3.77,0.13718027,0.13115411,4.59,1.82,True,Strengthening,4.86
+CIPLA,Cipla,CIPLA.NS,True,2027-01-01,1482.1,-1.74,-3.55,0.82,0.45,47.05,58.96,False,True,True,-2.31,2.05,0.05863781,0.05816396,0.81,4.28,True,Strengthening,4.66
+ICICIBANK,ICICI Bank,ICICIBANK.NS,True,2027-01-01,1627.4,0.22,-0.16,-2.14,0.53,51.05,52.34,False,True,True,-1.01,2.48,0.06438646,0.06215137,3.6,3.47,True,Strengthening,4.49
+LT,Larsen & Toubro,LT.NS,True,2027-01-01,4193.5,-0.15,-0.63,2.01,0.41,51.09,54.53,False,True,True,-0.54,1.67,0.16591165,0.16320352,1.66,3.41,True,Strengthening,4.48
+POWERGRID,Power Grid,POWERGRID.NS,True,2027-01-01,272.25,-0.24,1.66,4.09,0.39,57.66,53.47,True,True,False,1.78,2.97,0.0107713,0.01071829,0.49,2.84,True,Strengthening,4.27
+TECHM,Tech Mahindra,TECHM.NS,True,2027-01-01,914.5,-0.38,2.67,0.07,0.45,48.69,41.7,False,True,True,-2.13,0.24,0.03618128,0.03611482,0.18,2.16,True,Strengthening,4.23
+HINDUNILVR,Hindustan Unilever,HINDUNILVR.NS,True,2027-01-01,2134.8,0.6,0.46,-3.27,0.7,50.15,48.18,False,True,True,-1.72,2.82,0.08446124,0.08275045,2.07,2.15,True,Strengthening,4.23
+HDFCBANK,HDFC Bank,HDFCBANK.NS,True,2027-01-01,842.5,-0.64,-2.01,-2.27,0.31,46.77,55.96,False,True,True,-2.37,2.62,0.03333267,0.03236568,2.99,-0.43,True,Neutral / watch,3.71
+GRASIM,Grasim,GRASIM.NS,True,2027-01-01,3132.0,0.38,0.28,3.5,0.56,51.75,51.56,True,True,True,0.23,0.94,0.12391446,0.12504044,-0.9,1.57,False,Neutral / watch,3.61
+ITC,ITC,ITC.NS,True,2027-01-01,297.25,0.32,0.25,-1.62,0.52,49.36,47.62,False,True,True,-0.96,1.53,0.0117604,0.01166953,0.78,-1.16,True,Neutral / watch,3.57
+TITAN,Titan,TITAN.NS,True,2027-01-01,4750.0,0.61,-0.54,3.83,0.31,50.39,53.0,False,True,True,-0.32,0.67,0.18792902,0.18957046,-0.87,2.93,False,Neutral / watch,3.19
+NESTLEIND,Nestle India,NESTLEIND.NS,True,2027-01-01,1310.0,2.04,2.22,1.22,0.97,55.02,45.16,True,True,False,1.01,2.25,0.05182885,0.05278461,-1.81,0.77,False,Neutral / watch,2.65
+COALINDIA,Coal India,COALINDIA.NS,True,2027-01-01,390.0,0.78,1.83,0.65,0.91,53.09,41.3,True,False,False,0.92,-0.38,0.01542996,0.0163607,-5.69,1.61,False,Neutral / watch,1.82
+HCLTECH,HCL Technologies,HCLTECH.NS,True,2027-01-01,1418.0,-1.15,1.72,-1.45,0.43,47.43,42.34,False,False,True,-3.28,-0.63,0.05610176,0.05681427,-1.25,0.88,False,Neutral / watch,1.78
+JSWSTEEL,JSW Steel,JSWSTEEL.NS,True,2027-01-01,1296.7,-0.8,-0.97,-0.53,0.44,45.53,48.33,False,False,True,-1.41,-1.48,0.05130264,0.05262002,-2.5,-0.57,False,Weakening,1.49
+TCS,TCS,TCS.NS,True,2027-01-01,2506.0,-0.51,1.26,-1.57,0.45,48.86,43.87,False,False,True,-1.92,-0.26,0.0991474,0.09966094,-0.52,-1.31,False,Weakening,1.34
+ADANIPORTS,Adani Ports,ADANIPORTS.NS,True,2027-01-01,1817.9,-2.16,1.15,-5.17,0.53,43.43,33.02,False,False,True,-1.49,-2.83,0.0719234,0.07505618,-4.17,-2.03,False,Mean reversion bounce,1.29
+BHARTIARTL,Bharti Airtel,BHARTIARTL.NS,True,2027-01-01,1963.1,0.06,1.19,-4.19,0.33,40.24,34.15,False,False,True,-1.6,-3.87,0.0776681,0.08071766,-3.78,-3.82,False,Mean reversion bounce,0.94
+BEL,Bharat Electronics,BEL.NS,True,2027-01-01,404.75,-0.38,-1.85,-3.76,0.31,43.81,48.28,False,True,False,-2.77,0.15,0.01601353,0.01628308,-1.66,-0.34,False,Weakening,0.93
+NTPC,NTPC,NTPC.NS,True,2027-01-01,315.9,-0.03,-0.09,-1.89,0.35,46.44,45.42,False,False,False,-0.77,-1.08,0.01249827,0.01302535,-4.05,0.09,False,Neutral / watch,0.82
+HINDALCO,Hindalco,HINDALCO.NS,True,2027-01-01,906.0,-0.32,-1.47,-0.17,0.41,46.94,49.82,False,False,False,-1.07,-1.32,0.03584499,0.03755805,-4.56,-0.55,False,Weakening,0.69
+HDFCLIFE,HDFC Life,HDFCLIFE.NS,True,2027-01-01,575.0,-1.18,-1.4,-0.16,0.65,43.95,48.37,False,False,True,-2.43,-0.04,0.0227493,0.02316428,-1.79,-1.0,False,Weakening,0.6
+HEROMOTOCO,Hero MotoCorp,HEROMOTOCO.NS,True,2027-01-01,5260.0,-1.31,0.57,-2.83,1.09,45.92,42.63,False,False,True,-1.15,-2.19,0.20810666,0.21770881,-4.41,-6.52,False,Weakening,0.4
+SBIN,State Bank of India,SBIN.NS,True,2027-01-01,1070.0,-1.2,-2.01,-5.05,0.6,42.86,47.91,False,False,True,-2.85,-1.1,0.04233348,0.04305108,-1.67,-3.55,False,Weakening,0.09
+DRREDDY,Dr Reddy's Labs,DRREDDY.NS,True,2027-01-01,1313.8,-0.08,-1.18,-5.04,0.37,40.23,41.99,False,False,True,-3.9,-4.13,0.05197919,0.05425112,-4.19,-3.67,False,Weakening,0.07
+BAJAJFINSV,Bajaj Finserv,BAJAJFINSV.NS,True,2027-01-01,1804.9,-0.98,-1.03,1.59,0.24,43.06,46.88,False,False,False,-1.79,-0.97,0.07140907,0.07342423,-2.74,-1.1,False,Weakening,-0.22
+JIOFIN,Jio Financial Services,JIOFIN.NS,True,2027-01-01,201.34,0.73,-0.87,-7.0,0.61,35.8,31.51,False,False,False,-2.99,-6.66,0.00796582,0.0088183,-9.67,-8.36,False,Mean reversion bounce,-0.3
+ASIANPAINT,Asian Paints,ASIANPAINT.NS,True,2027-01-01,2451.0,-0.0,-0.77,-4.86,0.32,40.49,40.05,False,False,False,-3.08,-2.52,0.09697138,0.10133202,-4.3,-1.95,False,Weakening,-0.39
+ONGC,ONGC,ONGC.NS,True,2027-01-01,216.65,-0.31,0.05,-2.47,0.32,42.61,39.32,False,False,False,-0.84,-3.03,0.00857154,0.00916532,-6.48,-2.15,False,Weakening,-0.43
+WIPRO,Wipro,WIPRO.NS,True,2027-01-01,184.0,-0.68,1.03,-5.88,0.26,42.1,36.74,False,False,False,-3.48,-4.09,0.00727978,0.00755008,-3.58,-2.96,False,Weakening,-0.59
+TATASTEEL,Tata Steel,TATASTEEL.NS,True,2027-01-01,155.2,-1.02,-2.03,-4.14,0.41,32.93,35.36,False,False,False,-3.12,-7.78,0.00614033,0.00696899,-11.89,-4.09,False,Weakening,-0.82
+MARUTI,Maruti Suzuki,MARUTI.NS,True,2027-01-01,13000.0,0.95,-1.75,-3.85,1.38,41.36,44.23,False,False,False,-3.02,-0.71,0.51433206,0.51810514,-0.73,-4.32,False,Weakening,-0.86
+TATACONSUM,Tata Consumer,TATACONSUM.NS,True,2027-01-01,1088.1,0.46,-4.55,-2.66,0.74,42.9,52.24,False,False,False,-3.92,-1.84,0.04304959,0.04370164,-1.49,-4.56,False,Weakening,-0.91
+INFY,Infosys,INFY.NS,True,2027-01-01,1074.0,-1.14,-0.88,-8.31,0.45,36.75,37.96,False,False,False,-5.57,-6.05,0.04249174,0.04592429,-7.47,-5.49,False,Weakening,-1.1
+ULTRACEMCO,UltraTech Cement,ULTRACEMCO.NS,True,2027-01-01,11529.0,-0.53,-2.27,-2.86,0.71,38.4,41.78,False,False,False,-3.66,-4.52,0.45613341,0.47844572,-4.66,-7.14,False,Weakening,-1.2
+SHRIRAMFIN,Shriram Finance,SHRIRAMFIN.NS,True,2027-01-01,845.0,0.38,-3.13,-6.52,0.21,36.95,37.65,False,False,False,-3.8,-7.17,0.03343158,0.03768625,-11.29,-7.3,False,Weakening,-1.2
+SBILIFE,SBI Life,SBILIFE.NS,True,2027-01-01,1677.7,-2.74,-3.55,-8.09,1.04,28.21,37.92,False,False,False,-5.26,-5.31,0.06637653,0.07189065,-7.67,-8.42,False,Weakening,-1.2
+RELIANCE,Reliance Industries,RELIANCE.NS,True,2027-01-01,1230.7,-0.02,0.15,-8.27,0.47,33.65,28.81,False,False,False,-2.08,-4.89,0.04869142,0.05169908,-5.82,-9.82,False,Weakening,-1.2
+ADANIENT,Adani Enterprises,ADANIENT.NS,True,2027-01-01,2237.0,-0.51,-2.18,-14.39,0.17,18.4,21.48,False,False,False,-5.68,-11.9,0.08850468,0.10680973,-17.14,-14.17,False,Weakening,-1.2
+TATAMOTORS,Tata Motors,TATAMOTORS.NS,False,,,,,,,,,,,,,,,,,,,,
